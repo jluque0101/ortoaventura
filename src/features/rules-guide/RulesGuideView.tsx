@@ -23,7 +23,7 @@ export function RulesGuideView() {
               onClick={() => setBlockFilter(b.id)}
               className={`px-3.5 py-2 rounded-xl font-black text-xs transition ${
                 blockFilter === b.id
-                  ? 'bg-sky-600 text-white shadow'
+                  ? 'bg-sky-600 text-white shadow-sm'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >

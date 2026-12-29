@@ -123,7 +123,7 @@ export function AvatarCreatorModal({
   return (
     <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
       <div className="w-full max-w-2xl bg-white rounded-3xl shadow-2xl border-2 border-amber-300 overflow-hidden my-auto">
-        <div className="bg-gradient-to-r from-sky-700 via-indigo-800 to-slate-900 p-5 text-white flex items-center justify-between">
+        <div className="bg-linear-to-r from-sky-700 via-indigo-800 to-slate-900 p-5 text-white flex items-center justify-between">
           <div>
             <h2 className="text-lg sm:text-2xl font-black text-amber-300">
               {initialProfile
@@ -160,7 +160,7 @@ export function AvatarCreatorModal({
                 setErrorMsg('');
               }}
               className={`py-2.5 px-3 rounded-xl font-black text-xs sm:text-sm transition ${
-                authMode === 'login' ? 'bg-sky-600 text-white shadow' : 'text-slate-600 hover:bg-white/60'
+                authMode === 'login' ? 'bg-sky-600 text-white shadow-sm' : 'text-slate-600 hover:bg-white/60'
               }`}
             >
               👤 Ya tengo cuenta (Continuar)
@@ -173,7 +173,7 @@ export function AvatarCreatorModal({
               }}
               className={`py-2.5 px-3 rounded-xl font-black text-xs sm:text-sm transition ${
                 authMode === 'register'
-                  ? 'bg-emerald-600 text-white shadow'
+                  ? 'bg-emerald-600 text-white shadow-sm'
                   : 'text-slate-600 hover:bg-white/60'
               }`}
             >
@@ -200,7 +200,7 @@ export function AvatarCreatorModal({
                   setErrorMsg('');
                 }}
                 placeholder="tu_usuario"
-                className="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-base"
+                className="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-base"
               />
             </div>
 
@@ -218,7 +218,7 @@ export function AvatarCreatorModal({
                   setErrorMsg('');
                 }}
                 placeholder="Introduce tu contraseña..."
-                className="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-base"
+                className="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-base"
               />
             </div>
 
@@ -243,7 +243,7 @@ export function AvatarCreatorModal({
               <button
                 type="submit"
                 disabled={isCheckingAccount}
-                className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-gradient-to-r from-sky-600 to-indigo-700 hover:from-sky-700 hover:to-indigo-800 text-white font-black text-base shadow-lg transition disabled:opacity-60"
+                className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-linear-to-r from-sky-600 to-indigo-700 hover:from-sky-700 hover:to-indigo-800 text-white font-black text-base shadow-lg transition disabled:opacity-60"
               >
                 {isCheckingAccount ? 'Verificando...' : 'Continuar por donde iba →'}
               </button>
@@ -272,7 +272,7 @@ export function AvatarCreatorModal({
                         setErrorMsg('');
                       }}
                       placeholder="ej: valeria_7"
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-sm disabled:bg-slate-100 disabled:text-slate-500"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-sm disabled:bg-slate-100 disabled:text-slate-500"
                     />
                   </div>
                   <div>
@@ -293,7 +293,7 @@ export function AvatarCreatorModal({
                           ? 'Déjala vacía para no cambiarla'
                           : `Mínimo ${PASSWORD_MIN_LENGTH} caracteres`
                       }
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-sm"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-sm"
                     />
                   </div>
                 </div>
@@ -312,7 +312,7 @@ export function AvatarCreatorModal({
                         setErrorMsg('');
                       }}
                       placeholder="Ej. Valeria, Alex..."
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-sm"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-sm"
                     />
                   </div>
                   <div>
@@ -322,7 +322,7 @@ export function AvatarCreatorModal({
                     <select
                       value={course}
                       onChange={(e) => setCourse(e.target.value)}
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-sm bg-white"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-sm bg-white"
                     >
                       {COURSES.map((c) => (
                         <option key={c} value={c}>
@@ -349,7 +349,7 @@ export function AvatarCreatorModal({
                         setErrorMsg('');
                       }}
                       placeholder="El código que te dio tu docente"
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-none font-bold text-sm"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-slate-300 focus:border-sky-500 outline-hidden font-bold text-sm"
                     />
                   </div>
                 )}
@@ -373,7 +373,7 @@ export function AvatarCreatorModal({
                       key={s.id}
                       type="button"
                       onClick={() => setAvatar({ ...avatar, skin: s.id })}
-                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.skin === s.id ? 'border-slate-950 scale-110 shadow' : 'border-white'}`}
+                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.skin === s.id ? 'border-slate-950 scale-110 shadow-sm' : 'border-white'}`}
                       style={{ backgroundColor: s.color }}
                     />
                   ))}
@@ -390,7 +390,7 @@ export function AvatarCreatorModal({
                       key={h.id}
                       type="button"
                       onClick={() => setAvatar({ ...avatar, hairColor: h.id })}
-                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.hairColor === h.id ? 'border-amber-400 scale-110 shadow' : 'border-white'}`}
+                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.hairColor === h.id ? 'border-amber-400 scale-110 shadow-sm' : 'border-white'}`}
                       style={{ backgroundColor: h.color }}
                     />
                   ))}
@@ -425,7 +425,7 @@ export function AvatarCreatorModal({
                       key={c.id}
                       type="button"
                       onClick={() => setAvatar({ ...avatar, shirtColor: c.id })}
-                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.shirtColor === c.id ? 'border-slate-950 scale-110 shadow' : 'border-white'}`}
+                      className={`w-8 h-8 rounded-full border-2 transition ${avatar.shirtColor === c.id ? 'border-slate-950 scale-110 shadow-sm' : 'border-white'}`}
                       style={{ backgroundColor: c.color }}
                     />
                   ))}
@@ -474,7 +474,7 @@ export function AvatarCreatorModal({
               <button
                 type="submit"
                 disabled={isCheckingAccount}
-                className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-base shadow-lg transition disabled:opacity-60"
+                className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-linear-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-base shadow-lg transition disabled:opacity-60"
               >
                 {isCheckingAccount
                   ? 'Creando cuenta...'

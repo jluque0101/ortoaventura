@@ -21,7 +21,7 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
     >
       <svg
         viewBox="0 0 100 100"
-        className="w-full h-full rounded-2xl bg-gradient-to-b from-sky-200 to-sky-400 border-2 border-white shadow-md"
+        className="w-full h-full rounded-2xl bg-linear-to-b from-sky-200 to-sky-400 border-2 border-white shadow-md"
       >
         <path d="M20 96 C20 74, 80 74, 80 96 Z" fill={shirtColor} />
         <rect x="43" y="62" width="14" height="14" rx="4" fill={skinColor} />
@@ -128,7 +128,7 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
 
       {showCompanion && (
         <span
-          className="absolute -bottom-1.5 -right-1.5 w-7 h-7 rounded-full bg-white shadow border border-slate-200 flex items-center justify-center text-base"
+          className="absolute -bottom-1.5 -right-1.5 w-7 h-7 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center text-base"
           title={companionObj.label}
         >
           {companionObj.emoji}

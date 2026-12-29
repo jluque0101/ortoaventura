@@ -1,8 +1,9 @@
 name: CI
 
-# Runs for the owner's pull requests and for commits on main. The repository only accepts
-# pull requests from collaborators, and every job also checks that the owner started the
-# run, so code from anyone else never executes here.
+# Runs for the owner's pull requests, for Dependabot's update pull requests and for commits
+# on main. The repository only accepts pull requests from collaborators, and every job also
+# checks who started the run, so code from anyone else never executes here. These jobs use
+# no secrets, and a run started by Dependabot gets a read-only token.
 on:
   pull_request:
   push:
@@ -18,11 +19,11 @@ concurrency:
 jobs:
   app:
     name: App checks
-    if: github.actor == github.repository_owner
+    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -35,11 +36,11 @@ jobs:
 
   database:
     name: Database checks
-    if: github.actor == github.repository_owner
+    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -56,8 +57,8 @@ jobs:
 
   docker:
     name: Docker image builds
-    if: github.actor == github.repository_owner
+    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker build --target prod -t ortoaventura .

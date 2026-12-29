@@ -192,7 +192,7 @@ The game shows 20 questions per island. If an island has more than 20, it curren
 
 ## For developers
 
-Vite, React 18 and TypeScript, with Tailwind for styling and Supabase (Postgres) for accounts and data. Requires Node 22; the database commands also need Docker.
+Vite, React 19 and TypeScript, with Tailwind for styling and Supabase (Postgres) for accounts and data. Requires Node 22 or newer (the pipeline and the Docker images use Node 26); the database commands also need Docker.
 
 | Command                                                 | What it does                                                            |
 | ------------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -223,5 +223,7 @@ Things to know before changing code:
 
 - In class mode the database is the authority. Tables cannot be read or written directly; everything goes through the functions in `supabase/schemas/03_functions.sql`, which apply the game rules. The same rules exist in `src/domain/` for try-out mode and for what the screen shows, so a rule change has to be made in both places.
 - Never edit a migration that has already been applied to a real project; change the files in `supabase/schemas/` and generate a new one.
-- A merge to `main` runs the checks, applies new migrations to the database, then publishes the site.
+- A merge to `main` is a release: it runs the checks and, if they pass, applies new migrations to the database and publishes the site, with no manual step.
+- Give pull requests a title that starts with `fix:`, `feat:` or `chore:`. After each merge a "release" pull request is kept up to date with the next version number (`fix:` raises the last number, `feat:` the middle one); merging it creates the tag and the release notes on GitHub.
+- Dependabot opens weekly pull requests with dependency updates. The checks run on them like on any other pull request; merge them when they are green.
 - With `.env.local` pointing at a real project, `npm run dev` and `npm run build` use that project's real data.

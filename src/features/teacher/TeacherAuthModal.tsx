@@ -40,7 +40,7 @@ export function TeacherAuthModal({ onVerify, onClose }: TeacherAuthModalProps) {
               setPinError('');
             }}
             placeholder="Clave docente..."
-            className="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-amber-500 outline-none font-bold text-sm"
+            className="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-amber-500 outline-hidden font-bold text-sm"
           />
           {pinError && (
             <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-300 text-rose-700 text-xs font-bold">
@@ -57,7 +57,7 @@ export function TeacherAuthModal({ onVerify, onClose }: TeacherAuthModalProps) {
             </button>
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-black text-xs shadow"
+              className="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-black text-xs shadow-sm"
             >
               Desbloquear Modo Docente
             </button>
