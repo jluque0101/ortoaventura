@@ -21,7 +21,7 @@ It runs in a web browser, on a computer, tablet or phone. There is nothing to in
 - The last island of each archipelago is a harder one that mixes questions from the whole archipelago.
 - A ranking shows every player's points.
 - A rules guide inside the game explains each spelling rule.
-- Teachers have a panel where they can give a player an extra life, open the next island, lift the daily limit, reset a password or remove a player.
+- Teachers have a panel where they can give a player an extra life, open the next island, lift the daily limit, set a new password or remove a player.
 
 ## Two ways to run it
 

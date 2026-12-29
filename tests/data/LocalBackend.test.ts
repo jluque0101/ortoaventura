@@ -40,16 +40,15 @@ describe('accounts', () => {
     expect(JSON.stringify({ ...window.localStorage })).not.toContain('secreta');
   });
 
-  it('changes and resets passwords', async () => {
+  it('changes passwords, and lets a teacher set one', async () => {
     const backend = new LocalBackend();
     await backend.signUp(ana);
     await backend.changePassword('nueva-clave');
     await expect(backend.signIn('ana', 'secreta')).rejects.toMatchObject({ code: 'wrong-password' });
 
-    const temporary = await backend.resetPassword('ana');
-    expect(temporary).toHaveLength(8);
+    await backend.setPassword('ana', 'clave-del-profe');
     await expect(backend.signIn('ana', 'nueva-clave')).rejects.toMatchObject({ code: 'wrong-password' });
-    expect((await backend.signIn('ana', temporary)).username).toBe('ana');
+    expect((await backend.signIn('ana', 'clave-del-profe')).username).toBe('ana');
   });
 });
 

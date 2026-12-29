@@ -80,8 +80,8 @@ export interface PlayerRepository {
   grantExtraLife(playerId: string): Promise<PlayerProfile>;
   unlockNextLevel(playerId: string): Promise<PlayerProfile>;
   clearDailyLock(playerId: string): Promise<PlayerProfile>;
-  /** Sets a new random password and returns it, to be shown once. */
-  resetPassword(playerId: string): Promise<string>;
+  /** Replaces the player's password with one the teacher chose. */
+  setPassword(playerId: string, newPassword: string): Promise<void>;
   removePlayer(playerId: string): Promise<void>;
 }
 

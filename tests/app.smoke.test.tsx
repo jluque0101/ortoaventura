@@ -71,4 +71,43 @@ describe('app', () => {
     openLevel();
     await waitFor(() => expect(lostHearts()).toBe(1));
   });
+
+  it('shows a life the teacher gives while the player is in a level, and lets them use it', async () => {
+    await new LocalBackend().signUp({
+      username: 'ana',
+      password: 'secreta',
+      name: 'Ana',
+      course: '1º ESO',
+      avatar: DEFAULT_AVATAR,
+      classCode: '',
+    });
+    const lostHearts = () => screen.queryAllByText('🖤').length;
+
+    render(<App />);
+    await screen.findAllByText('Ana');
+    fireEvent.click(screen.getByRole('button', { name: /1\. Nombres y apellidos/ }));
+    const shown = getQuestionPool(1).find(
+      (question) => question.type !== 'error' && screen.queryByRole('button', { name: question.answer }),
+    );
+    if (!shown || shown.type === 'error') throw new Error('expected a choice question first');
+    fireEvent.click(screen.getByRole('button', { name: shown.options.find((o) => o !== shown.answer)! }));
+    expect(lostHearts()).toBe(1);
+    expect(screen.queryByTitle('Usar una vida extra de reserva')).toBeNull();
+
+    // The teacher acts from another device: the saved data changes behind this screen.
+    await waitFor(async () =>
+      expect((await new LocalBackend().restoreSession())?.attempt?.livesLeft).toBe(2),
+    );
+    await new LocalBackend().grantExtraLife('ana');
+    fireEvent(window, new Event('focus'));
+
+    fireEvent.click(await screen.findByTitle('Usar una vida extra de reserva'));
+    expect(lostHearts()).toBe(0);
+    await waitFor(async () => {
+      const saved = await new LocalBackend().restoreSession();
+      expect(saved?.extraLives).toBe(0);
+      expect(saved?.attempt?.livesLeft).toBe(3);
+    });
+    await waitFor(() => expect(screen.queryByTitle('Usar una vida extra de reserva')).toBeNull());
+  });
 });

@@ -19,6 +19,8 @@ import { backend } from './backend';
 type Tab = 'map' | 'ranking' | 'rules';
 
 const NOTICE_DURATION_MS = 5000;
+// How often a player in the middle of a level asks whether a teacher has given them a life.
+const PROFILE_REFRESH_MS = 15000;
 const SAVE_ERROR_NOTICE = '⚠️ No se ha podido guardar. Comprueba tu conexión e inténtalo de nuevo.';
 
 export default function App() {
@@ -35,6 +37,8 @@ export default function App() {
   const [dayOffset, setDayOffset] = useState(0);
   const [toastNotice, setToastNotice] = useState<string | null>(null);
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** Counts changes to the signed-in player's data, to tell a fresh answer from a stale one. */
+  const profileVersion = useRef(0);
 
   /** `sticky` notices stay until dismissed; use for anything the reader must copy down. */
   const showNotice = (msg: string, { sticky = false } = {}) => {
@@ -50,8 +54,28 @@ export default function App() {
 
   /** Puts a changed profile into the screen state: the player list, and the session if it is the signed-in player. */
   const applyProfile = (updated: PlayerProfile) => {
+    profileVersion.current += 1;
     setStudentProfile((current) => (current?.id === updated.id ? updated : current));
     setPlayers((list) => list.map((p) => (p.id === updated.id ? updated : p)));
+  };
+
+  /**
+   * Reloads the signed-in player's saved data, so that what a teacher changes from another
+   * device (an extra life, the next island, the daily limit) reaches a screen that is
+   * already open. Resolves to the fresh profile, or null if there was nothing to apply.
+   */
+  const refreshMyProfile = async (): Promise<PlayerProfile | null> => {
+    const version = profileVersion.current;
+    try {
+      const fresh = await backend.restoreSession();
+      // Something was saved from this screen while we were asking: that answer is newer.
+      if (!fresh || version !== profileVersion.current) return null;
+      applyProfile(fresh);
+      return fresh;
+    } catch (error) {
+      console.error(error);
+      return null;
+    }
   };
 
   /** Runs a save and tells the player if it did not go through. */
@@ -99,6 +123,33 @@ export default function App() {
     };
   }, []);
 
+  const signedInId = studentProfile?.id;
+  const isPlayingLevel = activeLevelId !== null;
+
+  // Coming back to the tab is when a player expects to see what the teacher just did.
+  useEffect(() => {
+    if (!signedInId) return;
+    const onReturn = () => {
+      if (document.visibilityState === 'visible') refreshMyProfile();
+    };
+    window.addEventListener('focus', onReturn);
+    document.addEventListener('visibilitychange', onReturn);
+    return () => {
+      window.removeEventListener('focus', onReturn);
+      document.removeEventListener('visibilitychange', onReturn);
+    };
+    // refreshMyProfile only uses refs and state setters.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [signedInId]);
+
+  // In a level the player does not leave the tab, so ask from time to time.
+  useEffect(() => {
+    if (!signedInId || !isPlayingLevel || teacherMode) return;
+    const timer = setInterval(refreshMyProfile, PROFILE_REFRESH_MS);
+    return () => clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [signedInId, isPlayingLevel, teacherMode]);
+
   // Session
 
   const enterGame = (profile: PlayerProfile) => {
@@ -140,16 +191,19 @@ export default function App() {
 
   // Playing
 
-  const handleSelectLevel = (levelId: number) => {
+  const handleSelectLevel = async (levelId: number) => {
     if (!studentProfile) {
       setShowAvatarModal(true);
       return;
     }
-    switch (getLevelAccess(studentProfile, levelId, context)) {
+    let profile = studentProfile;
+    // Before telling a player an island is closed, check whether a teacher has opened it.
+    if (getLevelAccess(profile, levelId, context) !== 'open') {
+      profile = (await refreshMyProfile()) ?? profile;
+    }
+    switch (getLevelAccess(profile, levelId, context)) {
       case 'locked':
-        showNotice(
-          `🔒 Esta isla está bloqueada. Primero debes superar la Isla ${studentProfile.currentLevel}.`,
-        );
+        showNotice(`🔒 Esta isla está bloqueada. Primero debes superar la Isla ${profile.currentLevel}.`);
         return;
       case 'completed-today':
         showNotice('🌅 ¡Ya superaste una isla hoy! Vuelve mañana para desbloquear la siguiente.');
@@ -243,16 +297,17 @@ export default function App() {
       showNotice(`📅 Bloqueo diario levantado para ${target.name}.`);
     });
 
-  const handleTeacherResetStudentPassword = (target: PlayerProfile) =>
-    save(async () => {
-      const password = await backend.resetPassword(target.id);
-      showNotice(
-        `🔑 Nueva contraseña de ${target.name}: «${password}». Anótala ahora: no se volverá a mostrar.`,
-        {
-          sticky: true,
-        },
-      );
-    });
+  /** Resolves to whether the password was changed, so the dialog knows whether to close. */
+  const handleTeacherSetStudentPassword = async (target: PlayerProfile, newPassword: string) => {
+    try {
+      await backend.setPassword(target.id, newPassword);
+      showNotice(`🔑 Contraseña de ${target.name} cambiada.`);
+      return true;
+    } catch (error) {
+      console.error(error);
+      return false;
+    }
+  };
 
   const handleTeacherDeleteStudent = (target: PlayerProfile) =>
     save(async () => {
@@ -352,7 +407,7 @@ export default function App() {
       </header>
 
       {toastNotice && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-[70] w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
           <span className="text-xs sm:text-sm font-bold">{toastNotice}</span>
           <button onClick={() => setToastNotice(null)} className="text-slate-400 hover:text-white font-bold">
             ✕
@@ -453,7 +508,7 @@ export default function App() {
           onGiveExtraLife={handleTeacherGiveExtraLife}
           onUnlockNextLevel={handleTeacherUnlockNextLevel}
           onResetDailyBlock={handleTeacherResetDailyBlock}
-          onResetStudentPassword={handleTeacherResetStudentPassword}
+          onSetStudentPassword={handleTeacherSetStudentPassword}
           onDeleteStudent={handleTeacherDeleteStudent}
           onRefreshPlayers={() => refreshPlayers(false)}
           isSyncing={isSyncingPlayers}

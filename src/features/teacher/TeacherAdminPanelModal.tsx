@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type FormEvent } from 'react';
 
 import { FINISHED_LEVEL_ID, LAST_LEVEL_ID, LEVEL_COUNT } from '../../domain/catalog';
 import type { PlayerProfile } from '../../domain/types';
+import { PASSWORD_MIN_LENGTH } from '../../domain/username';
 import { AvatarSVG } from '../../ui/AvatarSVG';
 
 interface TeacherAdminPanelModalProps {
@@ -9,7 +10,8 @@ interface TeacherAdminPanelModalProps {
   onGiveExtraLife: (student: PlayerProfile) => void;
   onUnlockNextLevel: (student: PlayerProfile) => void;
   onResetDailyBlock: (student: PlayerProfile) => void;
-  onResetStudentPassword: (student: PlayerProfile) => void;
+  /** Resolves to whether the password was changed. */
+  onSetStudentPassword: (student: PlayerProfile, newPassword: string) => Promise<boolean>;
   onDeleteStudent: (student: PlayerProfile) => void;
   onRefreshPlayers: () => void;
   isSyncing: boolean;
@@ -21,7 +23,7 @@ export function TeacherAdminPanelModal({
   onGiveExtraLife,
   onUnlockNextLevel,
   onResetDailyBlock,
-  onResetStudentPassword,
+  onSetStudentPassword,
   onDeleteStudent,
   onRefreshPlayers,
   isSyncing,
@@ -29,6 +31,7 @@ export function TeacherAdminPanelModal({
 }: TeacherAdminPanelModalProps) {
   const [searchTerm, setSearchTerm] = useState('');
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+  const [passwordTarget, setPasswordTarget] = useState<PlayerProfile | null>(null);
 
   const filteredStudents = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
@@ -137,7 +140,7 @@ export function TeacherAdminPanelModal({
                         📅 Jugar Hoy
                       </button>
                       <button
-                        onClick={() => onResetStudentPassword(st)}
+                        onClick={() => setPasswordTarget(st)}
                         className="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-sm"
                       >
                         🔑 Nueva clave
@@ -176,6 +179,110 @@ export function TeacherAdminPanelModal({
             </div>
           )}
         </div>
+      </div>
+
+      {passwordTarget && (
+        <SetPasswordDialog
+          student={passwordTarget}
+          onSave={(newPassword) => onSetStudentPassword(passwordTarget, newPassword)}
+          onClose={() => setPasswordTarget(null)}
+        />
+      )}
+    </div>
+  );
+}
+
+interface SetPasswordDialogProps {
+  student: PlayerProfile;
+  onSave: (newPassword: string) => Promise<boolean>;
+  onClose: () => void;
+}
+
+/** The teacher types the new password; it is shown as typed so it can be read out to the player. */
+function SetPasswordDialog({ student, onSave, onClose }: SetPasswordDialogProps) {
+  const [password, setPassword] = useState('');
+  const [errorMsg, setErrorMsg] = useState('');
+  const [isSaving, setIsSaving] = useState(false);
+
+  const handleSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    if (password.length < PASSWORD_MIN_LENGTH) {
+      setErrorMsg(`La contraseña debe tener al menos ${PASSWORD_MIN_LENGTH} caracteres.`);
+      return;
+    }
+    setIsSaving(true);
+    const changed = await onSave(password);
+    setIsSaving(false);
+    if (changed) {
+      onClose();
+    } else {
+      setErrorMsg('No se ha podido cambiar la contraseña. Comprueba tu conexión e inténtalo de nuevo.');
+    }
+  };
+
+  return (
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="set-password-title"
+      className="fixed inset-0 z-[60] bg-slate-950/70 flex items-center justify-center p-4"
+    >
+      <div className="w-full max-w-md bg-white rounded-3xl shadow-2xl border-2 border-indigo-400 overflow-hidden">
+        <div className="bg-slate-900 p-5 text-white flex items-center justify-between">
+          <h3 id="set-password-title" className="font-black text-base sm:text-lg text-indigo-300">
+            🔑 Nueva contraseña
+          </h3>
+          <button
+            onClick={onClose}
+            aria-label="Cerrar"
+            className="p-1.5 rounded-xl bg-white/10 hover:bg-white/20"
+          >
+            ✕
+          </button>
+        </div>
+        <form onSubmit={handleSubmit} className="p-5 space-y-4">
+          <p className="text-xs sm:text-sm text-slate-600">
+            Escribe la nueva contraseña de <strong className="text-slate-900">{student.name}</strong>{' '}
+            <span className="font-mono">({student.username})</span>. La anterior dejará de funcionar y se
+            cerrará su sesión en todos los dispositivos.
+          </p>
+          <input
+            type="text"
+            autoFocus
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            value={password}
+            onChange={(e) => {
+              setPassword(e.target.value);
+              setErrorMsg('');
+            }}
+            aria-label="Nueva contraseña"
+            placeholder={`Mínimo ${PASSWORD_MIN_LENGTH} caracteres`}
+            className="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-mono font-bold text-sm"
+          />
+          {errorMsg && (
+            <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-300 text-rose-700 text-xs font-bold">
+              {errorMsg}
+            </div>
+          )}
+          <div className="flex justify-end gap-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs"
+            >
+              Cancelar
+            </button>
+            <button
+              type="submit"
+              disabled={isSaving}
+              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs shadow disabled:opacity-50"
+            >
+              {isSaving ? 'Guardando...' : 'Guardar contraseña'}
+            </button>
+          </div>
+        </form>
       </div>
     </div>
   );

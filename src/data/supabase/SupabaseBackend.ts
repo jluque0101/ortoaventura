@@ -89,7 +89,11 @@ export class SupabaseBackend implements Backend {
 
   // PlayerRepository
 
-  listPlayers(): Promise<PlayerProfile[]> {
+  async listPlayers(): Promise<PlayerProfile[]> {
+    // The database refuses this to visitors who are not signed in, and logs the refusal
+    // as an error. The answer would be empty anyway, so do not ask.
+    const { data } = await this.client.auth.getSession();
+    if (!data.session) return [];
     return this.call('list_players');
   }
 
@@ -128,8 +132,8 @@ export class SupabaseBackend implements Backend {
     return this.call('teacher_clear_daily_lock', { p_player: playerId });
   }
 
-  resetPassword(playerId: string): Promise<string> {
-    return this.call('teacher_reset_password', { p_player: playerId });
+  async setPassword(playerId: string, newPassword: string): Promise<void> {
+    await this.call('teacher_set_password', { p_player: playerId, p_password: newPassword });
   }
 
   async removePlayer(playerId: string): Promise<void> {

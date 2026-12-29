@@ -43,6 +43,23 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     await admin.from('class_codes').delete().eq('code', classCode);
   });
 
+  it('shows a visitor who is not signed in an empty ranking, without asking the database', async () => {
+    const requests: string[] = [];
+    const visitor = new SupabaseBackend(
+      createClient(API_URL!, PUBLISHABLE_KEY!, {
+        auth: { persistSession: false },
+        global: {
+          fetch: (input, init) => {
+            requests.push(String(input));
+            return fetch(input, init);
+          },
+        },
+      }),
+    );
+    expect(await visitor.listPlayers()).toEqual([]);
+    expect(requests).toEqual([]);
+  });
+
   it('refuses to register with a wrong class code and leaves the username free', async () => {
     const backend = newBackend();
     await expect(backend.signUp(player('ana', 'adivinado'))).rejects.toMatchObject({
@@ -103,12 +120,14 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     expect(listed.find((p) => p.id === ana.id)?.username).toBe(`ana-${suffix}`);
   });
 
-  it('resets a password to one that works, and removes a player', async () => {
+  it('sets a password that works, and removes a player', async () => {
     const teacher = newBackend();
     await teacher.signIn(`profe-${suffix}`, 'secreta');
     const ana = (await teacher.listPlayers()).find((p) => p.username === `ana-${suffix}`)!;
 
-    const temporary = await teacher.resetPassword(ana.id);
+    const temporary = 'clave-del-profe';
+    await expect(teacher.setPassword(ana.id, 'corta')).rejects.toBeTruthy();
+    await teacher.setPassword(ana.id, temporary);
     const student = newBackend();
     await expect(student.signIn(`ana-${suffix}`, 'secreta')).rejects.toMatchObject({
       code: 'invalid-credentials',
