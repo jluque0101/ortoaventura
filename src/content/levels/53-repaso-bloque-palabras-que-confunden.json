@@ -1,0 +1,12 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 53,
+  "block": 4,
+  "title": "REPASO BLOQUE PALABRAS QUE CONFUNDEN",
+  "boss": true,
+  "rule": {
+    "summary": "¡Gran Batalla Final de OrtoAventura! Demuestra tu maestría en las 25 pruebas definitivas del Archipiélago de las Letras.",
+    "examples": ["Homófonos RAE", "Repaso integral", "¡Victoria final!"]
+  },
+  "questions": []
+}

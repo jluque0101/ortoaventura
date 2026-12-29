@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 23,
+  "block": 2,
+  "title": "Palabras terminadas en d y z",
+  "boss": false,
+  "rule": {
+    "summary": "Para saber si una palabra acaba en D o Z, forma su plural: si acaba en -des lleva D (pared -> paredes); si acaba en -ces lleva Z (luz -> luces).",
+    "examples": ["amistad", "actriz", "verdad"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo termina correctamente esta palabra?",
+      "options": ["pared", "parez", "paréd"],
+      "answer": "pared",
+      "explanation": "Su plural es «paredes», por lo tanto acaba en D."
+    },
+    {
+      "type": "fill",
+      "prompt": "La ___ iluminaba toda la habitación.",
+      "options": ["luz", "lud", "lúz"],
+      "answer": "luz",
+      "explanation": "Su plural es «luces», por lo tanto termina en Z."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "La actrid principal recibió un gran aplauso.",
+      "errorWord": "actrid",
+      "explanation": "El plural es «actrices», así que termina en Z: actriz."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["amistad", "amistaz", "amistád"],
+      "answer": "amistad",
+      "explanation": "Plural «amistades» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["cicatriz", "cicatrid", "cicatríz"],
+      "answer": "cicatriz",
+      "explanation": "Plural «cicatrices» -> termina en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["verdad", "verdaz", "verdád"],
+      "answer": "verdad",
+      "explanation": "Plural «verdades» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["juventud", "juventuz", "juventúd"],
+      "answer": "juventud",
+      "explanation": "Plural «juventudes» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["virtud", "virtuz", "virtúd"],
+      "answer": "virtud",
+      "explanation": "Plural «virtudes» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["red", "rez", "réd"],
+      "answer": "red",
+      "explanation": "Plural «redes» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sed", "sez", "séd"],
+      "answer": "sed",
+      "explanation": "Se escribe con D final: sed."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["huésped", "huéspez", "huesped"],
+      "answer": "huésped",
+      "explanation": "Plural «huéspedes» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["césped", "céspez", "cesped"],
+      "answer": "césped",
+      "explanation": "Plural «céspedes» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["velocidad", "velocidaz", "velozidad"],
+      "answer": "velocidad",
+      "explanation": "Plural «velocidades» -> acaba en D."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["aprendiz", "aprendid", "aprendíz"],
+      "answer": "aprendiz",
+      "explanation": "Plural «aprendices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["perdiz", "perdid", "perdíz"],
+      "answer": "perdiz",
+      "explanation": "Plural «perdices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["codorniz", "codornid", "codorníz"],
+      "answer": "codorniz",
+      "explanation": "Plural «codornices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["barniz", "barnid", "barníz"],
+      "answer": "barniz",
+      "explanation": "Plural «barnices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lombriz", "lombrid", "lombríz"],
+      "answer": "lombriz",
+      "explanation": "Plural «lombrices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["regaliz", "regalid", "regalíz"],
+      "answer": "regaliz",
+      "explanation": "Plural «regalices» -> acaba en Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["altivez", "altived", "altivéz"],
+      "answer": "altivez",
+      "explanation": "Plural «altiveces» -> acaba en Z."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+name: CI
+
+# Runs for the owner's pull requests and for commits on main. The repository only accepts
+# pull requests from collaborators, and every job also checks that the owner started the
+# run, so code from anyone else never executes here.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    name: App checks
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  database:
+    name: Database checks
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # Builds the database from the migrations, exactly as production gets it.
+      - run: npx supabase start
+      - name: Migrations are up to date with the schema files
+        run: npx supabase db schema declarative sync --exit-code
+      - run: npm run db:test
+      - run: npm run test:integration
+
+  docker:
+    name: Docker image builds
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target prod -t ortoaventura .

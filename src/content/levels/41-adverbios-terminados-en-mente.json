@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 41,
+  "block": 3,
+  "title": "Adverbios terminados en -mente",
+  "boss": false,
+  "rule": {
+    "summary": "Los adverbios terminados en -mente conservan la tilde del adjetivo del que proceden si este la llevaba (fácil -> fácilmente; rápida -> rápidamente).",
+    "examples": ["ágilmente", "suavemente (sin tilde)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente?",
+      "options": ["fácilmente", "facilmente", "facilmént"],
+      "answer": "fácilmente",
+      "explanation": "«Fácil» lleva tilde, por lo que «fácilmente» la conserva."
+    },
+    {
+      "type": "fill",
+      "prompt": "El barco avanzaba ___ sobre las olas.",
+      "options": ["suavemente", "suávemente", "suavementé"],
+      "answer": "suavemente",
+      "explanation": "«Suave» no lleva tilde, así que «suavemente» tampoco."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Resolvimos el acertijo rapidamente en equipo.",
+      "errorWord": "rapidamente",
+      "explanation": "«Rápida» lleva tilde, por tanto se escribe «rápidamente»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["cortésmente", "cortesmente", "cortésmént"],
+      "answer": "cortésmente",
+      "explanation": "«Cortés» lleva tilde, por lo que el adverbio la mantiene."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["alegremente", "alégremente", "alegreménte"],
+      "answer": "alegremente",
+      "explanation": "«Alegre» no lleva tilde, por tanto «alegremente» no lleva."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ágilmente", "agilmente", "agilménte"],
+      "answer": "ágilmente",
+      "explanation": "«Ágil» lleva tilde, por eso «ágilmente» la conserva."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["débilmente", "debilmente", "debilménte"],
+      "answer": "débilmente",
+      "explanation": "«Débil» lleva tilde: débilmente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["difícilmente", "dificilmente", "dificilménte"],
+      "answer": "difícilmente",
+      "explanation": "«Difícil» lleva tilde: difícilmente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["útilmente", "utilmente", "utilménte"],
+      "answer": "útilmente",
+      "explanation": "«Útil» lleva tilde: útilmente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["últimamente", "ultimamente", "ultimaménte"],
+      "answer": "últimamente",
+      "explanation": "«Última» lleva tilde: últimamente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["prácticamente", "practicamente", "practicaménte"],
+      "answer": "prácticamente",
+      "explanation": "«Práctica» lleva tilde: prácticamente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lógicamente", "logicamente", "logicaménte"],
+      "answer": "lógicamente",
+      "explanation": "«Lógica» lleva tilde: lógicamente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["tímida y tímidamente", "timidamente", "timidaménte"],
+      "answer": "tímida y tímidamente",
+      "explanation": "«Tímida» lleva tilde: tímidamente."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lentamente", "léntamente", "lentaménte"],
+      "answer": "lentamente",
+      "explanation": "«Lenta» no lleva tilde: lentamente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dulcemente", "dúlcemente", "dulceménte"],
+      "answer": "dulcemente",
+      "explanation": "«Dulce» no lleva tilde: dulcemente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["claramente", "cláramente", "claraménte"],
+      "answer": "claramente",
+      "explanation": "«Clara» no lleva tilde: claramente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["felizmente", "felízmente", "felizménte"],
+      "answer": "felizmente",
+      "explanation": "«Feliz» no lleva tilde: felizmente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["amablemente", "amáblememente", "amableménte"],
+      "answer": "amablemente",
+      "explanation": "«Amable» no lleva tilde: amablemente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["tristemente", "trístemente", "tristeménte"],
+      "answer": "tristemente",
+      "explanation": "«Triste» no lleva tilde: tristemente tampoco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["audazmente", "audázmente", "audazménte"],
+      "answer": "audazmente",
+      "explanation": "«Audaz» no lleva tilde: audazmente tampoco."
+    }
+  ]
+}

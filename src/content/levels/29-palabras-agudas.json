@@ -1,0 +1,157 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 29,
+  "block": 3,
+  "title": "Palabras agudas",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras agudas (tónica en la última sílaba) llevan tilde cuando terminan en vocal, en N o en S.",
+    "examples": ["corazón", "café", "pared (sin tilde)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Por qué lleva tilde la palabra «corazón»?",
+      "options": [
+        "Porque es aguda y termina en N",
+        "Porque es llana",
+        "Porque todas las agudas llevan tilde"
+      ],
+      "answer": "Porque es aguda y termina en N",
+      "explanation": "Las agudas llevan tilde cuando acaban en vocal, N o S."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tomamos un ___ con leche después de comer.",
+      "options": ["café", "cafe", "cáfe"],
+      "answer": "café",
+      "explanation": "Es aguda terminada en vocal (e), por lo tanto lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El relój de la torre dio las doce campanadas.",
+      "errorWord": "relój",
+      "explanation": "«Reloj» es aguda terminada en J (ni vocal, ni N, ni S), así que NO lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra aguda correctamente escrita:",
+      "options": ["compás", "compas", "cómpas"],
+      "answer": "compás",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál NO debe llevar tilde?",
+      "options": ["pared", "sofá", "colibrí"],
+      "answer": "pared",
+      "explanation": "«Pared» es aguda terminada en D, no lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["jamás", "jamas", "jámas"],
+      "answer": "jamás",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["además", "ademas", "adémas"],
+      "answer": "además",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["autobús", "autobus", "autóbus"],
+      "answer": "autobús",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["inglés", "ingles", "íngles"],
+      "answer": "inglés",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ratón", "raton", "ráton"],
+      "answer": "ratón",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["sillón", "sillon", "síllon"],
+      "answer": "sillón",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["melón", "melon", "mélon"],
+      "answer": "melón",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["menú", "menu", "ménu"],
+      "answer": "menú",
+      "explanation": "Aguda terminada en vocal: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bambú", "bambu", "bámbu"],
+      "answer": "bambú",
+      "explanation": "Aguda terminada en vocal: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["mamá", "mama (madre)", "máma"],
+      "answer": "mamá",
+      "explanation": "Aguda terminada en vocal: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["papá", "papa (padre)", "pápa"],
+      "answer": "papá",
+      "explanation": "Aguda terminada en vocal: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["verdad", "verdád", "vérdad"],
+      "answer": "verdad",
+      "explanation": "Aguda terminada en D: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["animal", "animál", "ánimal"],
+      "answer": "animal",
+      "explanation": "Aguda terminada en L: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["feliz", "felíz", "féliz"],
+      "answer": "feliz",
+      "explanation": "Aguda terminada en Z: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["avestruz", "avestrúz", "avéstruz"],
+      "answer": "avestruz",
+      "explanation": "Aguda terminada en Z: sin tilde."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 12,
+  "block": 2,
+  "title": "Uso de g y j",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras acabadas en -aje y -eje se escriben con J (paisaje, garaje). Las que empiezan por geo-, gest- o acaban en -logía van con G.",
+    "examples": ["equipaje", "geografía", "biología"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Qué palabra está bien escrita?",
+      "options": ["paisaje", "paisage", "paizaje"],
+      "answer": "paisaje",
+      "explanation": "Las palabras terminadas en -aje y -eje se escriben con J."
+    },
+    {
+      "type": "fill",
+      "prompt": "La ___ estudia la superficie terrestre.",
+      "options": ["geografía", "jeografía", "geografia"],
+      "answer": "geografía",
+      "explanation": "Las palabras que empiezan por geo- se escriben con G."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Guardamos las bicicletas en el garage.",
+      "errorWord": "garage.",
+      "explanation": "Las palabras acabadas en -aje van con J: garaje."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["biología", "biolojía", "viología"],
+      "answer": "biología",
+      "explanation": "Las palabras terminadas en -logía se escriben con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["equipaje", "equipage", "hequipaje"],
+      "answer": "equipaje",
+      "explanation": "Termina en -aje, por lo que lleva J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["garaje", "garage", "garáje"],
+      "answer": "garaje",
+      "explanation": "Palabras terminadas en -aje: se escriben con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["mensaje", "mensage", "mensáje"],
+      "answer": "mensaje",
+      "explanation": "Terminada en -aje: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["coraje", "corage", "coráje"],
+      "answer": "coraje",
+      "explanation": "Terminada en -aje: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hereje", "herege", "heréje"],
+      "answer": "hereje",
+      "explanation": "Terminada en -eje: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["protege", "proteje", "protége"],
+      "answer": "protege",
+      "explanation": "Excepción a las terminadas en -eje: procede de proteger (con G)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["geometría", "jeometría", "geometria"],
+      "answer": "geometría",
+      "explanation": "Empieza por geo-: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["geología", "jeología", "geolojía"],
+      "answer": "geología",
+      "explanation": "Empieza por geo- y acaba en -logía: ambas con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["gesto", "jesto", "gésto"],
+      "answer": "gesto",
+      "explanation": "Empieza por gest-: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["gestión", "jestión", "gestion"],
+      "answer": "gestión",
+      "explanation": "Empieza por gest-: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ecología", "ecolojía", "ecologia"],
+      "answer": "ecología",
+      "explanation": "Terminada en -logía: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["vigésimo", "vijésimo", "vigesimo"],
+      "answer": "vigésimo",
+      "explanation": "Terminada en -gésimo: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["trigésimo", "trijésimo", "trigesimo"],
+      "answer": "trigésimo",
+      "explanation": "Terminada en -gésimo: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["viaje", "viage", "biage"],
+      "answer": "viaje",
+      "explanation": "Terminada en -aje: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["aterrizaje", "aterrizage", "aterrisaje"],
+      "answer": "aterrizaje",
+      "explanation": "Terminada en -aje: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["psicología", "psicolojía", "sicolojía"],
+      "answer": "psicología",
+      "explanation": "Terminada en -logía: con G."
+    }
+  ]
+}

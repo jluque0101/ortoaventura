@@ -1,0 +1,213 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 48,
+  "block": 4,
+  "title": "Echo y hecho",
+  "boss": false,
+  "rule": {
+    "summary": "«Echo» (sin H) es del verbo echar (echo cartas, echo de menos). «Hecho» (con H) es del verbo hacer o sustantivo (trabajo hecho).",
+    "examples": ["Te echo de menos", "Está bien hecho"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Siempre ___ las cartas en el buzón de la esquina.",
+      "options": ["echo", "hecho", "écho"],
+      "answer": "echo",
+      "explanation": "Del verbo echar (sin H): echo."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ya hemos ___ todos los ejercicios del cuaderno.",
+      "options": ["hecho", "echo", "hécho"],
+      "answer": "hecho",
+      "explanation": "Participio del verbo hacer (con H): hecho."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Cuando viajas lejos, te hecho mucho de menos.",
+      "errorWord": "hecho",
+      "explanation": "La expresión «echar de menos» es del verbo echar (sin H): echo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": [
+        "Es un hecho comprobado científicamente.",
+        "Es un echo comprobado científicamente.",
+        "Es un hécho comprobado científicamente."
+      ],
+      "answer": "Es un hecho comprobado científicamente.",
+      "explanation": "Sustantivo derivado de hacer: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": [
+        "¿Te echo un poco más de zumo?",
+        "¿Te hecho un poco más de zumo?",
+        "¿Te écho un poco más de zumo?"
+      ],
+      "answer": "¿Te echo un poco más de zumo?",
+      "explanation": "Del verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Hoy echo de menos a mis amigos.",
+        "Hoy hecho de menos a mis amigos.",
+        "Hoy écho de menos a mis amigos."
+      ],
+      "answer": "Hoy echo de menos a mis amigos.",
+      "explanation": "Del verbo echar (sin H): echo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["El trabajo está bien hecho.", "El trabajo está bien echo.", "El trabajo está bien hécho."],
+      "answer": "El trabajo está bien hecho.",
+      "explanation": "Participio de hacer (con H): hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Siempre echo sal a la ensalada.",
+        "Siempre hecho sal a la ensalada.",
+        "Siempre écho sal a la ensalada."
+      ],
+      "answer": "Siempre echo sal a la ensalada.",
+      "explanation": "Del verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¿Qué has hecho durante el fin de semana?",
+        "¿Qué has echo durante el fin de semana?",
+        "¿Qué has hécho durante el fin de semana?"
+      ],
+      "answer": "¿Qué has hecho durante el fin de semana?",
+      "explanation": "Participio de hacer: hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Yo echo los papeles en la papelera.",
+        "Yo hecho los papeles en la papelera.",
+        "Yo écho los papeles en la papelera."
+      ],
+      "answer": "Yo echo los papeles en la papelera.",
+      "explanation": "Verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "De hecho, ya hemos terminado.",
+        "De echo, ya hemos terminado.",
+        "De hécho, ya hemos terminado."
+      ],
+      "answer": "De hecho, ya hemos terminado.",
+      "explanation": "Locución «de hecho»: con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Le echo un vistazo al mapa.",
+        "Le hecho un vistazo al mapa.",
+        "Le écho un vistazo al mapa."
+      ],
+      "answer": "Le echo un vistazo al mapa.",
+      "explanation": "Verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Narra un hecho histórico real.",
+        "Narra un echo histórico real.",
+        "Narra un hécho histórico real."
+      ],
+      "answer": "Narra un hecho histórico real.",
+      "explanation": "Sustantivo («suceso»): hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Nunca echo la culpa a los demás.",
+        "Nunca hecho la culpa a los demás.",
+        "Nunca écho la culpa a los demás."
+      ],
+      "answer": "Nunca echo la culpa a los demás.",
+      "explanation": "Verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Han hecho un puente nuevo.", "Han echo un puente nuevo.", "Han hécho un puente nuevo."],
+      "answer": "Han hecho un puente nuevo.",
+      "explanation": "Participio de hacer: hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Te echo una mano con las cajas?",
+        "¿Te hecho una mano con las cajas?",
+        "¿Te écho una mano con las cajas?"
+      ],
+      "answer": "¿Te echo una mano con las cajas?",
+      "explanation": "Verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "El pastel está hecho con miel.",
+        "El pastel está echo con miel.",
+        "El pastel está hécho con miel."
+      ],
+      "answer": "El pastel está hecho con miel.",
+      "explanation": "Participio de hacer: hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Cuando corro, echo a volar la imaginación.",
+        "Cuando corro, hecho a volar la imaginación.",
+        "Cuando corro, écho a volar la imaginación."
+      ],
+      "answer": "Cuando corro, echo a volar la imaginación.",
+      "explanation": "Verbo echar: sin H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Un hecho vale más que mil palabras.",
+        "Un echo vale más que mil palabras.",
+        "Un hécho vale más que mil palabras."
+      ],
+      "answer": "Un hecho vale más que mil palabras.",
+      "explanation": "Sustantivo: hecho."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Echo la llave antes de salir.",
+        "Hecho la llave antes de salir.",
+        "Écho la llave antes de salir."
+      ],
+      "answer": "Echo la llave antes de salir.",
+      "explanation": "Verbo echar: sin H."
+    }
+  ]
+}

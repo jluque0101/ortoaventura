@@ -1,0 +1,217 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 43,
+  "block": 4,
+  "title": "Porque, por qué, porqué y por que",
+  "boss": false,
+  "rule": {
+    "summary": "¿Por qué? (pregunta) | porque (causa/respuesta) | el porqué (sustantivo: el motivo) | por que (equivale a «por el cual»).",
+    "examples": ["¿Por qué vienes?", "porque quiero", "el porqué"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "¿___ has elegido esa respuesta?",
+      "options": ["Por qué", "Porque", "Porqué"],
+      "answer": "Por qué",
+      "explanation": "Para preguntar se escribe separado y con tilde: Por qué."
+    },
+    {
+      "type": "fill",
+      "prompt": "Aprobé el examen ___ estudié todos los días.",
+      "options": ["porque", "por qué", "porqué"],
+      "answer": "porque",
+      "explanation": "Para explicar la causa o responder se escribe junto y sin tilde: porque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": [
+        "Nunca nos explicó el porqué de su decisión.",
+        "Nunca nos explicó el porque de su decisión.",
+        "Nunca nos explicó el por que de su decisión."
+      ],
+      "answer": "Nunca nos explicó el porqué de su decisión.",
+      "explanation": "«El porqué» funciona como sustantivo equivalente a «el motivo»."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la expresión mal escrita:",
+      "sentence": "No vine ayer porque estaba enfermo, ¿y tu porqué faltaste?",
+      "errorWord": "porqué",
+      "explanation": "En pregunta directa se escribe separado y con tilde: por qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál completa bien: «Esa es la razón ___ vinimos»? (equivale a «por la cual»)",
+      "options": ["por que", "porque", "porqué"],
+      "answer": "por que",
+      "explanation": "Preposición «por» + relativo «que» (por la cual)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Por qué no viniste a clase?",
+        "¿Porque no viniste a clase?",
+        "¿Porqué no viniste a clase?"
+      ],
+      "answer": "¿Por qué no viniste a clase?",
+      "explanation": "Pregunta directa: separado y con tilde (Por qué)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Dime por qué estás tan contento.",
+        "Dime porque estás tan contento.",
+        "Dime porqué estás tan contento."
+      ],
+      "answer": "Dime por qué estás tan contento.",
+      "explanation": "Pregunta indirecta: separado y con tilde (por qué)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Llegué tarde porque perdí el autobús.",
+        "Llegué tarde por qué perdí el autobús.",
+        "Llegué tarde porqué perdí el autobús."
+      ],
+      "answer": "Llegué tarde porque perdí el autobús.",
+      "explanation": "Causa o explicación: junto y sin tilde (porque)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Estudio mucho porque quiero aprender.",
+        "Estudio mucho por qué quiero aprender.",
+        "Estudio mucho porqué quiero aprender."
+      ],
+      "answer": "Estudio mucho porque quiero aprender.",
+      "explanation": "Explicación causal: porque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Todo tiene un porqué en esta vida.",
+        "Todo tiene un porque en esta vida.",
+        "Todo tiene un por qué en esta vida."
+      ],
+      "answer": "Todo tiene un porqué en esta vida.",
+      "explanation": "Sustantivo («un motivo»): junto y con tilde (porqué)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Desconocemos los porqués de su marcha.",
+        "Desconocemos los porques de su marcha.",
+        "Desconocemos los por qués de su marcha."
+      ],
+      "answer": "Desconocemos los porqués de su marcha.",
+      "explanation": "Sustantivo en plural: porqués."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Este es el motivo por que te llamé.",
+        "Este es el motivo porque te llamé.",
+        "Este es el motivo porqué te llamé."
+      ],
+      "answer": "Este es el motivo por que te llamé.",
+      "explanation": "Equivale a «por el cual»: por que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¿Por qué razón se suspendió el partido?",
+        "¿Porque razón se suspendió el partido?",
+        "¿Porqué razón se suspendió el partido?"
+      ],
+      "answer": "¿Por qué razón se suspendió el partido?",
+      "explanation": "Interrogativo: Por qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No fui porque estaba lloviendo.",
+        "No fui por qué estaba lloviendo.",
+        "No fui porqué estaba lloviendo."
+      ],
+      "answer": "No fui porque estaba lloviendo.",
+      "explanation": "Causa: porque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Explícame el porqué de tu silencio.",
+        "Explícame el porque de tu silencio.",
+        "Explícame el por que de tu silencio."
+      ],
+      "answer": "Explícame el porqué de tu silencio.",
+      "explanation": "Sustantivo precedido de artículo («el motivo»): el porqué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Por qué brillan tanto las estrellas?",
+        "¿Porque brillan tanto las estrellas?",
+        "¿Porqué brillan tanto las estrellas?"
+      ],
+      "answer": "¿Por qué brillan tanto las estrellas?",
+      "explanation": "Pregunta directa: Por qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Lo hice porque me lo pediste.",
+        "Lo hice por qué me lo pediste.",
+        "Lo hice porqué me lo pediste."
+      ],
+      "answer": "Lo hice porque me lo pediste.",
+      "explanation": "Causa: porque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No entiendo por qué ocurrió aquello.",
+        "No entiendo porque ocurrió aquello.",
+        "No entiendo porqué ocurrió aquello."
+      ],
+      "answer": "No entiendo por qué ocurrió aquello.",
+      "explanation": "Interrogativa indirecta: por qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Ese fue el camino por que optamos.",
+        "Ese fue el camino porque optamos.",
+        "Ese fue el camino porqué optamos."
+      ],
+      "answer": "Ese fue el camino por que optamos.",
+      "explanation": "Equivale a «por el cual»: por que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Sonríe porque hoy es un gran día.",
+        "Sonríe por qué hoy es un gran día.",
+        "Sonríe porqué hoy es un gran día."
+      ],
+      "answer": "Sonríe porque hoy es un gran día.",
+      "explanation": "Causa: porque."
+    }
+  ]
+}

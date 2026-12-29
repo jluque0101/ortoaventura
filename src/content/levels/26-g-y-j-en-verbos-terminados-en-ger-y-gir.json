@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 26,
+  "block": 2,
+  "title": "G y j en verbos terminados en -ger y -gir",
+  "boss": false,
+  "rule": {
+    "summary": "Los verbos terminados en -ger y -gir se escriben con G (coger, corregir, proteger), excepto tejer y crujir. Delante de A/O cambian a J (escojo).",
+    "examples": ["dirigir", "tejer (excepción)", "proteja"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es una excepción y se escribe con J?",
+      "options": ["tejer", "teger", "protejer"],
+      "answer": "tejer",
+      "explanation": "Los verbos acabados en -ger y -gir van con G, excepto tejer y crujir."
+    },
+    {
+      "type": "fill",
+      "prompt": "El profesor va a ___ los cuadernos mañana.",
+      "options": ["corregir", "correjir", "corregír"],
+      "answer": "corregir",
+      "explanation": "Verbo terminado en -gir: se escribe con G."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "La madera empezó a crugir cuando pisamos el puente.",
+      "errorWord": "crugir",
+      "explanation": "«Crujir» es excepción y se escribe con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la forma correcta (delante de O):",
+      "options": ["escojo", "escogo", "escójo"],
+      "answer": "escojo",
+      "explanation": "Delante de A u O, la G cambia a J para mantener el sonido: escojo."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["proteger", "protejer", "protegér"],
+      "answer": "proteger",
+      "explanation": "Verbo acabado en -ger: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["coger", "cojer", "cogér"],
+      "answer": "coger",
+      "explanation": "Verbo acabado en -ger: se escribe con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["recoger", "recojer", "recogér"],
+      "answer": "recoger",
+      "explanation": "Verbo acabado en -ger: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["escoger", "escojer", "escogér"],
+      "answer": "escoger",
+      "explanation": "Verbo acabado en -ger: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["emerger", "emerjer", "emergér"],
+      "answer": "emerger",
+      "explanation": "Verbo acabado en -ger: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sumergir", "sumerjir", "sumergír"],
+      "answer": "sumergir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dirigir", "dirijir", "dirigír"],
+      "answer": "dirigir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["elegir", "elejir", "elegír"],
+      "answer": "elegir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["exigir", "exijir", "exigír"],
+      "answer": "exigir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["fingir", "finjir", "fingír"],
+      "answer": "fingir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["surgir", "surjir", "surgír"],
+      "answer": "surgir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["rugir", "rujir", "rugír"],
+      "answer": "rugir",
+      "explanation": "Verbo acabado en -gir: con G."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["destejer", "desteger", "destejér"],
+      "answer": "destejer",
+      "explanation": "Derivado de tejer (excepción): con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["crujido", "crugido", "crujído"],
+      "answer": "crujido",
+      "explanation": "Derivado de crujir (excepción): con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dirijo", "dirigo", "diríxo"],
+      "answer": "dirijo",
+      "explanation": "Delante de O cambia G por J: dirijo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["proteja", "protega", "protéja"],
+      "answer": "proteja",
+      "explanation": "Delante de A cambia G por J: proteja."
+    }
+  ]
+}

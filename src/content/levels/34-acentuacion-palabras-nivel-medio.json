@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 34,
+  "block": 3,
+  "title": "Acentuación palabras (nivel medio)",
+  "boss": false,
+  "rule": {
+    "summary": "Cuidado con los cambios de sílaba tónica al formar el plural: examen -> exámenes, joven -> jóvenes, carácter -> caracteres.",
+    "examples": ["márgenes", "imágenes", "intereses"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es el plural correcto de «joven»?",
+      "options": ["jóvenes", "jovenes", "jovénes"],
+      "answer": "jóvenes",
+      "explanation": "Al pasar al plural se convierte en esdrújula (jó-ve-nes) y lleva tilde."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mañana tenemos dos ___ importantes.",
+      "options": ["exámenes", "examenes", "examénes"],
+      "answer": "exámenes",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El márgen izquierdo de la hoja debe ser de dos centímetros.",
+      "errorWord": "márgen",
+      "explanation": "«Margen» es llana acabada en N (no lleva tilde; sí «márgenes»)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala el plural correcto de «carácter»:",
+      "options": ["caracteres", "carácteres", "caractéres"],
+      "answer": "caracteres",
+      "explanation": "En plural cambia la sílaba tónica a -te-, convirtiéndose en llana acabada en S (sin tilde)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["volúmenes", "volumenes", "voluménes"],
+      "answer": "volúmenes",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["márgenes", "margenes", "margénes"],
+      "answer": "márgenes",
+      "explanation": "Plural de margen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["imágenes", "imagenes", "imagénes"],
+      "answer": "imágenes",
+      "explanation": "Plural de imagen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["orígenes", "origenes", "origénes"],
+      "answer": "orígenes",
+      "explanation": "Plural de origen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["resúmenes", "resumenes", "resuménes"],
+      "answer": "resúmenes",
+      "explanation": "Plural de resumen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["crímenes", "crimenes", "criménes"],
+      "answer": "crímenes",
+      "explanation": "Plural de crimen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["gérmenes", "germenes", "germénes"],
+      "answer": "gérmenes",
+      "explanation": "Plural de germen: esdrújula con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["espécimen", "especimen", "especímen"],
+      "answer": "espécimen",
+      "explanation": "Esdrújula en singular: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["especímenes", "espécimenes", "especimenes"],
+      "answer": "especímenes",
+      "explanation": "Cambia la sílaba tónica al plural: especímenes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["interés", "interes", "ínteres"],
+      "answer": "interés",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["intereses", "interéses", "íntereses"],
+      "answer": "intereses",
+      "explanation": "En plural es llana acabada en S: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cortés", "cortes (amable)", "córtes"],
+      "answer": "cortés",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["corteses", "cortéses", "córteses"],
+      "answer": "corteses",
+      "explanation": "En plural es llana acabada en S: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["francés", "frances", "fránces"],
+      "answer": "francés",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["franceses", "francéses", "fránceses"],
+      "answer": "franceses",
+      "explanation": "En plural es llana acabada en S: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["volumen", "volúmen", "volumén"],
+      "answer": "volumen",
+      "explanation": "Llana terminada en N: sin tilde."
+    }
+  ]
+}

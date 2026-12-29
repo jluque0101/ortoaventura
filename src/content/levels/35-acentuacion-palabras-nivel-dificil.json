@@ -1,0 +1,157 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 35,
+  "block": 3,
+  "title": "Acentuación palabras (nivel difícil)",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras llanas terminadas en grupo consonántico llevan tilde (bíceps, récords, cómics). También las esdrújulas como régimen -> regímenes.",
+    "examples": ["tríceps", "tórax", "hábitat"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Por qué lleva tilde la palabra «bíceps»?",
+      "options": [
+        "Porque es llana terminada en grupo consonántico (-ps)",
+        "Porque es aguda",
+        "Porque es esdrújula"
+      ],
+      "answer": "Porque es llana terminada en grupo consonántico (-ps)",
+      "explanation": "Las llanas acabadas en más de una consonante llevan tilde."
+    },
+    {
+      "type": "fill",
+      "prompt": "El atleta batió varios ___ mundiales.",
+      "options": ["récords", "records", "recórds"],
+      "answer": "récords",
+      "explanation": "Llana acabada en grupo consonántico (-rds): lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El médico le recomendó cambiar de regimen alimenticio.",
+      "errorWord": "regimen",
+      "explanation": "Es esdrújula (ré-gi-men): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala el plural correcto de «régimen»:",
+      "options": ["regímenes", "régimenes", "regimenes"],
+      "answer": "regímenes",
+      "explanation": "La sílaba tónica se desplaza a -gi-: regímenes."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["cómics", "comics", "comícs"],
+      "answer": "cómics",
+      "explanation": "Llana terminada en -cs: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tríceps", "triceps", "tricéps"],
+      "answer": "tríceps",
+      "explanation": "Llana terminada en grupo consonántico (-ps): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["fórceps", "forceps", "forcéps"],
+      "answer": "fórceps",
+      "explanation": "Llana terminada en grupo consonántico (-ps): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cíborgs", "ciborgs", "cibórgs"],
+      "answer": "cíborgs",
+      "explanation": "Llana terminada en -gs: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["wéstern", "western", "westérn"],
+      "answer": "wéstern",
+      "explanation": "Llana terminada en -rn: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["accésit", "accesit", "accesít"],
+      "answer": "accésit",
+      "explanation": "Llana terminada en T: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["déficit", "deficit", "deficít"],
+      "answer": "déficit",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["superávit", "superavit", "superavít"],
+      "answer": "superávit",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hábitat", "habitat", "habitát"],
+      "answer": "hábitat",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["currículum", "curriculum", "curriculúm"],
+      "answer": "currículum",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["memorándum", "memorandum", "memorandúm"],
+      "answer": "memorándum",
+      "explanation": "Llana terminada en M: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["referéndum", "referendum", "referendúm"],
+      "answer": "referéndum",
+      "explanation": "Llana terminada en M: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ultimátum", "ultimatum", "ultimatúm"],
+      "answer": "ultimátum",
+      "explanation": "Llana terminada en M: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["clímax", "climax", "climáx"],
+      "answer": "clímax",
+      "explanation": "Llana terminada en X: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["tórax", "torax", "toráx"],
+      "answer": "tórax",
+      "explanation": "Llana terminada en X: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["fénix", "fenix", "feníx"],
+      "answer": "fénix",
+      "explanation": "Llana terminada en X: lleva tilde."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 1,
+  "block": 1,
+  "title": "Nombres y apellidos",
+  "boss": false,
+  "rule": {
+    "summary": "Los nombres propios de persona, apellidos y apodos llevan mayúscula inicial. Las preposiciones y artículos intermedios (de, del, la) van en minúscula.",
+    "examples": ["Federico García Lorca", "Juan de la Cruz", "Alfonso X el Sabio"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estas opciones está escrita correctamente según la RAE?",
+      "options": ["Elena García Morales", "elena garcía morales", "Elena garcía Morales"],
+      "answer": "Elena García Morales",
+      "explanation": "Los nombres propios de persona y los apellidos comienzan siempre por mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la forma correcta:",
+      "options": ["Juan de la Cruz", "Juan De La Cruz", "juan de la cruz"],
+      "answer": "Juan de la Cruz",
+      "explanation": "Las preposiciones y artículos antepuestos a un apellido se escriben con minúscula."
+    },
+    {
+      "type": "fill",
+      "prompt": "El autor del Quijote fue Miguel de ___.",
+      "options": ["Cervantes", "cervantes", "CERVANTES"],
+      "answer": "Cervantes",
+      "explanation": "Los apellidos se escriben con inicial mayúscula."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita en la oración:",
+      "sentence": "Ayer conocimos a la escritora Laura gallego en la feria.",
+      "errorWord": "gallego",
+      "explanation": "«Gallego» funciona aquí como apellido y debe escribirse con mayúscula inicial: Gallego."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente este apodo histórico?",
+      "options": ["Alfonso X el Sabio", "Alfonso X El Sabio", "alfonso X el sabio"],
+      "answer": "Alfonso X el Sabio",
+      "explanation": "En los apodos o sobrenombres, el artículo va en minúscula y el apelativo en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Federico García Lorca", "federico garcía lorca", "Federico garcía Lorca"],
+      "answer": "Federico García Lorca",
+      "explanation": "Los nombres y apellidos llevan mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Teresa de Jesús", "Teresa De Jesús", "teresa de jesús"],
+      "answer": "Teresa de Jesús",
+      "explanation": "La preposición «de» entre nombre y apellido va en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Isabel la Católica", "Isabel La Católica", "isabel la católica"],
+      "answer": "Isabel la Católica",
+      "explanation": "En los apodos reales, el artículo va en minúscula y el apelativo en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Pedro de la Rosa", "Pedro De La Rosa", "pedro de la rosa"],
+      "answer": "Pedro de la Rosa",
+      "explanation": "Preposición y artículo delante de apellido van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Clara Campoamor", "clara campoamor", "Clara campoamor"],
+      "answer": "Clara Campoamor",
+      "explanation": "Nombre y primer apellido se escriben con mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Juana I de Castilla", "Juana I De Castilla", "juana I de castilla"],
+      "answer": "Juana I de Castilla",
+      "explanation": "Los nombres propios de persona y territorio llevan mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Guzmán el Bueno", "Guzmán El Bueno", "guzmán el bueno"],
+      "answer": "Guzmán el Bueno",
+      "explanation": "El artículo en los sobrenombres se escribe con minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Sofía Álvarez del Castillo", "Sofía Álvarez Del Castillo", "sofía álvarez del castillo"],
+      "answer": "Sofía Álvarez del Castillo",
+      "explanation": "La contracción «del» delante del apellido va en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Antonio Machado", "antonio machado", "Antonio machado"],
+      "answer": "Antonio Machado",
+      "explanation": "Los nombres y apellidos siempre comienzan con mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Sancho Panza", "sancho panza", "Sancho panza"],
+      "answer": "Sancho Panza",
+      "explanation": "Los nombres de personajes literarios llevan mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Dulcinea del Toboso", "Dulcinea Del Toboso", "dulcinea del toboso"],
+      "answer": "Dulcinea del Toboso",
+      "explanation": "«Del» va en minúscula y «Toboso» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Lope de Vega", "Lope De Vega", "lope de vega"],
+      "answer": "Lope de Vega",
+      "explanation": "La preposición «de» ante apellido se escribe con minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Rosalía de Castro", "Rosalía De Castro", "rosalía de castro"],
+      "answer": "Rosalía de Castro",
+      "explanation": "Nombre propio y apellido llevan mayúscula; «de» va en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Alejandro Magno", "alejandro magno", "Alejandro magno"],
+      "answer": "Alejandro Magno",
+      "explanation": "Los sobrenombres históricos llevan mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["María Zambrano", "maría zambrano", "María zambrano"],
+      "answer": "María Zambrano",
+      "explanation": "Nombre propio y apellido comienzan con mayúscula."
+    }
+  ]
+}

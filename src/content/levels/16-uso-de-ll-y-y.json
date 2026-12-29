@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 16,
+  "block": 2,
+  "title": "Uso de ll y y",
+  "boss": false,
+  "rule": {
+    "summary": "Se escriben con LL las palabras terminadas en -illo, -illa (castillo, silla). Se escriben con Y las que contienen la sílaba -yec- y formas como yendo o cayeron.",
+    "examples": ["bocadillo", "proyectil", "yendo"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra correcta:",
+      "options": ["castillo", "castiyo", "kastillo"],
+      "answer": "castillo",
+      "explanation": "Las palabras terminadas en -illo e -illa se escriben con LL."
+    },
+    {
+      "type": "fill",
+      "prompt": "El ___ espacial despegó sin problemas.",
+      "options": ["proyectil", "prollectil", "proyectíl"],
+      "answer": "proyectil",
+      "explanation": "Las palabras que contienen la sílaba -yec- se escriben con Y."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Íbamos llendo hacia la biblioteca cuando empezó a llover.",
+      "errorWord": "llendo",
+      "explanation": "El gerundio del verbo ir se escribe con Y: yendo."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["trayecto", "trallecto", "trajecto"],
+      "answer": "trayecto",
+      "explanation": "Contiene la sílaba -yec-, por lo tanto va con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción correcta:",
+      "options": ["maravilla", "maraviya", "marabilla"],
+      "answer": "maravilla",
+      "explanation": "Termina en -illa, por lo tanto se escribe con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bocadillo", "bocadiyo", "vocadillo"],
+      "answer": "bocadillo",
+      "explanation": "Terminada en -illo: se escribe con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["silla", "siya", "sílla"],
+      "answer": "silla",
+      "explanation": "Terminada en -illa: se escribe con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tortilla", "tortiya", "tortílla"],
+      "answer": "tortilla",
+      "explanation": "Terminada en -illa: con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cepillo", "cepiyo", "zepillo"],
+      "answer": "cepillo",
+      "explanation": "Terminada en -illo: con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["proyecto", "prollecto", "projecto"],
+      "answer": "proyecto",
+      "explanation": "Contiene la sílaba -yec-: se escribe con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["inyección", "inllección", "inyeción"],
+      "answer": "inyección",
+      "explanation": "Contiene -yec- y familia de inyectar (-ct-): inyección."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["trayectoria", "trallectoria", "trajectoria"],
+      "answer": "trayectoria",
+      "explanation": "Contiene la sílaba -yec-: con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["abyecto", "abllecto", "abjecto"],
+      "answer": "abyecto",
+      "explanation": "Contiene -yec-: con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cayeron", "calleron", "cayerón"],
+      "answer": "cayeron",
+      "explanation": "Pretérito de caer sin LL en el infinitivo: con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["leyeron", "lelleron", "leyerón"],
+      "answer": "leyeron",
+      "explanation": "Pretérito de leer sin LL en el infinitivo: con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["construyeron", "construlleron", "construyerón"],
+      "answer": "construyeron",
+      "explanation": "Pretérito de construir: se escribe con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["oyeron", "olleron", "oyerón"],
+      "answer": "oyeron",
+      "explanation": "Pretérito de oír: se escribe con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["armadillo", "armadiyo", "armadíllo"],
+      "answer": "armadillo",
+      "explanation": "Terminada en -illo: con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["zapatilla", "zapatiya", "sapatilla"],
+      "answer": "zapatilla",
+      "explanation": "Terminada en -illa: con LL."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["desayuno", "desalluno", "desayúno"],
+      "answer": "desayuno",
+      "explanation": "Se escribe con Y: desayuno."
+    }
+  ]
+}

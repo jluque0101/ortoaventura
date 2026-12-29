@@ -1,0 +1,169 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 39,
+  "block": 3,
+  "title": "Palabras interrogativas y exclamativas",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras qué, quién, cuál, cómo, dónde, cuándo y cuánto llevan tilde cuando introducen preguntas o exclamaciones directas e indirectas.",
+    "examples": ["¿Dónde estás?", "No sé quién vino", "¡Cuánto me alegro!"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la oración interrogativa bien escrita:",
+      "options": [
+        "¿Dónde has guardado la brújula?",
+        "¿Donde has guardado la brújula?",
+        "¿Dondé has guardado la brújula?"
+      ],
+      "answer": "¿Dónde has guardado la brújula?",
+      "explanation": "Los interrogativos llevan tilde tanto en preguntas directas como indirectas."
+    },
+    {
+      "type": "fill",
+      "prompt": "No sé ___ vendrá mañana a la excursión.",
+      "options": ["quién", "quien", "quiénes"],
+      "answer": "quién",
+      "explanation": "Pregunta indirecta: lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "¡Cuanto me alegro de verte de nuevo!",
+      "errorWord": "¡Cuanto",
+      "explanation": "En sentido exclamativo lleva tilde: ¡Cuánto!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción correcta:",
+      "options": ["¿Cuál es tu isla favorita?", "¿Cual es tu isla favorita?", "¿Cuàl es tu isla favorita?"],
+      "answer": "¿Cuál es tu isla favorita?",
+      "explanation": "Interrogativo «cuál»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿En cuál de estas frases «como» NO lleva tilde?",
+      "options": ["Corre como el viento.", "¿Cómo has llegado hasta aquí?", "Dime cómo lo hiciste."],
+      "answer": "Corre como el viento.",
+      "explanation": "Aquí «como» es comparativo átono, no interrogativo ni exclamativo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¿Qué hora es?", "¿Que hora es?", "¿Què hora es?"],
+      "answer": "¿Qué hora es?",
+      "explanation": "Interrogativo directo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¿Quién llamó a la puerta?", "¿Quien llamó a la puerta?", "¿Quién llamo a la puerta?"],
+      "answer": "¿Quién llamó a la puerta?",
+      "explanation": "Interrogativo directo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¿Cuándo empieza el viaje?", "¿Cuando empieza el viaje?", "¿Cuándo empieza el viage?"],
+      "answer": "¿Cuándo empieza el viaje?",
+      "explanation": "Interrogativo de tiempo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¿Cuánto cuesta este libro?", "¿Cuanto cuesta este libro?", "¿Cuánto cuesta éste libro?"],
+      "answer": "¿Cuánto cuesta este libro?",
+      "explanation": "Interrogativo de cantidad: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡Qué alegría verte!", "¡Que alegría verte!", "¡Qué alegria verte!"],
+      "answer": "¡Qué alegría verte!",
+      "explanation": "Exclamativo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¡Cómo llueve hoy!", "¡Como llueve hoy!", "¡Cómo llueve hoi!"],
+      "answer": "¡Cómo llueve hoy!",
+      "explanation": "Exclamativo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡Dónde nos hemos metido!", "¡Donde nos hemos metido!", "¡Dónde nos hemos metído!"],
+      "answer": "¡Dónde nos hemos metido!",
+      "explanation": "Exclamativo: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Dime qué prefieres cenar.", "Dime que prefieres cenar.", "Díme qué prefieres cenar."],
+      "answer": "Dime qué prefieres cenar.",
+      "explanation": "Interrogativa indirecta: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["No sé cuándo volverán.", "No sé cuando volverán.", "No se cuándo volverán."],
+      "answer": "No sé cuándo volverán.",
+      "explanation": "Interrogativa indirecta: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Pregúntale cuánto tarda.", "Pregúntale cuanto tarda.", "Preguntale cuánto tarda."],
+      "answer": "Pregúntale cuánto tarda.",
+      "explanation": "Interrogativa indirecta: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El lugar donde nací es precioso.",
+        "El lugar dónde nací es precioso.",
+        "El lugar donde naci es precioso."
+      ],
+      "answer": "El lugar donde nací es precioso.",
+      "explanation": "Relativo átono (sin sentido interrogativo): sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Cuando llegues, avísame.", "Cuándo llegues, avísame.", "Cuando llegues, avisame."],
+      "answer": "Cuando llegues, avísame.",
+      "explanation": "Conjunción temporal átona: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Quien calla, otorga.", "Quién calla, otorga.", "Quien cálla, otorga."],
+      "answer": "Quien calla, otorga.",
+      "explanation": "Relativo átono: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "El libro que leí me encantó.",
+        "El libro qué leí me encantó.",
+        "El libro que lei me encantó."
+      ],
+      "answer": "El libro que leí me encantó.",
+      "explanation": "Pronombre relativo átono: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Explícame cómo lo resolviste.",
+        "Explícame como lo resolviste.",
+        "Explicame cómo lo resolviste."
+      ],
+      "answer": "Explícame cómo lo resolviste.",
+      "explanation": "Interrogativa indirecta: lleva tilde."
+    }
+  ]
+}

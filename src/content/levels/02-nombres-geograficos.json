@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 2,
+  "block": 1,
+  "title": "Nombres geográficos",
+  "boss": false,
+  "rule": {
+    "summary": "Los nombres propios de países, ciudades, ríos, mares o montañas llevan mayúscula; los sustantivos genéricos (río, mar, sierra) van en minúscula.",
+    "examples": ["río Guadalquivir", "mar Mediterráneo", "El Salvador"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es la grafía correcta?",
+      "options": ["río Guadalquivir", "Río Guadalquivir", "río guadalquivir"],
+      "answer": "río Guadalquivir",
+      "explanation": "Los nombres comunes genéricos como «río» van en minúscula; el nombre propio «Guadalquivir», en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["sierra Nevada", "Sierra nevada", "sierra nevada"],
+      "answer": "sierra Nevada",
+      "explanation": "El término genérico «sierra» va en minúscula y el específico «Nevada» en mayúscula."
+    },
+    {
+      "type": "fill",
+      "prompt": "Navegamos por el océano ___ rumbo a América.",
+      "options": ["Atlántico", "atlántico", "ATLÁNTICO"],
+      "answer": "Atlántico",
+      "explanation": "Los nombres propios de océanos y mares llevan mayúscula inicial."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El Monte Everest es la cima más alta de Asia.",
+      "errorWord": "Monte",
+      "explanation": "El sustantivo común «monte» debe escribirse con minúscula: monte Everest."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["El Salvador", "el Salvador", "El salvador"],
+      "answer": "El Salvador",
+      "explanation": "Cuando el artículo forma parte oficial del nombre del país (El Salvador), va con mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["mar Mediterráneo", "Mar Mediterráneo", "mar mediterráneo"],
+      "answer": "mar Mediterráneo",
+      "explanation": "«Mar» es sustantivo común (minúscula) y «Mediterráneo» es propio (mayúscula)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cordillera de los Andes", "Cordillera de los Andes", "cordillera de los andes"],
+      "answer": "cordillera de los Andes",
+      "explanation": "«Cordillera» va en minúscula y «Andes» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cabo de Gata", "Cabo de Gata", "cabo de gata"],
+      "answer": "cabo de Gata",
+      "explanation": "El accidente geográfico «cabo» va en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["estrecho de Gibraltar", "Estrecho de Gibraltar", "estrecho de gibraltar"],
+      "answer": "estrecho de Gibraltar",
+      "explanation": "«Estrecho» es nombre común genérico y va en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["golfo de Vizcaya", "Golfo de Vizcaya", "golfo de vizcaya"],
+      "answer": "golfo de Vizcaya",
+      "explanation": "«Golfo» va en minúscula y «Vizcaya» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["península ibérica", "Península Ibérica", "península Ibérica"],
+      "answer": "península ibérica",
+      "explanation": "Según la RAE, «península ibérica» se escribe íntegramente en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["islas Baleares", "Islas Baleares", "islas baleares"],
+      "answer": "islas Baleares",
+      "explanation": "«Islas» va en minúscula y «Baleares» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["volcán Teide", "Volcán Teide", "volcán teide"],
+      "answer": "volcán Teide",
+      "explanation": "«Volcán» es sustantivo común; «Teide» es nombre propio."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["desierto del Sahara", "Desierto del Sahara", "desierto del sahara"],
+      "answer": "desierto del Sahara",
+      "explanation": "«Desierto» va en minúscula y «Sahara» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["río Ebro", "Río Ebro", "río ebro"],
+      "answer": "río Ebro",
+      "explanation": "Los nombres genéricos como «río» van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["La Rioja", "la Rioja", "La rioja"],
+      "answer": "La Rioja",
+      "explanation": "El artículo «La» forma parte del nombre oficial de la comunidad."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Costa Rica", "costa Rica", "Costa rica"],
+      "answer": "Costa Rica",
+      "explanation": "Ambos términos forman parte del nombre oficial del país."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["océano Pacífico", "Océano Pacífico", "océano pacífico"],
+      "answer": "océano Pacífico",
+      "explanation": "«Océano» va en minúscula y «Pacífico» en mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["sierra Morena", "Sierra Morena", "sierra morena"],
+      "answer": "sierra Morena",
+      "explanation": "«Sierra» es genérico (minúscula) y «Morena» es específico (mayúscula)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bahía de Cádiz", "Bahía de Cádiz", "bahía de cádiz"],
+      "answer": "bahía de Cádiz",
+      "explanation": "«Bahía» va en minúscula y «Cádiz» en mayúscula."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 30,
+  "block": 3,
+  "title": "Palabras llanas",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras llanas (tónica en la penúltima sílaba) llevan tilde cuando NO terminan en vocal, ni en N, ni en S.",
+    "examples": ["césped", "lápiz", "examen (sin tilde)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Por qué lleva tilde «césped»?",
+      "options": ["Porque es llana y no termina en vocal, N ni S", "Porque es aguda", "Porque termina en D"],
+      "answer": "Porque es llana y no termina en vocal, N ni S",
+      "explanation": "Las llanas llevan tilde cuando acaban en consonante distinta de N o S."
+    },
+    {
+      "type": "fill",
+      "prompt": "Necesito sacar punta a este ___.",
+      "options": ["lápiz", "lapiz", "lapíz"],
+      "answer": "lápiz",
+      "explanation": "Palabra llana terminada en Z: lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El exámen de lengua fue muy interesante.",
+      "errorWord": "exámen",
+      "explanation": "«Examen» es llana terminada en N, por lo que NO lleva tilde (sí la lleva «exámenes»)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra llana bien escrita:",
+      "options": ["azúcar", "azucar", "azucár"],
+      "answer": "azúcar",
+      "explanation": "Llana terminada en R: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["álbum", "album", "albúm"],
+      "answer": "álbum",
+      "explanation": "Llana terminada en M: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["árbol", "arbol", "arból"],
+      "answer": "árbol",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["mármol", "marmol", "marmól"],
+      "answer": "mármol",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["túnel", "tunel", "tunél"],
+      "answer": "túnel",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ángel", "angel", "angél"],
+      "answer": "ángel",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cárcel", "carcel", "carcél"],
+      "answer": "cárcel",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["fémur", "femur", "femúr"],
+      "answer": "fémur",
+      "explanation": "Llana terminada en R: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cráter", "crater", "cratér"],
+      "answer": "cráter",
+      "explanation": "Llana terminada en R: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["néctar", "nectar", "nectár"],
+      "answer": "néctar",
+      "explanation": "Llana terminada en R: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["carácter", "caracter", "caractér"],
+      "answer": "carácter",
+      "explanation": "Llana terminada en R: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cáliz", "caliz", "calíz"],
+      "answer": "cáliz",
+      "explanation": "Llana terminada en Z: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["fértil", "fertil", "fertíl"],
+      "answer": "fértil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dócil", "docil", "docíl"],
+      "answer": "dócil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["crisis", "crísis", "crisís"],
+      "answer": "crisis",
+      "explanation": "Llana terminada en S: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["lunes", "lúnes", "lunés"],
+      "answer": "lunes",
+      "explanation": "Llana terminada en S: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["resumen", "resúmen", "resumén"],
+      "answer": "resumen",
+      "explanation": "Llana terminada en N: sin tilde."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# docker compose up            development server with hot reload on http://localhost:5173
+# docker compose run --rm dev npm test     run any npm script inside the container
+# docker compose --profile prod up --build web     the production build on http://localhost:8080
+
+services:
+  dev:
+    build:
+      context: .
+      target: dev
+    ports:
+      - '5173:5173'
+    volumes:
+      # Edit on the host, reload in the container.
+      - .:/app
+      # Keep the container's own node_modules instead of the host's.
+      - node_modules:/app/node_modules
+
+  web:
+    profiles: [prod]
+    build:
+      context: .
+      target: prod
+      args:
+        # Taken from the shell. All optional; see .env.example for what each one does.
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_PUBLISHABLE_KEY: ${VITE_SUPABASE_PUBLISHABLE_KEY:-}
+        VITE_TEACHER_PIN: ${VITE_TEACHER_PIN:-}
+    ports:
+      - '8080:8080'
+
+volumes:
+  node_modules:

@@ -1,0 +1,157 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 37,
+  "block": 3,
+  "title": "Acentuación de hiatos",
+  "boss": false,
+  "rule": {
+    "summary": "Los hiatos formados por vocal abierta + vocal cerrada tónica (í, ú) llevan tilde SIEMPRE sobre la cerrada, aunque no cumplan las reglas generales.",
+    "examples": ["raíz", "baúl", "búho"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Por qué lleva tilde «raíz»?",
+      "options": [
+        "Porque tiene un hiato de vocal abierta + cerrada tónica",
+        "Porque es aguda acabada en Z",
+        "Porque es esdrújula"
+      ],
+      "answer": "Porque tiene un hiato de vocal abierta + cerrada tónica",
+      "explanation": "Los hiatos formados por vocal cerrada tónica (í, ú) + abierta llevan tilde siempre."
+    },
+    {
+      "type": "fill",
+      "prompt": "Guardamos los disfraces antiguos en el ___.",
+      "options": ["baúl", "baul", "bául"],
+      "answer": "baúl",
+      "explanation": "Hiato con vocal cerrada tónica (ú): lleva tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Hace mucho frio en la cubierta del barco.",
+      "errorWord": "frio",
+      "explanation": "Hiato í-o: lleva tilde en la I (frío)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra con hiato bien acentuada:",
+      "options": ["búho", "buho", "buhó"],
+      "answer": "búho",
+      "explanation": "La H intercalada no impide el hiato: búho."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["sonreír", "sonreir", "sónreir"],
+      "answer": "sonreír",
+      "explanation": "Hiato e-í: lleva tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["país", "pais", "páis"],
+      "answer": "país",
+      "explanation": "Hiato con vocal cerrada tónica (í): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["maíz", "maiz", "máiz"],
+      "answer": "maíz",
+      "explanation": "Hiato con vocal cerrada tónica (í): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ataúd", "ataud", "atáud"],
+      "answer": "ataúd",
+      "explanation": "Hiato con vocal cerrada tónica (ú): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["laúd", "laud", "láud"],
+      "answer": "laúd",
+      "explanation": "Hiato con vocal cerrada tónica (ú): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["grúa", "grua", "gruá"],
+      "answer": "grúa",
+      "explanation": "Hiato ú-a: tilde en la U."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["púa", "pua", "puá"],
+      "answer": "púa",
+      "explanation": "Hiato ú-a: tilde en la U."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["día", "dia", "diá"],
+      "answer": "día",
+      "explanation": "Hiato í-a: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["tío", "tio", "tió"],
+      "answer": "tío",
+      "explanation": "Hiato í-o: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["río", "rio (corriente de agua)", "rió"],
+      "answer": "río",
+      "explanation": "Hiato í-o: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["poesía", "poesia", "poesiá"],
+      "answer": "poesía",
+      "explanation": "Hiato í-a: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["geografía", "geografia", "geografiá"],
+      "answer": "geografía",
+      "explanation": "Hiato í-a: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["vehículo", "vehiculo", "vehicúlo"],
+      "answer": "vehículo",
+      "explanation": "Hiato con H intercalada y esdrújula: vehículo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["prohíbo", "prohibo", "próhibo"],
+      "answer": "prohíbo",
+      "explanation": "Hiato con H intercalada (o-í): tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["reír", "reir", "réir"],
+      "answer": "reír",
+      "explanation": "Hiato e-í: tilde en la I."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["oír", "oir", "óir"],
+      "answer": "oír",
+      "explanation": "Hiato o-í: tilde en la I."
+    }
+  ]
+}

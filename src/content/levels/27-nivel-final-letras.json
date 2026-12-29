@@ -1,0 +1,12 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 27,
+  "block": 2,
+  "title": "NIVEL FINAL LETRAS",
+  "boss": true,
+  "rule": {
+    "summary": "¡Jefe Final del Archipiélago II! Demuestra tu dominio absoluto de todas las letras en 25 retos variados.",
+    "examples": ["B/V y G/J", "H, LL/Y, R/RR", "X/S y -CC-"]
+  },
+  "questions": []
+}

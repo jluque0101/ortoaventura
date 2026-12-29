@@ -1,0 +1,165 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 4,
+  "block": 1,
+  "title": "Títulos de obras (canciones, poesías…)",
+  "boss": false,
+  "rule": {
+    "summary": "En español, los títulos de libros, películas o canciones llevan mayúscula solo en la primera palabra y en los nombres propios que contengan.",
+    "examples": ["Cien años de soledad", "Don Quijote de la Mancha"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente el título de esta novela?",
+      "options": ["Cien años de soledad", "Cien Años De Soledad", "cien años de soledad"],
+      "answer": "Cien años de soledad",
+      "explanation": "En español, solo la primera palabra del título y los nombres propios llevan mayúscula."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita en el título:",
+      "sentence": "Leímos el libro La Sombra del viento en clase.",
+      "errorWord": "Sombra",
+      "explanation": "En títulos de obras, solo la primera palabra lleva mayúscula: La sombra del viento."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mi poema favorito es ___ de Gustavo Adolfo Bécquer.",
+      "options": ["Rimas y leyendas", "Rimas Y Leyendas", "rimas y leyendas"],
+      "answer": "Rimas y leyendas",
+      "explanation": "Solo se escribe con mayúscula la inicial de la primera palabra del título."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala el título bien escrito:",
+      "options": [
+        "Crónica de una muerte anunciada",
+        "Crónica De Una Muerte Anunciada",
+        "crónica de una muerte anunciada"
+      ],
+      "answer": "Crónica de una muerte anunciada",
+      "explanation": "Norma RAE: mayúscula únicamente en la primera letra del título."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué título es correcto?",
+      "options": ["El señor de los anillos", "El Señor De Los Anillos", "El señor de los Anillos"],
+      "answer": "El señor de los anillos",
+      "explanation": "Solo la palabra inicial «El» lleva mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["La casa de Bernarda Alba", "La Casa De Bernarda Alba", "La casa de bernarda alba"],
+      "answer": "La casa de Bernarda Alba",
+      "explanation": "Mayúscula en la primera palabra y en el nombre propio «Bernarda Alba»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Don Quijote de la Mancha", "Don Quijote De La Mancha", "Don quijote de la mancha"],
+      "answer": "Don Quijote de la Mancha",
+      "explanation": "Mayúscula inicial y en los nombres propios «Quijote» y «Mancha»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["El principito", "El Principito", "el principito"],
+      "answer": "El principito",
+      "explanation": "Solo la primera palabra del título lleva mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["La isla del tesoro", "La Isla Del Tesoro", "la isla del tesoro"],
+      "answer": "La isla del tesoro",
+      "explanation": "En español solo lleva mayúscula la inicial del título."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Viaje al centro de la Tierra",
+        "Viaje Al Centro De La Tierra",
+        "Viaje al centro de la tierra"
+      ],
+      "answer": "Viaje al centro de la Tierra",
+      "explanation": "«Tierra» lleva mayúscula por ser nombre propio del planeta."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Veinte mil leguas de viaje submarino",
+        "Veinte Mil Leguas De Viaje Submarino",
+        "veinte mil leguas de viaje submarino"
+      ],
+      "answer": "Veinte mil leguas de viaje submarino",
+      "explanation": "Solo la palabra inicial «Veinte» lleva mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["La vida es sueño", "La Vida Es Sueño", "la vida es sueño"],
+      "answer": "La vida es sueño",
+      "explanation": "Mayúscula únicamente en la primera letra del título."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Bodas de sangre", "Bodas De Sangre", "bodas de sangre"],
+      "answer": "Bodas de sangre",
+      "explanation": "Solo la primera palabra lleva mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Platero y yo", "Platero Y Yo", "platero y yo"],
+      "answer": "Platero y yo",
+      "explanation": "«Platero» lleva mayúscula por ser inicio de título y nombre propio."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Campos de Castilla", "Campos De Castilla", "campos de castilla"],
+      "answer": "Campos de Castilla",
+      "explanation": "Mayúscula al inicio del título y en el topónimo «Castilla»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["El lazarillo de Tormes", "El Lazarillo De Tormes", "El lazarillo de tormes"],
+      "answer": "El lazarillo de Tormes",
+      "explanation": "Mayúscula inicial y en el nombre propio «Tormes»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Luces de bohemia", "Luces De Bohemia", "luces de bohemia"],
+      "answer": "Luces de bohemia",
+      "explanation": "Solo la palabra inicial «Luces» lleva mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["La Regenta", "La regenta", "la Regenta"],
+      "answer": "La Regenta",
+      "explanation": "Mayúscula inicial del título y del apodo «Regenta»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Cinco horas con Mario", "Cinco Horas Con Mario", "Cinco horas con mario"],
+      "answer": "Cinco horas con Mario",
+      "explanation": "Mayúscula inicial y en el nombre propio «Mario»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["El camino", "El Camino", "el camino"],
+      "answer": "El camino",
+      "explanation": "Solo la primera letra del título lleva mayúscula."
+    }
+  ]
+}

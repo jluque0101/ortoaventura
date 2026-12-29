@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 13,
+  "block": 2,
+  "title": "Uso de la h",
+  "boss": false,
+  "rule": {
+    "summary": "Llevan H inicial las palabras que empiezan por los diptongos hie-, hue- (hielo, huevo), por hum- + vocal y los prefijos hidro-, hiper-, hipo-.",
+    "examples": ["huellas", "humano", "hidratar"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estas palabras lleva H?",
+      "options": ["hielo", "ielo", "yelo"],
+      "answer": "hielo",
+      "explanation": "Las palabras que empiezan por los diptongos hie- y hue- llevan H inicial."
+    },
+    {
+      "type": "fill",
+      "prompt": "El médico nos recomendó ___ bien el cuerpo.",
+      "options": ["hidratar", "idratar", "hidrátar"],
+      "answer": "hidratar",
+      "explanation": "Las palabras que empiezan por el prefijo hidro- se escriben con H."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Encontramos las uellas del zorro en la nieve.",
+      "errorWord": "uellas",
+      "explanation": "Empieza por hue-, por tanto lleva H: huellas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra correcta:",
+      "options": ["humano", "umano", "humáno"],
+      "answer": "humano",
+      "explanation": "Las palabras que empiezan por hum- seguido de vocal llevan H."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["hipopótamo", "ipopótamo", "hipopotamo"],
+      "answer": "hipopótamo",
+      "explanation": "Empieza por hipo- y es esdrújula: hipopótamo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["huevo", "uevo", "güevo"],
+      "answer": "huevo",
+      "explanation": "Empieza por el diptongo hue-: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["huerto", "uerto", "güerto"],
+      "answer": "huerto",
+      "explanation": "Empieza por hue-: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["hierba", "ierba", "hierva"],
+      "answer": "hierba",
+      "explanation": "Empieza por hie-: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hierro", "ierro", "hieró"],
+      "answer": "hierro",
+      "explanation": "Empieza por hie-: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["humedad", "umedad", "humedád"],
+      "answer": "humedad",
+      "explanation": "Empieza por hum- seguido de vocal: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["humilde", "umilde", "humílde"],
+      "answer": "humilde",
+      "explanation": "Empieza por hum- + vocal: lleva H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["hidrógeno", "idrógeno", "hidrogeno"],
+      "answer": "hidrógeno",
+      "explanation": "Prefijo hidro-: se escribe con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hipermercado", "ipermercado", "hipermercádo"],
+      "answer": "hipermercado",
+      "explanation": "Prefijo hiper-: se escribe con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["hipoteca", "ipoteca", "hipotéca"],
+      "answer": "hipoteca",
+      "explanation": "Prefijo hipo-: se escribe con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["habitar", "abitar", "habitár"],
+      "answer": "habitar",
+      "explanation": "Verbo habitar y su familia: con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["hallazgo", "allazgo", "hallasgo"],
+      "answer": "hallazgo",
+      "explanation": "Derivado de hallar: con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hielo", "ielo", "yelo"],
+      "answer": "hielo",
+      "explanation": "Empieza por hie-: con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["huésped", "uésped", "huesped"],
+      "answer": "huésped",
+      "explanation": "Empieza por hue- y es llana en D: huésped."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hemisferio", "emisferio", "hemisfério"],
+      "answer": "hemisferio",
+      "explanation": "Prefijo hemi-: se escribe con H."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["hexágono", "exágono", "hexagono"],
+      "answer": "hexágono",
+      "explanation": "Prefijo hexa-: se escribe con H."
+    }
+  ]
+}

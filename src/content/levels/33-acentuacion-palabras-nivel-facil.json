@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 33,
+  "block": 3,
+  "title": "Acentuación palabras (nivel fácil)",
+  "boss": false,
+  "rule": {
+    "summary": "Practica las reglas generales de acentuación en palabras frecuentes: agudas en vocal/n/s, llanas en consonante distinta de n/s y esdrújulas.",
+    "examples": ["canción", "fácil", "pájaro"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien acentuada?",
+      "options": ["canción", "cancion", "cáncion"],
+      "answer": "canción",
+      "explanation": "Aguda terminada en N."
+    },
+    {
+      "type": "fill",
+      "prompt": "El ejercicio resultó muy ___ de resolver.",
+      "options": ["fácil", "facil", "facíl"],
+      "answer": "fácil",
+      "explanation": "Llana terminada en L."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Un pajaro azul se posó en la ventana.",
+      "errorWord": "pajaro",
+      "explanation": "Esdrújula: pájaro."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la correcta:",
+      "options": ["balón", "balon", "bálon"],
+      "answer": "balón",
+      "explanation": "Aguda terminada en N."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["trébol", "trebol", "treból"],
+      "answer": "trébol",
+      "explanation": "Llana terminada en L."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cajón", "cajon", "cájon"],
+      "answer": "cajón",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["limón", "limon", "límon"],
+      "answer": "limón",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["jardín", "jardin", "járdin"],
+      "answer": "jardín",
+      "explanation": "Aguda terminada en N: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["autobús", "autobus", "autóbus"],
+      "answer": "autobús",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["detrás", "detras", "détras"],
+      "answer": "detrás",
+      "explanation": "Aguda terminada en S: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["débil", "debil", "debíl"],
+      "answer": "débil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["móvil", "movil", "movíl"],
+      "answer": "móvil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["difícil", "dificil", "dificíl"],
+      "answer": "difícil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["inútil", "inutil", "inutíl"],
+      "answer": "inútil",
+      "explanation": "Llana terminada en L: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["música", "musica", "musíca"],
+      "answer": "música",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["fábrica", "fabrica (sustantivo)", "fabríca"],
+      "answer": "fábrica",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["mágico", "magico", "magíco"],
+      "answer": "mágico",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tímido", "timido", "timído"],
+      "answer": "tímido",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["público", "publico (sustantivo)", "publíco"],
+      "answer": "público",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["clásico", "clasico", "clasíco"],
+      "answer": "clásico",
+      "explanation": "Esdrújula: lleva tilde."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 20,
+  "block": 2,
+  "title": "Uso de x y s",
+  "boss": false,
+  "rule": {
+    "summary": "Se escribe X delante de pla-, ple-, pli-, plo-, pre-, pri-, pro- y en el prefijo extra-. Excepciones con S: espléndido, espontánea, estructura, estricto.",
+    "examples": ["explicar", "extraordinario", "espontánea"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra correcta:",
+      "options": ["explicar", "esplicar", "explicár"],
+      "answer": "explicar",
+      "explanation": "Se escribe X delante de las sílabas pla, ple, pli, plo, pre, pri, pro."
+    },
+    {
+      "type": "fill",
+      "prompt": "Hicimos un viaje ___ por toda Europa.",
+      "options": ["extraordinario", "estraordinario", "extraordinário"],
+      "answer": "extraordinario",
+      "explanation": "El prefijo extra- se escribe siempre con X."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Fue una decisión expontánea de toda la clase.",
+      "errorWord": "expontánea",
+      "explanation": "«Espontánea» es una excepción y se escribe con S, no con X."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["exprimir", "esprimir", "exprimír"],
+      "answer": "exprimir",
+      "explanation": "Delante de pri- se escribe X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la grafía correcta:",
+      "options": ["explorar", "esplorar", "explorár"],
+      "answer": "explorar",
+      "explanation": "Delante de plo- se escribe X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["expresar", "espresar", "expresár"],
+      "answer": "expresar",
+      "explanation": "Delante de pre- se escribe X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["explanada", "esplanada", "explanáda"],
+      "answer": "explanada",
+      "explanation": "Delante de pla- se escribe X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["explotar", "esplotar", "explotár"],
+      "answer": "explotar",
+      "explanation": "Delante de plo- se escribe X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["exalumno", "esalumno", "ex-alumno"],
+      "answer": "exalumno",
+      "explanation": "El prefijo ex- va unido y con X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["extraterrestre", "estraterrestre", "extraterréstre"],
+      "answer": "extraterrestre",
+      "explanation": "El prefijo extra- se escribe con X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["extranjero", "estranjero", "extrangero"],
+      "answer": "extranjero",
+      "explanation": "Empieza por extra-: se escribe con X."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["espléndido", "expléndido", "esplendido"],
+      "answer": "espléndido",
+      "explanation": "Excepción que se escribe con S: espléndido."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["estructura", "extructura", "estructúra"],
+      "answer": "estructura",
+      "explanation": "Se escribe con S: estructura."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["estricto", "extricto", "estrícto"],
+      "answer": "estricto",
+      "explanation": "Se escribe con S: estricto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["espectáculo", "expectáculo", "espectaculo"],
+      "answer": "espectáculo",
+      "explanation": "Se escribe con S (mirar): espectáculo."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["expectativa", "espectativa", "expectatíva"],
+      "answer": "expectativa",
+      "explanation": "Se escribe con X (esperar): expectativa."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["excursión", "escursión", "excursion"],
+      "answer": "excursión",
+      "explanation": "Se escribe con X: excursión."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["excavar", "escavar", "excabar"],
+      "answer": "excavar",
+      "explanation": "Se escribe con X: excavar."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["excepción", "escepción", "exceción"],
+      "answer": "excepción",
+      "explanation": "Con X y -cc- (familia de excepto): excepción."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["escaso", "excaso", "escáso"],
+      "answer": "escaso",
+      "explanation": "Se escribe con S: escaso."
+    }
+  ]
+}

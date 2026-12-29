@@ -1,0 +1,205 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 50,
+  "block": 4,
+  "title": "Vaya, valla y baya",
+  "boss": false,
+  "rule": {
+    "summary": "«Vaya» (con V e Y) es del verbo ir o exclamación. «Valla» (con V y LL) es un cercado o cartel. «Baya» (con B e Y) es un fruto carnoso.",
+    "examples": ["¡Vaya salto!", "saltó la valla", "baya silvestre"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "El caballo saltó la ___ de madera con facilidad.",
+      "options": ["valla", "vaya", "baya"],
+      "answer": "valla",
+      "explanation": "Cercado o cartel publicitario: valla (con V y LL)."
+    },
+    {
+      "type": "fill",
+      "prompt": "¡___ sorpresa nos hemos llevado al verte!",
+      "options": ["Vaya", "Valla", "Baya"],
+      "answer": "Vaya",
+      "explanation": "Exclamación o forma del verbo ir: Vaya (con V e Y)."
+    },
+    {
+      "type": "fill",
+      "prompt": "El pájaro se alimentó de una ___ roja del bosque.",
+      "options": ["baya", "vaya", "valla"],
+      "answer": "baya",
+      "explanation": "Fruto carnoso: baya (con B e Y)."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Espero que te valla muy bien en el concurso.",
+      "errorWord": "valla",
+      "explanation": "Del verbo ir: debe escribirse «vaya»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción impecable:",
+      "options": [
+        "Vaya salto dio por encima de la valla.",
+        "Valla salto dio por encima de la vaya.",
+        "Baya salto dio por encima de la valla."
+      ],
+      "answer": "Vaya salto dio por encima de la valla.",
+      "explanation": "¡Vaya! (exclamación) + valla (cercado)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¡Vaya día tan soleado hace!",
+        "¡Valla día tan soleado hace!",
+        "¡Baya día tan soleado hace!"
+      ],
+      "answer": "¡Vaya día tan soleado hace!",
+      "explanation": "Exclamación: Vaya (con V e Y)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Pintamos la valla del jardín de blanco.",
+        "Pintamos la vaya del jardín de blanco.",
+        "Pintamos la baya del jardín de blanco."
+      ],
+      "answer": "Pintamos la valla del jardín de blanco.",
+      "explanation": "Cercado: valla (con V y LL)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "La mora es una baya silvestre.",
+        "La mora es una vaya silvestre.",
+        "La mora es una valla silvestre."
+      ],
+      "answer": "La mora es una baya silvestre.",
+      "explanation": "Fruto carnoso: baya (con B e Y)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Dile que vaya por el camino corto.",
+        "Dile que valla por el camino corto.",
+        "Dile que baya por el camino corto."
+      ],
+      "answer": "Dile que vaya por el camino corto.",
+      "explanation": "Subjuntivo del verbo ir: vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Colocaron una valla publicitaria enorme.",
+        "Colocaron una vaya publicitaria enorme.",
+        "Colocaron una baya publicitaria enorme."
+      ],
+      "answer": "Colocaron una valla publicitaria enorme.",
+      "explanation": "Cartelera: valla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¡Vaya susto me diste!", "¡Valla susto me diste!", "¡Baya susto me diste!"],
+      "answer": "¡Vaya susto me diste!",
+      "explanation": "Exclamación: Vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El atleta saltó todas las vallas.",
+        "El atleta saltó todas las vayas.",
+        "El atleta saltó todas las bayas."
+      ],
+      "answer": "El atleta saltó todas las vallas.",
+      "explanation": "Obstáculos de atletismo: vallas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["No creo que vaya a llover.", "No creo que valla a llover.", "No creo que baya a llover."],
+      "answer": "No creo que vaya a llover.",
+      "explanation": "Verbo ir: vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El arándano es una baya muy sana.",
+        "El arándano es una vaya muy sana.",
+        "El arándano es una valla muy sana."
+      ],
+      "answer": "El arándano es una baya muy sana.",
+      "explanation": "Fruto: baya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¡Vaya invento tan ingenioso!",
+        "¡Valla invento tan ingenioso!",
+        "¡Baya invento tan ingenioso!"
+      ],
+      "answer": "¡Vaya invento tan ingenioso!",
+      "explanation": "Exclamación: Vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "La finca está rodeada por una valla.",
+        "La finca está rodeada por una vaya.",
+        "La finca está rodeada por una baya."
+      ],
+      "answer": "La finca está rodeada por una valla.",
+      "explanation": "Cercado: valla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Vaya usted con cuidado.", "Valla usted con cuidado.", "Baya usted con cuidado."],
+      "answer": "Vaya usted con cuidado.",
+      "explanation": "Imperativo de ir: Vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Recogimos bayas en el bosque.",
+        "Recogimos vayas en el bosque.",
+        "Recogimos vallas en el bosque."
+      ],
+      "answer": "Recogimos bayas en el bosque.",
+      "explanation": "Frutos silvestres: bayas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¡Vaya golazo marcó en el último minuto!",
+        "¡Valla golazo marcó en el último minuto!",
+        "¡Baya golazo marcó en el último minuto!"
+      ],
+      "answer": "¡Vaya golazo marcó en el último minuto!",
+      "explanation": "Exclamación: Vaya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Saltó la valla con agilidad.",
+        "Saltó la vaya con agilidad.",
+        "Saltó la baya con agilidad."
+      ],
+      "answer": "Saltó la valla con agilidad.",
+      "explanation": "Cercado: valla."
+    }
+  ]
+}

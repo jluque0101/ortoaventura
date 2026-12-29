@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 28,
+  "block": 3,
+  "title": "Tipos de palabra: aguda, llana y esdrújula",
+  "boss": false,
+  "rule": {
+    "summary": "Según la posición de su sílaba tónica, las palabras son agudas (última sílaba), llanas (penúltima) o esdrújulas (antepenúltima).",
+    "examples": ["camión (aguda)", "árbol (llana)", "brújula (esdrújula)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Qué tipo de palabra es «brújula»?",
+      "options": ["Esdrújula", "Llana", "Aguda"],
+      "answer": "Esdrújula",
+      "explanation": "Su sílaba tónica es la antepenúltima (brú-ju-la)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué tipo de palabra es «árbol»?",
+      "options": ["Llana", "Aguda", "Esdrújula"],
+      "answer": "Llana",
+      "explanation": "Su sílaba tónica es la penúltima (ár-bol)."
+    },
+    {
+      "type": "fill",
+      "prompt": "La palabra «camión» es ___ porque su sílaba tónica es la última.",
+      "options": ["aguda", "llana", "esdrújula"],
+      "answer": "aguda",
+      "explanation": "ca-mión lleva la mayor fuerza de voz en la última sílaba."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra que NO es aguda en esta lista:",
+      "sentence": "reloj pared mesa canción",
+      "errorWord": "mesa",
+      "explanation": "«Me-sa» es llana (sílaba tónica en la penúltima sílaba)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estas palabras es esdrújula?",
+      "options": ["plátano", "ventana", "colibrí"],
+      "answer": "plátano",
+      "explanation": "plá-ta-no tiene la sílaba tónica en la antepenúltima posición."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lámpara", "lampara", "lampára"],
+      "answer": "lámpara",
+      "explanation": "Esdrújula (lám-pa-ra): tónica en la antepenúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["teléfono", "telefono", "telefóno"],
+      "answer": "teléfono",
+      "explanation": "Esdrújula (te-lé-fo-no): tónica en la antepenúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cuaderno", "cuadérno", "cuadernó"],
+      "answer": "cuaderno",
+      "explanation": "Llana (cua-der-no): tónica en la penúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ventana", "ventána", "ventaná"],
+      "answer": "ventana",
+      "explanation": "Llana (ven-ta-na): tónica en la penúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ordenador", "ordenadór", "ordénador"],
+      "answer": "ordenador",
+      "explanation": "Aguda (or-de-na-dor): tónica en la última."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["libertad", "libertád", "libértad"],
+      "answer": "libertad",
+      "explanation": "Aguda (li-ber-tad): tónica en la última."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bolígrafo", "boligrafo", "boligráfo"],
+      "answer": "bolígrafo",
+      "explanation": "Esdrújula (bo-lí-gra-fo): tónica en la antepenúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["montaña", "montáña", "montañá"],
+      "answer": "montaña",
+      "explanation": "Llana (mon-ta-ña): tónica en la penúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["avión", "avion", "ávion"],
+      "answer": "avión",
+      "explanation": "Aguda (a-vión): tónica en la última."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["semáforo", "semaforo", "semafóro"],
+      "answer": "semáforo",
+      "explanation": "Esdrújula (se-má-fo-ro)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cristal", "cristál", "crístal"],
+      "answer": "cristal",
+      "explanation": "Aguda (cris-tal): tónica en la última."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["carpeta", "carpéta", "carpetá"],
+      "answer": "carpeta",
+      "explanation": "Llana (car-pe-ta): tónica en la penúltima."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["médico", "medico", "medíco"],
+      "answer": "médico",
+      "explanation": "Esdrújula (mé-di-co)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cinturón", "cinturon", "cintúron"],
+      "answer": "cinturón",
+      "explanation": "Aguda (cin-tu-rón)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["botella", "botélla", "botellá"],
+      "answer": "botella",
+      "explanation": "Llana (bo-te-lla)."
+    }
+  ]
+}

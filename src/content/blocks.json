@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "shortName": "Archipiélago I",
+    "name": "BLOQUE 1: Mayúsculas",
+    "color": "from-amber-500 to-orange-600",
+    "islandAccent": "#f59e0b",
+    "description": "Domina el uso de la mayúscula inicial en nombres propios, geografía, obras, siglas y abreviaturas."
+  },
+  {
+    "id": 2,
+    "shortName": "Archipiélago II",
+    "name": "BLOQUE 2: Letras",
+    "color": "from-emerald-500 to-teal-700",
+    "islandAccent": "#10b981",
+    "description": "Supera las 20 islas de grafías: b/v, g/j, h, c/z, qu/k, ll/y, r/rr, m/n, diéresis, x/s y -cc-."
+  },
+  {
+    "id": 3,
+    "shortName": "Archipiélago III",
+    "name": "BLOQUE 3: Acentuación",
+    "color": "from-sky-500 to-indigo-700",
+    "islandAccent": "#0ea5e9",
+    "description": "Conquista las reglas generales de acentuación, diptongos, hiatos, tilde diacrítica y adverbios en -mente."
+  },
+  {
+    "id": 4,
+    "shortName": "Archipiélago IV",
+    "name": "BLOQUE 4: Palabras que confunden",
+    "color": "from-rose-500 to-purple-800",
+    "islandAccent": "#f43f5e",
+    "description": "Distingue con precisión homófonos y expresiones clave: porqué/porque, sino/si no, a ver/haber, hay/ahí/ay y más."
+  }
+]

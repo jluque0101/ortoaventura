@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OrtoAventura level",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "block", "title", "boss", "rule", "questions"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Permanent level number. Saved progress refers to it, so never change or reuse it."
+    },
+    "block": { "type": "integer", "minimum": 1, "description": "Id of the block in blocks.json." },
+    "title": { "type": "string", "minLength": 1, "description": "Title without the level number." },
+    "boss": {
+      "type": "boolean",
+      "description": "A boss level has no questions of its own; it draws from the other levels of its block."
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "examples"],
+      "properties": {
+        "summary": { "type": "string", "minLength": 1 },
+        "examples": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": { "oneOf": [{ "$ref": "#/definitions/choice" }, { "$ref": "#/definitions/error" }] }
+    }
+  },
+  "definitions": {
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "options", "answer", "explanation"],
+      "properties": {
+        "type": { "enum": ["choice", "fill"] },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional for 'choice': a standard prompt is used when omitted. For 'fill', mark the gap with ___."
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "answer": { "type": "string", "minLength": 1, "description": "Must be one of the options." },
+        "explanation": { "type": "string", "minLength": 1 }
+      }
+    },
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "prompt", "sentence", "errorWord", "explanation"],
+      "properties": {
+        "type": { "const": "error" },
+        "prompt": { "type": "string", "minLength": 1 },
+        "sentence": { "type": "string", "minLength": 1 },
+        "errorWord": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The misspelled word, written exactly as it appears between spaces in the sentence (including any attached punctuation). It must appear exactly once."
+        },
+        "explanation": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

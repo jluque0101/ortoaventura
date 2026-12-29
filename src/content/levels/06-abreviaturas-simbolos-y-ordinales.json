@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 6,
+  "block": 1,
+  "title": "Abreviaturas, símbolos y ordinales",
+  "boss": false,
+  "rule": {
+    "summary": "Las abreviaturas llevan punto final (Sr., pág.). Los símbolos van en minúscula y sin punto (km, kg, h). Los números romanos van siempre en mayúsculas.",
+    "examples": ["Ud.", "10 km", "siglo XXI"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es la abreviatura correcta de «usted»?",
+      "options": ["Ud.", "ud", "U.d"],
+      "answer": "Ud.",
+      "explanation": "Las abreviaturas de tratamientos llevan mayúscula inicial y punto final."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cómo se escribe el símbolo de «kilómetro»:",
+      "options": ["km", "km.", "Km."],
+      "answer": "km",
+      "explanation": "Los símbolos científicos y de unidades van en minúscula y nunca llevan punto."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vivimos en pleno siglo ___.",
+      "options": ["XXI", "xxi", "Xxi"],
+      "answer": "XXI",
+      "explanation": "Los números romanos se escriben siempre en letras mayúsculas."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "La carrera popular tiene un recorrido de 10 Km.",
+      "errorWord": "Km.",
+      "explanation": "El símbolo de kilómetro es «km», en minúscula y sin punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es la abreviatura correcta de «página»?",
+      "options": ["pág.", "Pág", "pag"],
+      "answer": "pág.",
+      "explanation": "Mantiene la tilde de la palabra original y lleva punto final: pág."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Sr.", "sr.", "Sr"],
+      "answer": "Sr.",
+      "explanation": "Las abreviaturas de tratamiento llevan mayúscula inicial y punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Dña.", "dña.", "Dña"],
+      "answer": "Dña.",
+      "explanation": "Abreviatura de «doña»: lleva mayúscula y punto final."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["etc.", "etc", "Etc."],
+      "answer": "etc.",
+      "explanation": "Abreviatura de «etcétera»: en minúscula y con punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["kg", "kg.", "Kg."],
+      "answer": "kg",
+      "explanation": "Símbolo de kilogramo: en minúscula y sin punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["h (hora)", "h.", "H."],
+      "answer": "h (hora)",
+      "explanation": "Los símbolos de tiempo van en minúscula y sin punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["N (norte)", "n.", "N."],
+      "answer": "N (norte)",
+      "explanation": "Los símbolos de puntos cardinales van en mayúscula y sin punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["siglo XV", "siglo xv", "siglo Xv"],
+      "answer": "siglo XV",
+      "explanation": "Los números romanos se escriben siempre en mayúsculas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["3.º de ESO", "3º de ESO", "3.o. de ESO"],
+      "answer": "3.º de ESO",
+      "explanation": "Los ordinales abreviados llevan punto antes de la letra volada."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tel.", "tel", "Tel"],
+      "answer": "tel.",
+      "explanation": "Abreviatura de «teléfono»: lleva punto final."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["avda.", "avda", "Avda"],
+      "answer": "avda.",
+      "explanation": "Abreviatura de «avenida»: en minúscula y con punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cm", "cm.", "Cm."],
+      "answer": "cm",
+      "explanation": "Símbolo de centímetro: sin punto y en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["l (litro)", "l.", "L."],
+      "answer": "l (litro)",
+      "explanation": "Símbolo de litro: sin punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["capítulo IV", "capítulo iv", "capítulo Iv"],
+      "answer": "capítulo IV",
+      "explanation": "Numeración romana en mayúsculas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Att.", "att", "A.t.t."],
+      "answer": "Att.",
+      "explanation": "Abreviatura de «atentamente»: mayúscula inicial y punto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["núm.", "num.", "núm"],
+      "answer": "núm.",
+      "explanation": "Conserva la tilde de «número» y lleva punto final."
+    }
+  ]
+}

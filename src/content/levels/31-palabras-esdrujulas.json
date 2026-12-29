@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 31,
+  "block": 3,
+  "title": "Palabras esdrújulas",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras esdrújulas (tónica en la antepenúltima sílaba) llevan tilde SIEMPRE, sin ninguna excepción.",
+    "examples": ["matemáticas", "oxígeno", "relámpago"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuándo llevan tilde las palabras esdrújulas?",
+      "options": ["Siempre, sin excepción", "Solo si acaban en vocal", "Solo si acaban en N o S"],
+      "answer": "Siempre, sin excepción",
+      "explanation": "Todas las palabras esdrújulas llevan tilde."
+    },
+    {
+      "type": "fill",
+      "prompt": "La clase de ___ empieza a las diez.",
+      "options": ["matemáticas", "matematicas", "matemáticás"],
+      "answer": "matemáticas",
+      "explanation": "Esdrújula (ma-te-má-ti-cas): siempre con tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El oxigeno es indispensable para respirar.",
+      "errorWord": "oxigeno",
+      "explanation": "Es esdrújula (o-xí-ge-no) y lleva tilde: oxígeno."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la grafía correcta:",
+      "options": ["sábado", "sabado", "sabadó"],
+      "answer": "sábado",
+      "explanation": "Esdrújula: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["película", "pelicula", "pelicúla"],
+      "answer": "película",
+      "explanation": "Esdrújula: lleva tilde en la antepenúltima sílaba."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["relámpago", "relampago", "relampágo"],
+      "answer": "relámpago",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["murciélago", "murcielago", "murcielágo"],
+      "answer": "murciélago",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["esdrújula", "esdrujula", "esdrujúla"],
+      "answer": "esdrújula",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["número", "numero (sustantivo)", "numéro"],
+      "answer": "número",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["página", "pagina (hoja)", "pagína"],
+      "answer": "página",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["último", "ultimo (adjetivo)", "ultímo"],
+      "answer": "último",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["rápido", "rapido", "rapído"],
+      "answer": "rápido",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cámara", "camara", "camára"],
+      "answer": "cámara",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["límite", "limite (frontera)", "limíte"],
+      "answer": "límite",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["sílaba", "silaba", "silába"],
+      "answer": "sílaba",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["pirámide", "piramide", "piramíde"],
+      "answer": "pirámide",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["océano", "oceano", "oceáno"],
+      "answer": "océano",
+      "explanation": "Esdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["héroe", "heroe", "heróe"],
+      "answer": "héroe",
+      "explanation": "Esdrújula (hé-ro-e): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["línea", "linea", "linéa"],
+      "answer": "línea",
+      "explanation": "Esdrújula (lí-ne-a): lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["área", "area", "aréa"],
+      "answer": "área",
+      "explanation": "Esdrújula (á-re-a): lleva tilde."
+    }
+  ]
+}

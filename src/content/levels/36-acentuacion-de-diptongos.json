@@ -1,0 +1,157 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 36,
+  "block": 3,
+  "title": "Acentuación de diptongos",
+  "boss": false,
+  "rule": {
+    "summary": "En los diptongos con vocal abierta + cerrada, la tilde va sobre la abierta (murciélago, después). Si ambas son cerradas (iu, ui), va en la segunda (cuídate).",
+    "examples": ["acuático", "camión", "acuífero"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Dónde se coloca la tilde en un diptongo formado por vocal abierta y cerrada?",
+      "options": [
+        "Siempre sobre la vocal abierta (a, e, o)",
+        "Sobre la vocal cerrada (i, u)",
+        "No llevan tilde nunca"
+      ],
+      "answer": "Siempre sobre la vocal abierta (a, e, o)",
+      "explanation": "Ejemplo: murciélago, después."
+    },
+    {
+      "type": "fill",
+      "prompt": "El ___ es el único mamífero capaz de volar.",
+      "options": ["murciélago", "murcielago", "murcíelago"],
+      "answer": "murciélago",
+      "explanation": "Esdrújula con diptongo ie: la tilde va en la E."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Llegaremos a la isla despues del mediodía.",
+      "errorWord": "despues",
+      "explanation": "Aguda acabada en S con diptongo ue: después."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Dónde lleva la tilde un diptongo formado por dos vocales cerradas (iu, ui)?",
+      "options": ["En la segunda vocal", "En la primera vocal", "Nunca lleva tilde"],
+      "answer": "En la segunda vocal",
+      "explanation": "Ejemplo: cuídate, acuífero."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["huésped", "huesped", "húesped"],
+      "answer": "huésped",
+      "explanation": "Llana acabada en D: la tilde va sobre la vocal abierta E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["acuático", "acuatico", "acúatico"],
+      "answer": "acuático",
+      "explanation": "Esdrújula con diptongo ua: tilde en la A."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["náufrago", "naufrago", "naúfrago"],
+      "answer": "náufrago",
+      "explanation": "Esdrújula con diptongo au: tilde en la A."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["archipiélago", "archipielago", "archipíelago"],
+      "answer": "archipiélago",
+      "explanation": "Esdrújula con diptongo ie: tilde en la E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["periódico", "periodico", "períodico"],
+      "answer": "periódico",
+      "explanation": "Esdrújula con diptongo io: tilde en la O."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["miércoles", "miercoles", "míercoles"],
+      "answer": "miércoles",
+      "explanation": "Esdrújula con diptongo ie: tilde en la E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["adiós", "adios", "adíos"],
+      "answer": "adiós",
+      "explanation": "Aguda terminada en S: tilde en la O."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["camión", "camion", "camíon"],
+      "answer": "camión",
+      "explanation": "Aguda terminada en N: tilde en la O."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["también", "tambien", "tambíen"],
+      "answer": "también",
+      "explanation": "Aguda terminada en N: tilde en la E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["recién", "recien", "recíen"],
+      "answer": "recién",
+      "explanation": "Aguda terminada en N: tilde en la E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["acuífero", "acuifero", "acúifero"],
+      "answer": "acuífero",
+      "explanation": "Diptongo ui: tilde en la segunda vocal (I)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lingüística", "linguística", "lingüistica"],
+      "answer": "lingüística",
+      "explanation": "Diptongo ui: tilde en la segunda vocal (I)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["jesuita", "jesuíta", "jésuita"],
+      "answer": "jesuita",
+      "explanation": "Llana terminada en vocal con diptongo ui: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ruido", "ruído", "rúido"],
+      "answer": "ruido",
+      "explanation": "Llana terminada en vocal con diptongo ui: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cuidado", "cuídado", "cuidádo"],
+      "answer": "cuidado",
+      "explanation": "Llana terminada en vocal: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["farmacéutico", "farmaceutico", "farmaceútico"],
+      "answer": "farmacéutico",
+      "explanation": "Esdrújula con diptongo eu: tilde en la E."
+    }
+  ]
+}

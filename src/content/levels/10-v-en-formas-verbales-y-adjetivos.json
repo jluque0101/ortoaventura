@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 10,
+  "block": 2,
+  "title": "V en formas verbales y adjetivos",
+  "boss": false,
+  "rule": {
+    "summary": "Los adjetivos terminados en -avo, -ave, -evo, -eve, -ivo, -iva van con V, así como los pretéritos irregulares de estar, andar y tener.",
+    "examples": ["creativo", "estuve", "anduvimos"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Qué adjetivo está bien escrito?",
+      "options": ["creativo", "creatibo", "creatiuo"],
+      "answer": "creativo",
+      "explanation": "Los adjetivos llanos terminados en -ivo / -iva se escriben con V."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ayer ___ todo el día estudiando para el examen.",
+      "options": ["estuve", "estube", "hestuve"],
+      "answer": "estuve",
+      "explanation": "Las formas del verbo estar sin B ni V en el infinitivo van con V (estuve, estuvieron)."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El equipo mostró una actitud muy positiba.",
+      "errorWord": "positiba.",
+      "explanation": "Los adjetivos acabados en -ivo/-iva van con V: positiva."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la forma correcta:",
+      "options": ["anduvimos", "andubimos", "anduvímos"],
+      "answer": "anduvimos",
+      "explanation": "Pretérito perfecto simple del verbo andar: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcto?",
+      "options": ["octavo", "octabo", "hoctavo"],
+      "answer": "octavo",
+      "explanation": "Los adjetivos terminados en -avo / -ava se escriben con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["esclavo", "esclabo", "esclávo"],
+      "answer": "esclavo",
+      "explanation": "Adjetivo terminado en -avo: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["suave", "suabe", "suáve"],
+      "answer": "suave",
+      "explanation": "Adjetivo llano terminado en -ave: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["leve", "lebe", "léve"],
+      "answer": "leve",
+      "explanation": "Adjetivo terminado en -eve: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["breve", "brebe", "bréve"],
+      "answer": "breve",
+      "explanation": "Adjetivo acabado en -eve: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["nuevo", "nuebo", "nuévo"],
+      "answer": "nuevo",
+      "explanation": "Adjetivo terminado en -evo: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["longevo", "longebo", "lonjévo"],
+      "answer": "longevo",
+      "explanation": "Adjetivo terminado en -evo: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["activo", "actibo", "actívo"],
+      "answer": "activo",
+      "explanation": "Adjetivo acabado en -ivo: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["deportiva", "deportiba", "deportíva"],
+      "answer": "deportiva",
+      "explanation": "Adjetivo terminado en -iva: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tuvieron", "tubieron", "tuvierón"],
+      "answer": "tuvieron",
+      "explanation": "Pretérito del verbo tener: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["estuvimos", "estubimos", "estuvímos"],
+      "answer": "estuvimos",
+      "explanation": "Pretérito del verbo estar: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["anduvo", "andubo", "andúvo"],
+      "answer": "anduvo",
+      "explanation": "Pretérito del verbo andar: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["vayamos", "bayamos", "vallamos"],
+      "answer": "vayamos",
+      "explanation": "Presente de subjuntivo del verbo ir: con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["retuvo", "retubo", "retúvo"],
+      "answer": "retuvo",
+      "explanation": "Derivado de tener: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["sostuve", "sostube", "sostúve"],
+      "answer": "sostuve",
+      "explanation": "Derivado de tener: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["decisivo", "decisibo", "decisívo"],
+      "answer": "decisivo",
+      "explanation": "Adjetivo terminado en -ivo: con V."
+    }
+  ]
+}

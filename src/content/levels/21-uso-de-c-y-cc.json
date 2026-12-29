@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 21,
+  "block": 2,
+  "title": "Uso de c y cc",
+  "boss": false,
+  "rule": {
+    "summary": "Se escriben con -cc- las palabras que tienen en su familia otra palabra con el grupo -ct- (acción -> acto; dirección -> director).",
+    "examples": ["traducción", "lección", "relación (una c)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál se escribe con doble C (-cc-)?",
+      "options": ["acción", "ación", "acsión"],
+      "answer": "acción",
+      "explanation": "Lleva -cc- porque en su familia está la palabra «acto» (con -ct-)."
+    },
+    {
+      "type": "fill",
+      "prompt": "La ___ de esta novela al español es magnífica.",
+      "options": ["traducción", "tradución", "traducsión"],
+      "answer": "traducción",
+      "explanation": "Relacionada con «traductor» (-ct-), por eso se escribe con -cc-."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Tomamos la direción correcta hacia el museo.",
+      "errorWord": "direción",
+      "explanation": "Se escribe «dirección» con -cc- (familia de director)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estas palabras lleva UNA sola C?",
+      "options": ["relación", "relacción", "relacsión"],
+      "answer": "relación",
+      "explanation": "En su familia está «relato» (sin -ct-), por eso lleva una sola C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["perfección", "perfeción", "perfecsión"],
+      "answer": "perfección",
+      "explanation": "Familia de «perfecto» (-ct-), se escribe con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lección", "leción", "lecsión"],
+      "answer": "lección",
+      "explanation": "Familia de «lector» (-ct-): se escribe con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["colección", "coleción", "colecsión"],
+      "answer": "colección",
+      "explanation": "Familia de «colector» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["elección", "eleción", "elecsión"],
+      "answer": "elección",
+      "explanation": "Familia de «elector» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["protección", "proteción", "protecsión"],
+      "answer": "protección",
+      "explanation": "Familia de «protector» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["construcción", "construción", "construcsión"],
+      "answer": "construcción",
+      "explanation": "Familia de «constructor» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["reducción", "redución", "reducsión"],
+      "answer": "reducción",
+      "explanation": "Familia de «reductor» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["infección", "infeción", "infecsión"],
+      "answer": "infección",
+      "explanation": "Familia de «infectar» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["satisfacción", "satisfación", "satisfacsión"],
+      "answer": "satisfacción",
+      "explanation": "Familia de «satisfactorio» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["canción", "cancción", "cancion"],
+      "answer": "canción",
+      "explanation": "Familia de «canto» (sin -ct-): una sola C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["emoción", "emocción", "emocion"],
+      "answer": "emoción",
+      "explanation": "Familia de «emotivo» (sin -ct-): una sola C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["natación", "natacción", "natacion"],
+      "answer": "natación",
+      "explanation": "Familia de «natatorio» (sin -ct-): una sola C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["evaluación", "evaluacción", "evaluacion"],
+      "answer": "evaluación",
+      "explanation": "Sin grupo -ct- en su familia: una sola C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["selección", "seleción", "selecsión"],
+      "answer": "selección",
+      "explanation": "Familia de «selector» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["redacción", "redación", "redacsión"],
+      "answer": "redacción",
+      "explanation": "Familia de «redactor» (-ct-): con -cc-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["atracción", "atración", "atracsión"],
+      "answer": "atracción",
+      "explanation": "Familia de «atractor» (-ct-): con -cc-."
+    }
+  ]
+}
