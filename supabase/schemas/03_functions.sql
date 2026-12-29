@@ -418,33 +418,27 @@ begin
 end;
 $$;
 
--- Sets a random password, signs the player out everywhere and returns the password once.
-create function public.teacher_reset_password(p_player uuid)
-returns text
+-- Sets the password a teacher typed for a player and signs that player out everywhere.
+-- Only its hash is stored. bcrypt ignores anything past 72 bytes, so longer is refused.
+create function public.teacher_set_password(p_player uuid, p_password text)
+returns void
 language plpgsql
 security definer
 set search_path = ''
 as $$
-declare
-  -- No look-alike characters (0/o, 1/l/i).
-  v_alphabet constant text := 'abcdefghjkmnpqrstuvwxyz23456789';
-  v_bytes bytea := extensions.gen_random_bytes(8);
-  v_password text := '';
 begin
   perform private.require_teacher();
   if private.is_teacher(p_player) or not exists (select 1 from public.profiles where id = p_player) then
     raise exception 'unknown-player';
   end if;
-
-  for i in 0..7 loop
-    v_password := v_password || substr(v_alphabet, (get_byte(v_bytes, i) % length(v_alphabet)) + 1, 1);
-  end loop;
+  if p_password is null or char_length(p_password) < 6 or octet_length(p_password) > 72 then
+    raise exception 'invalid-password';
+  end if;
 
   update auth.users
-  set encrypted_password = extensions.crypt(v_password, extensions.gen_salt('bf')), updated_at = now()
+  set encrypted_password = extensions.crypt(p_password, extensions.gen_salt('bf')), updated_at = now()
   where id = p_player;
   delete from auth.sessions where user_id = p_player;
-  return v_password;
 end;
 $$;
 
@@ -481,7 +475,7 @@ grant execute on function
   public.teacher_grant_life(uuid),
   public.teacher_unlock_next(uuid),
   public.teacher_clear_daily_lock(uuid),
-  public.teacher_reset_password(uuid),
+  public.teacher_set_password(uuid, text),
   public.teacher_remove_player(uuid)
 to authenticated;
 

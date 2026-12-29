@@ -128,8 +128,8 @@ export class SupabaseBackend implements Backend {
     return this.call('teacher_clear_daily_lock', { p_player: playerId });
   }
 
-  resetPassword(playerId: string): Promise<string> {
-    return this.call('teacher_reset_password', { p_player: playerId });
+  async setPassword(playerId: string, newPassword: string): Promise<void> {
+    await this.call('teacher_set_password', { p_player: playerId, p_password: newPassword });
   }
 
   async removePlayer(playerId: string): Promise<void> {

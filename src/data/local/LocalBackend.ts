@@ -140,15 +140,13 @@ export class LocalBackend implements Backend {
     return this.update(playerId, game.clearDailyLock);
   }
 
-  async resetPassword(playerId: string): Promise<string> {
+  async setPassword(playerId: string, newPassword: string): Promise<void> {
     const store = this.read();
     if (!store.players[playerId]) throw new AuthError('unknown-user');
-    const password = randomPassword();
     this.write({
       ...store,
-      credentials: { ...store.credentials, [playerId]: await newCredential(password) },
+      credentials: { ...store.credentials, [playerId]: await newCredential(newPassword) },
     });
-    return password;
   }
 
   async removePlayer(playerId: string): Promise<void> {
@@ -208,13 +206,4 @@ async function hashPassword(password: string, salt: string): Promise<string> {
 
 function toHex(bytes: Uint8Array): string {
   return Array.from(bytes, (byte) => byte.toString(16).padStart(2, '0')).join('');
-}
-
-/** Eight characters from an alphabet without look-alikes (no 0/o, 1/l/i). */
-function randomPassword(): string {
-  const alphabet = 'abcdefghjkmnpqrstuvwxyz23456789';
-  return Array.from(
-    crypto.getRandomValues(new Uint8Array(8)),
-    (byte) => alphabet[byte % alphabet.length],
-  ).join('');
 }

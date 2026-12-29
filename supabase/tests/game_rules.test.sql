@@ -1,6 +1,6 @@
 -- Tries to break each rule the database is responsible for.
 begin;
-select plan(39);
+select plan(40);
 
 -- Helpers: act as a signed-in user, or go back to the test's own (admin) role.
 create function pg_temp.act_as(p_user uuid) returns void language plpgsql as $$
@@ -117,8 +117,8 @@ select pg_temp.act_as(:ana);
 select is(public.spend_extra_life(3) #> '{extraLives}', '0'::jsonb, 'an extra life cannot be spent when there is none');
 select throws_ok($$ select public.teacher_grant_life(auth.uid()) $$, 'not-a-teacher', 'a player cannot grant themselves lives');
 select throws_ok(
-  $$ select public.teacher_reset_password('00000000-0000-0000-0000-00000000000b') $$, 'not-a-teacher',
-  'a player cannot reset another player''s password'
+  $$ select public.teacher_set_password('00000000-0000-0000-0000-00000000000b', 'clave-nueva') $$, 'not-a-teacher',
+  'a player cannot set another player''s password'
 );
 
 select pg_temp.act_as(:profe);
@@ -175,12 +175,19 @@ select is(
 -- Teacher account actions ---------------------------------------------------------------
 
 select is(public.teacher_unlock_next(:ana) -> 'currentLevel', '5'::jsonb, 'a teacher unlocks the next level');
-select matches(public.teacher_reset_password(:ana), '^[a-z2-9]{8}$', 'a reset returns a random 8-character password');
+select throws_ok(
+  $$ select public.teacher_set_password('00000000-0000-0000-0000-00000000000a', 'corta') $$, 'invalid-password',
+  'a teacher cannot set a password shorter than 6 characters'
+);
+select lives_ok(
+  $$ select public.teacher_set_password('00000000-0000-0000-0000-00000000000a', 'clave-nueva') $$,
+  'a teacher sets a player''s password'
+);
 select pg_temp.as_admin();
 select ok(
-  (select encrypted_password = extensions.crypt('x', encrypted_password) is not null and encrypted_password like '$2%'
+  (select encrypted_password = extensions.crypt('clave-nueva', encrypted_password) and encrypted_password like '$2%'
    from auth.users where id = :ana),
-  'and stores it hashed'
+  'and it is stored hashed'
 );
 select pg_temp.act_as(:profe);
 select public.teacher_remove_player(:bea);

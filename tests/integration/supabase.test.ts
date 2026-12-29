@@ -103,12 +103,14 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     expect(listed.find((p) => p.id === ana.id)?.username).toBe(`ana-${suffix}`);
   });
 
-  it('resets a password to one that works, and removes a player', async () => {
+  it('sets a password that works, and removes a player', async () => {
     const teacher = newBackend();
     await teacher.signIn(`profe-${suffix}`, 'secreta');
     const ana = (await teacher.listPlayers()).find((p) => p.username === `ana-${suffix}`)!;
 
-    const temporary = await teacher.resetPassword(ana.id);
+    const temporary = 'clave-del-profe';
+    await expect(teacher.setPassword(ana.id, 'corta')).rejects.toBeTruthy();
+    await teacher.setPassword(ana.id, temporary);
     const student = newBackend();
     await expect(student.signIn(`ana-${suffix}`, 'secreta')).rejects.toMatchObject({
       code: 'invalid-credentials',

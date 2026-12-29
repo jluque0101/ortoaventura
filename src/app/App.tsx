@@ -243,16 +243,17 @@ export default function App() {
       showNotice(`📅 Bloqueo diario levantado para ${target.name}.`);
     });
 
-  const handleTeacherResetStudentPassword = (target: PlayerProfile) =>
-    save(async () => {
-      const password = await backend.resetPassword(target.id);
-      showNotice(
-        `🔑 Nueva contraseña de ${target.name}: «${password}». Anótala ahora: no se volverá a mostrar.`,
-        {
-          sticky: true,
-        },
-      );
-    });
+  /** Resolves to whether the password was changed, so the dialog knows whether to close. */
+  const handleTeacherSetStudentPassword = async (target: PlayerProfile, newPassword: string) => {
+    try {
+      await backend.setPassword(target.id, newPassword);
+      showNotice(`🔑 Contraseña de ${target.name} cambiada.`);
+      return true;
+    } catch (error) {
+      console.error(error);
+      return false;
+    }
+  };
 
   const handleTeacherDeleteStudent = (target: PlayerProfile) =>
     save(async () => {
@@ -352,7 +353,7 @@ export default function App() {
       </header>
 
       {toastNotice && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-[70] w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
           <span className="text-xs sm:text-sm font-bold">{toastNotice}</span>
           <button onClick={() => setToastNotice(null)} className="text-slate-400 hover:text-white font-bold">
             ✕
@@ -453,7 +454,7 @@ export default function App() {
           onGiveExtraLife={handleTeacherGiveExtraLife}
           onUnlockNextLevel={handleTeacherUnlockNextLevel}
           onResetDailyBlock={handleTeacherResetDailyBlock}
-          onResetStudentPassword={handleTeacherResetStudentPassword}
+          onSetStudentPassword={handleTeacherSetStudentPassword}
           onDeleteStudent={handleTeacherDeleteStudent}
           onRefreshPlayers={() => refreshPlayers(false)}
           isSyncing={isSyncingPlayers}
