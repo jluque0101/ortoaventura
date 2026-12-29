@@ -1,0 +1,177 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 38,
+  "block": 3,
+  "title": "Tilde diacrítica en monosílabos",
+  "boss": false,
+  "rule": {
+    "summary": "La tilde diacrítica diferencia monosílabos de igual forma: tú/tu, él/el, mí/mi, sí/si, sé/se, té/te, dé/de, más/mas. Nunca llevan tilde fue, fui, dio, vio, ti.",
+    "examples": ["Tú y tu libro", "taza de té", "fue / vio"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la oración correcta:",
+      "options": [
+        "Tú sabes que tu cuaderno está aquí.",
+        "Tu sabes que tú cuaderno está aquí.",
+        "Tú sabes que tú cuaderno está aquí."
+      ],
+      "answer": "Tú sabes que tu cuaderno está aquí.",
+      "explanation": "«Tú» (pronombre personal) lleva tilde; «tu» (determinante posesivo) no."
+    },
+    {
+      "type": "fill",
+      "prompt": "¿Quieres tomar una taza de ___ verde?",
+      "options": ["té", "te", "tè"],
+      "answer": "té",
+      "explanation": "«Té» (infusión) lleva tilde diacrítica; «te» (pronombre) no."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El dijo que el libro era para mí.",
+      "errorWord": "El",
+      "explanation": "Cuando funciona como pronombre personal lleva tilde: Él."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estos monosílabos NUNCA lleva tilde según la RAE?",
+      "options": ["fue", "se", "si"],
+      "answer": "fue",
+      "explanation": "Los monosílabos fue, fui, dio, vio y ti nunca llevan tilde."
+    },
+    {
+      "type": "fill",
+      "prompt": "Dile que te ___ el mapa del tesoro.",
+      "options": ["dé", "de", "dè"],
+      "answer": "dé",
+      "explanation": "«Dé» (forma del verbo dar) lleva tilde diacrítica para distinguirse de la preposición «de»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Mírame a mí cuando te hablo.",
+        "Mirame a mi cuando te hablo.",
+        "Mírame a mi cuando te hablo."
+      ],
+      "answer": "Mírame a mí cuando te hablo.",
+      "explanation": "«Mí» (pronombre personal) lleva tilde diacrítica."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Mi mochila está en el aula.",
+        "Mí mochila está en el aula.",
+        "Mi mochila esta en el aula."
+      ],
+      "answer": "Mi mochila está en el aula.",
+      "explanation": "«Mi» (determinante posesivo) no lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Sé muy bien lo que hago.", "Se muy bien lo que hago.", "Sé muy bien lo qué hago."],
+      "answer": "Sé muy bien lo que hago.",
+      "explanation": "«Sé» (del verbo saber) lleva tilde diacrítica."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Se marcharon temprano.", "Sé marcharon temprano.", "Se marcharón temprano."],
+      "answer": "Se marcharon temprano.",
+      "explanation": "«Se» (pronombre átono) no lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Sí, quiero participar hoy.", "Si, quiero participar hoy.", "Sí, quiero participár hoy."],
+      "answer": "Sí, quiero participar hoy.",
+      "explanation": "«Sí» (adverbio de afirmación) lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Si llueve, nos quedamos.", "Sí llueve, nos quedamos.", "Si llueve, nos quedámos."],
+      "answer": "Si llueve, nos quedamos.",
+      "explanation": "«Si» (conjunción condicional) no lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Quiero más tiempo para leer.",
+        "Quiero mas tiempo para leer.",
+        "Quiéro más tiempo para leer."
+      ],
+      "answer": "Quiero más tiempo para leer.",
+      "explanation": "«Más» (adverbio de cantidad) lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Lo intentó, mas no pudo.", "Lo intentó, más no pudo.", "Lo intento, mas no pudo."],
+      "answer": "Lo intentó, mas no pudo.",
+      "explanation": "«Mas» (equivalente a «pero») no lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Eso es para ti.", "Eso es para tí.", "Éso es para ti."],
+      "answer": "Eso es para ti.",
+      "explanation": "«Ti» nunca lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Me dio mucha alegría verte.",
+        "Me dió mucha alegría verte.",
+        "Me dio mucha alegria verte."
+      ],
+      "answer": "Me dio mucha alegría verte.",
+      "explanation": "«Dio» es monosílabo y nunca lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Nadie vio el cometa.", "Nadie vió el cometa.", "Nadie vio el cométa."],
+      "answer": "Nadie vio el cometa.",
+      "explanation": "«Vio» es monosílabo y nunca lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Fui al museo ayer.", "Fuí al museo ayer.", "Fui al muséo ayer."],
+      "answer": "Fui al museo ayer.",
+      "explanation": "«Fui» es monosílabo y nunca lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El perro de él es muy noble.",
+        "Él perro de el es muy noble.",
+        "Él perro de él es muy noble."
+      ],
+      "answer": "El perro de él es muy noble.",
+      "explanation": "«El» artículo sin tilde; «él» pronombre con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Te invito a tomar un té.", "Té invito a tomar un te.", "Té invito a tomar un té."],
+      "answer": "Te invito a tomar un té.",
+      "explanation": "«Te» pronombre sin tilde; «té» infusión con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Ojalá nos dé tiempo.", "Ojalá nos de tiempo.", "Ojala nos dé tiempo."],
+      "answer": "Ojalá nos dé tiempo.",
+      "explanation": "«Dé» del verbo dar lleva tilde."
+    }
+  ]
+}

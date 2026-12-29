@@ -1,0 +1,209 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 49,
+  "block": 4,
+  "title": "Halla, haya y aya",
+  "boss": false,
+  "rule": {
+    "summary": "«Halla» (con LL) es del verbo hallar (encontrar). «Haya» (con Y) es del verbo haber o el árbol. «Aya» (sin H) es la cuidadora de niños.",
+    "examples": ["Quien busca, halla", "Espero que haya sol"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Espero que ___ buen tiempo durante la travesía.",
+      "options": ["haya", "halla", "aya"],
+      "answer": "haya",
+      "explanation": "Subjuntivo del verbo haber: haya."
+    },
+    {
+      "type": "fill",
+      "prompt": "El pirata ___ el tesoro siguiendo el mapa.",
+      "options": ["halla", "haya", "aya"],
+      "answer": "halla",
+      "explanation": "Del verbo hallar (encontrar): halla."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Ojalá no halla ningún obstáculo en el camino.",
+      "errorWord": "halla",
+      "explanation": "Del verbo haber: debe escribirse «haya»."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué significa «aya» (sin H y con Y)?",
+      "options": ["Mujer encargada de cuidar y educar niños", "Árbol frondoso", "Del verbo encontrar"],
+      "answer": "Mujer encargada de cuidar y educar niños",
+      "explanation": "«Aya» es un sustantivo femenino tradicional."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la frase correcta:",
+      "options": [
+        "Paseamos bajo la sombra de un haya centenaria.",
+        "Paseamos bajo la sombra de un halla centenaria.",
+        "Paseamos bajo la sombra de un aya centenaria."
+      ],
+      "answer": "Paseamos bajo la sombra de un haya centenaria.",
+      "explanation": "El árbol se escribe «haya» (con H e Y)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Quien busca, halla.", "Quien busca, haya.", "Quien busca, aya."],
+      "answer": "Quien busca, halla.",
+      "explanation": "Del verbo hallar (encontrar): halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "No creo que haya clase mañana.",
+        "No creo que halla clase mañana.",
+        "No creo que aya clase mañana."
+      ],
+      "answer": "No creo que haya clase mañana.",
+      "explanation": "Subjuntivo del verbo haber: haya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El científico halla una nueva vacuna.",
+        "El científico haya una nueva vacuna.",
+        "El científico aya una nueva vacuna."
+      ],
+      "answer": "El científico halla una nueva vacuna.",
+      "explanation": "Del verbo hallar (descubrir): halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Espero que no haya ningún error.",
+        "Espero que no halla ningún error.",
+        "Espero que no aya ningún error."
+      ],
+      "answer": "Espero que no haya ningún error.",
+      "explanation": "Subjuntivo de haber: haya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El haya es un árbol de madera noble.",
+        "El halla es un árbol de madera noble.",
+        "El aya es un árbol de madera noble."
+      ],
+      "answer": "El haya es un árbol de madera noble.",
+      "explanation": "Nombre del árbol: haya (con H e Y)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "La antigua aya cuidaba de los niños.",
+        "La antigua halla cuidaba de los niños.",
+        "La antigua haya cuidaba de los niños."
+      ],
+      "answer": "La antigua aya cuidaba de los niños.",
+      "explanation": "Niñera o institutriz: aya (sin H)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Halla el resultado de esta ecuación.",
+        "Haya el resultado de esta ecuación.",
+        "Aya el resultado de esta ecuación."
+      ],
+      "answer": "Halla el resultado de esta ecuación.",
+      "explanation": "Imperativo de hallar (calcular/encontrar): Halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Cuando haya terminado, te aviso.",
+        "Cuando halla terminado, te aviso.",
+        "Cuando aya terminado, te aviso."
+      ],
+      "answer": "Cuando haya terminado, te aviso.",
+      "explanation": "Verbo auxiliar haber: haya terminado."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Siempre halla solución a todo.",
+        "Siempre haya solución a todo.",
+        "Siempre aya solución a todo."
+      ],
+      "answer": "Siempre halla solución a todo.",
+      "explanation": "Del verbo hallar (encontrar): halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Quizá haya tormenta esta noche.",
+        "Quizá halla tormenta esta noche.",
+        "Quizá aya tormenta esta noche."
+      ],
+      "answer": "Quizá haya tormenta esta noche.",
+      "explanation": "Subjuntivo de haber: haya."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El explorador halla una cueva secreta.",
+        "El explorador haya una cueva secreta.",
+        "El explorador aya una cueva secreta."
+      ],
+      "answer": "El explorador halla una cueva secreta.",
+      "explanation": "Del verbo hallar: halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Me alegro de que haya venido.",
+        "Me alegro de que halla venido.",
+        "Me alegro de que aya venido."
+      ],
+      "answer": "Me alegro de que haya venido.",
+      "explanation": "Verbo haber: haya venido."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El bosque de hayas era precioso.",
+        "El bosque de hallas era precioso.",
+        "El bosque de ayas era precioso."
+      ],
+      "answer": "El bosque de hayas era precioso.",
+      "explanation": "Árboles: hayas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "No se halla en su domicilio.",
+        "No se haya en su domicilio.",
+        "No se aya en su domicilio."
+      ],
+      "answer": "No se halla en su domicilio.",
+      "explanation": "Del verbo hallarse (encontrarse): halla."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Ojalá haya plazas libres.", "Ojalá halla plazas libres.", "Ojalá aya plazas libres."],
+      "answer": "Ojalá haya plazas libres.",
+      "explanation": "Subjuntivo de haber: haya."
+    }
+  ]
+}

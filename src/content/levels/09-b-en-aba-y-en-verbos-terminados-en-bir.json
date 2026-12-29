@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 9,
+  "block": 2,
+  "title": "B en -aba y en verbos terminados en -bir",
+  "boss": false,
+  "rule": {
+    "summary": "Las terminaciones -aba, -abas, -ábamos del pretérito imperfecto van con B. Los verbos acabados en -bir van con B, excepto hervir, servir y vivir.",
+    "examples": ["jugábamos", "escribir", "hervir (excepción)"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Cuando éramos pequeños, ___ en el parque cada tarde.",
+      "options": ["jugábamos", "jugávamos", "jugabamos"],
+      "answer": "jugábamos",
+      "explanation": "Las terminaciones -aba, -abas, -ábamos del pretérito imperfecto se escriben con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estos verbos es una excepción y se escribe con V?",
+      "options": ["hervir", "herbir", "escribir"],
+      "answer": "hervir",
+      "explanation": "Los verbos acabados en -bir van con B, excepto hervir, servir y vivir."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Mis primos ivan todos los veranos a la playa.",
+      "errorWord": "ivan",
+      "explanation": "El pretérito imperfecto del verbo ir se escribe con B: iban."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la forma verbal correcta:",
+      "options": ["recibimos", "recivimos", "recibímos"],
+      "answer": "recibimos",
+      "explanation": "Procede de «recibir», verbo acabado en -bir que se escribe con B."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ayer ___ una carta muy emocionante.",
+      "options": ["escribía", "escrivía", "escribia"],
+      "answer": "escribía",
+      "explanation": "El verbo «escribir» y todas sus formas se escriben con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cantábamos", "cantávamos", "cantabamos"],
+      "answer": "cantábamos",
+      "explanation": "Terminación -ábamos del pretérito imperfecto: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["saltaban", "saltavan", "saltában"],
+      "answer": "saltaban",
+      "explanation": "Terminación -aban del pretérito imperfecto: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ibais", "ivais", "íbais"],
+      "answer": "ibais",
+      "explanation": "Pretérito imperfecto del verbo ir: siempre con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["prohibir", "prohivir", "proibir"],
+      "answer": "prohibir",
+      "explanation": "Verbo terminado en -bir: se escribe con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["subir", "suvir", "subír"],
+      "answer": "subir",
+      "explanation": "Verbo acabado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["exhibir", "exhivir", "exibir"],
+      "answer": "exhibir",
+      "explanation": "Verbo terminado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sucumbir", "sucumvir", "sucumbír"],
+      "answer": "sucumbir",
+      "explanation": "Verbo acabado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["concebir", "concevir", "concebír"],
+      "answer": "concebir",
+      "explanation": "Verbo terminado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["servir", "serbir", "servír"],
+      "answer": "servir",
+      "explanation": "Excepción a los verbos en -bir: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["vivir", "vibir", "bivir"],
+      "answer": "vivir",
+      "explanation": "Excepción a los verbos en -bir: se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["soñaba", "soñava", "soñába"],
+      "answer": "soñaba",
+      "explanation": "Pretérito imperfecto en -aba: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["mirabas", "miravas", "mirábas"],
+      "answer": "mirabas",
+      "explanation": "Pretérito imperfecto en -abas: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["describir", "descrivir", "describír"],
+      "answer": "describir",
+      "explanation": "Verbo acabado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["inscribir", "inscrivir", "inscribír"],
+      "answer": "inscribir",
+      "explanation": "Verbo terminado en -bir: con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["caminábamos", "caminávamos", "caminabamos"],
+      "answer": "caminábamos",
+      "explanation": "Terminación -ábamos: con B."
+    }
+  ]
+}

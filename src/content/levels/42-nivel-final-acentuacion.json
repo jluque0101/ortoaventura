@@ -1,0 +1,12 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 42,
+  "block": 3,
+  "title": "NIVEL FINAL ACENTUACIÓN",
+  "boss": true,
+  "rule": {
+    "summary": "¡Jefe Final del Archipiélago III! Supera 25 retos de acentuación general, diptongos, hiatos y tildes diacríticas.",
+    "examples": ["Agudas/Llanas/Esdrújulas", "Diptongos e hiatos", "Diacríticas"]
+  },
+  "questions": []
+}

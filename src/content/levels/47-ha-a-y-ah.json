@@ -1,0 +1,197 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 47,
+  "block": 4,
+  "title": "Ha, a y ah",
+  "boss": false,
+  "rule": {
+    "summary": "«Ha» es del verbo haber (va seguido de participio: ha venido); «a» es preposición; «¡ah!» es una interjección.",
+    "examples": ["Ha salido el sol", "Vamos a jugar", "¡Ah, ya entiendo!"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "El barco ___ zarpado puntual al amanecer.",
+      "options": ["ha", "a", "ah"],
+      "answer": "ha",
+      "explanation": "Verbo haber + participio (zarpado): ha."
+    },
+    {
+      "type": "fill",
+      "prompt": "Esta tarde iremos ___ visitar el museo.",
+      "options": ["a", "ha", "ah"],
+      "answer": "a",
+      "explanation": "Preposición delante de infinitivo: a."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Mi hermana a ganado el primer premio de poesía.",
+      "errorWord": "a",
+      "explanation": "Delante del participio «ganado» va el verbo haber: ha ganado."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la frase correcta:",
+      "options": [
+        "¡Ah, ahora recuerdo dónde lo puse!",
+        "¡Ha, ahora recuerdo dónde lo puse!",
+        "¡A, ahora recuerdo dónde lo puse!"
+      ],
+      "answer": "¡Ah, ahora recuerdo dónde lo puse!",
+      "explanation": "Interjección de sorpresa o comprensión: ¡Ah!"
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["Hoy ha llovido mucho.", "Hoy a llovido mucho.", "Hoy ah llovido mucho."],
+      "answer": "Hoy ha llovido mucho.",
+      "explanation": "Verbo haber + participio llovido: ha."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Ella ha venido en bicicleta.",
+        "Ella a venido en bicicleta.",
+        "Ella ah venido en bicicleta."
+      ],
+      "answer": "Ella ha venido en bicicleta.",
+      "explanation": "Verbo haber + participio: ha venido."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Vamos a jugar al ajedrez.", "Vamos ha jugar al ajedrez.", "Vamos ah jugar al ajedrez."],
+      "answer": "Vamos a jugar al ajedrez.",
+      "explanation": "Preposición delante de infinitivo: a jugar."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¡Ah, qué buena idea tuviste!",
+        "¡Ha, qué buena idea tuviste!",
+        "¡A, qué buena idea tuviste!"
+      ],
+      "answer": "¡Ah, qué buena idea tuviste!",
+      "explanation": "Interjección: ¡Ah!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["El tren ha salido puntual.", "El tren a salido puntual.", "El tren ah salido puntual."],
+      "answer": "El tren ha salido puntual.",
+      "explanation": "Verbo haber + participio: ha salido."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Iremos a Madrid en primavera.",
+        "Iremos ha Madrid en primavera.",
+        "Iremos ah Madrid en primavera."
+      ],
+      "answer": "Iremos a Madrid en primavera.",
+      "explanation": "Preposición de destino: a Madrid."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¡Ah, por fin llegamos a puerto!",
+        "¡Ha, por fin llegamos a puerto!",
+        "¡A, por fin llegamos a puerto!"
+      ],
+      "answer": "¡Ah, por fin llegamos a puerto!",
+      "explanation": "Interjección de alivio: ¡Ah!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Nadie ha visto al pirata.", "Nadie a visto al pirata.", "Nadie ah visto al pirata."],
+      "answer": "Nadie ha visto al pirata.",
+      "explanation": "Verbo haber + participio: ha visto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Empezó a llover de repente.",
+        "Empezó ha llover de repente.",
+        "Empezó ah llover de repente."
+      ],
+      "answer": "Empezó a llover de repente.",
+      "explanation": "Preposición: a llover."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Quién ha escrito esta carta?",
+        "¿Quién a escrito esta carta?",
+        "¿Quién ah escrito esta carta?"
+      ],
+      "answer": "¿Quién ha escrito esta carta?",
+      "explanation": "Verbo haber + participio: ha escrito."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "A las cinco empieza la clase.",
+        "Ha las cinco empieza la clase.",
+        "Ah las cinco empieza la clase."
+      ],
+      "answer": "A las cinco empieza la clase.",
+      "explanation": "Preposición de tiempo: A las cinco."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡Ah! No sabía que eras tú.", "¡Ha! No sabía que eras tú.", "¡A! No sabía que eras tú."],
+      "answer": "¡Ah! No sabía que eras tú.",
+      "explanation": "Interjección: ¡Ah!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Mi abuelo ha preparado paella.",
+        "Mi abuelo a preparado paella.",
+        "Mi abuelo ah preparado paella."
+      ],
+      "answer": "Mi abuelo ha preparado paella.",
+      "explanation": "Verbo haber + participio: ha preparado."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Regalamos un libro a Sofía.",
+        "Regalamos un libro ha Sofía.",
+        "Regalamos un libro ah Sofía."
+      ],
+      "answer": "Regalamos un libro a Sofía.",
+      "explanation": "Preposición: a Sofía."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["El sol ha salido brillante.", "El sol a salido brillante.", "El sol ah salido brillante."],
+      "answer": "El sol ha salido brillante.",
+      "explanation": "Verbo haber + participio: ha salido."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¡Ah, qué paisaje tan hermoso!",
+        "¡Ha, qué paisaje tan hermoso!",
+        "¡A, qué paisaje tan hermoso!"
+      ],
+      "answer": "¡Ah, qué paisaje tan hermoso!",
+      "explanation": "Interjección: ¡Ah!"
+    }
+  ]
+}

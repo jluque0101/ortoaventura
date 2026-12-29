@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 18,
+  "block": 2,
+  "title": "Uso de m y n",
+  "boss": false,
+  "rule": {
+    "summary": "Los prefijos in-, en-, con- mantienen la N delante de otra N (innato, innecesario) y delante de M, F o V (inmenso, tranvía, enfermería).",
+    "examples": ["inmóvil", "connatural", "confianza"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente?",
+      "options": ["inmenso", "immenso", "inmenzo"],
+      "answer": "inmenso",
+      "explanation": "Delante de M se escribe N (prefijo in- + menso)."
+    },
+    {
+      "type": "fill",
+      "prompt": "El ___ recorre el centro de la ciudad.",
+      "options": ["tranvía", "tramvía", "tranvia"],
+      "answer": "tranvía",
+      "explanation": "Antes de V se escribe N: tranvía."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Es imnecesario repetir toda la tarea.",
+      "errorWord": "imnecesario",
+      "explanation": "El prefijo in- delante de N mantiene la N: innecesario."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la grafía correcta:",
+      "options": ["enfermería", "emfermería", "enfermeria"],
+      "answer": "enfermería",
+      "explanation": "Delante de F se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["inmóvil", "immóvil", "inmovil"],
+      "answer": "inmóvil",
+      "explanation": "Prefijo in- delante de M: inmóvil."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["connatural", "comnatural", "conatural"],
+      "answer": "connatural",
+      "explanation": "Prefijo con- delante de N: doble N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["innato", "imnato", "inato"],
+      "answer": "innato",
+      "explanation": "Prefijo in- delante de N: doble N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ennegrecer", "emnegrecer", "enegrecer"],
+      "answer": "ennegrecer",
+      "explanation": "Prefijo en- delante de N: doble N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["inmaculado", "immaculado", "inmaculádo"],
+      "answer": "inmaculado",
+      "explanation": "Prefijo in- delante de M: se escribe NM."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["inmaduro", "immaduro", "inmadúro"],
+      "answer": "inmaduro",
+      "explanation": "Prefijo in- delante de M: NM."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["inmigrante", "immigrante", "inmigránte"],
+      "answer": "inmigrante",
+      "explanation": "Prefijo in- delante de M: NM."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["conmover", "commover", "conmober"],
+      "answer": "conmover",
+      "explanation": "Prefijo con- delante de M: NM."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["enfermo", "emfermo", "enférmo"],
+      "answer": "enfermo",
+      "explanation": "Delante de F se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["confianza", "comfianza", "confiansa"],
+      "answer": "confianza",
+      "explanation": "Delante de F se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["anfibio", "amfibio", "anfivio"],
+      "answer": "anfibio",
+      "explanation": "Delante de F se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tranvía", "tramvía", "tranvia"],
+      "answer": "tranvía",
+      "explanation": "Delante de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["convencer", "comvencer", "convenser"],
+      "answer": "convencer",
+      "explanation": "Delante de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["innovar", "imnovar", "inovar"],
+      "answer": "innovar",
+      "explanation": "Prefijo in- + novar: doble N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["perenne", "peremne", "peréne"],
+      "answer": "perenne",
+      "explanation": "Se escribe con doble N: perenne."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["gimnasia", "ginnasia", "jimnasia"],
+      "answer": "gimnasia",
+      "explanation": "Grupo consonántico mn: gimnasia."
+    }
+  ]
+}

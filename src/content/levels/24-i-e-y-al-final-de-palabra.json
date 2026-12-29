@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 24,
+  "block": 2,
+  "title": "i e y al final de palabra",
+  "boss": false,
+  "rule": {
+    "summary": "Al final de palabra se escribe Y cuando forma diptongo o triptongo átono (rey, hoy, buey). Se escribe I cuando la vocal final es tónica (jabalí, colibrí).",
+    "examples": ["jersey", "esquí", "muy"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente el final de esta palabra?",
+      "options": ["jersey", "jersei", "jerséi"],
+      "answer": "jersey",
+      "explanation": "Al final de palabra se escribe Y cuando forma diptongo átono."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vimos un ___ corriendo por el bosque.",
+      "options": ["jabalí", "jabaly", "jabali"],
+      "answer": "jabalí",
+      "explanation": "Cuando la vocal final es tónica, se escribe I con tilde: jabalí."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Hoi hemos aprendido una regla nueva de ortografía.",
+      "errorWord": "Hoi",
+      "explanation": "Se escribe «Hoy» con Y al final."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la grafía correcta:",
+      "options": ["buey", "buei", "büey"],
+      "answer": "buey",
+      "explanation": "Triptongo final átono: se escribe con Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["esquí", "esquý", "esqui"],
+      "answer": "esquí",
+      "explanation": "Vocal final tónica: se escribe I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["rey", "rei", "réy"],
+      "answer": "rey",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ley", "lei", "léy"],
+      "answer": "ley",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["muy", "mui", "múy"],
+      "answer": "muy",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["soy", "soi", "sóy"],
+      "answer": "soy",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["voy", "voi", "vóy"],
+      "answer": "voy",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["estoy", "estoi", "estóy"],
+      "answer": "estoy",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["convoy", "convoi", "convóy"],
+      "answer": "convoy",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["carey", "carei", "caréy"],
+      "answer": "carey",
+      "explanation": "Diptongo final átono: se escribe Y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["colibrí", "colibry", "colibri"],
+      "answer": "colibrí",
+      "explanation": "Vocal final tónica: se escribe I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["marroquí", "marroquy", "marroqui"],
+      "answer": "marroquí",
+      "explanation": "Vocal final tónica: se escribe I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bisturí", "bistury", "bisturi"],
+      "answer": "bisturí",
+      "explanation": "Vocal final tónica: I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["maniquí", "maniquy", "maniqui"],
+      "answer": "maniquí",
+      "explanation": "Vocal final tónica: I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["rubí", "ruby", "rubi"],
+      "answer": "rubí",
+      "explanation": "Vocal final tónica: I con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["fui", "fuy", "fuí"],
+      "answer": "fui",
+      "explanation": "Monosílabo terminado en I sin tilde: fui."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Uruguay", "Uruguai", "Urugüay"],
+      "answer": "Uruguay",
+      "explanation": "Triptongo final átono: se escribe Y."
+    }
+  ]
+}

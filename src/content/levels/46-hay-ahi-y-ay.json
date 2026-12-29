@@ -1,0 +1,189 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 46,
+  "block": 4,
+  "title": "Hay, ahí y ay",
+  "boss": false,
+  "rule": {
+    "summary": "«Hay» es del verbo haber; «ahí» es un adverbio de lugar; «¡ay!» es una interjección de dolor o sorpresa.",
+    "examples": ["Ahí hay un mapa", "¡Ay, qué susto!"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "En esta biblioteca ___ más de mil libros.",
+      "options": ["hay", "ahí", "ay"],
+      "answer": "hay",
+      "explanation": "Forma impersonal del verbo haber: hay."
+    },
+    {
+      "type": "fill",
+      "prompt": "Deja tu mochila ___ encima de la silla.",
+      "options": ["ahí", "hay", "ay"],
+      "answer": "ahí",
+      "explanation": "Adverbio de lugar: ahí."
+    },
+    {
+      "type": "fill",
+      "prompt": "¡___, me he pinchado con un erizo de mar!",
+      "options": ["Ay", "Hay", "Ahí"],
+      "answer": "Ay",
+      "explanation": "Interjección que expresa dolor o sorpresa: ¡Ay!"
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Mira, hay encima de la mesa tienes una carta.",
+      "errorWord": "hay",
+      "explanation": "Aquí «hay» indica lugar, por lo que debe ser «ahí»."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la oración impecable:",
+      "options": [
+        "¡Ay! Ahí hay una araña enorme.",
+        "¡Hay! Ahí ay una araña enorme.",
+        "¡Ahí! Hay ay una araña enorme."
+      ],
+      "answer": "¡Ay! Ahí hay una araña enorme.",
+      "explanation": "¡Ay! (exclamación) + Ahí (lugar) + hay (verbo haber)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Hay tres barcos en el puerto.",
+        "Ahí tres barcos en el puerto.",
+        "Ay tres barcos en el puerto."
+      ],
+      "answer": "Hay tres barcos en el puerto.",
+      "explanation": "Verbo haber: Hay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Pon los libros ahí mismo.", "Pon los libros hay mismo.", "Pon los libros ay mismo."],
+      "answer": "Pon los libros ahí mismo.",
+      "explanation": "Adverbio de lugar: ahí."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡Ay, qué dolor de cabeza!", "¡Hay, qué dolor de cabeza!", "¡Ahí, qué dolor de cabeza!"],
+      "answer": "¡Ay, qué dolor de cabeza!",
+      "explanation": "Exclamación: ¡Ay!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["No hay nadie en el patio.", "No ahí nadie en el patio.", "No ay nadie en el patio."],
+      "answer": "No hay nadie en el patio.",
+      "explanation": "Verbo haber: hay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Ahí es donde guardo mis secretos.",
+        "Hay es donde guardo mis secretos.",
+        "Ay es donde guardo mis secretos."
+      ],
+      "answer": "Ahí es donde guardo mis secretos.",
+      "explanation": "Lugar: Ahí."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¡Ay de mí si pierdo el mapa!",
+        "¡Hay de mí si pierdo el mapa!",
+        "¡Ahí de mí si pierdo el mapa!"
+      ],
+      "answer": "¡Ay de mí si pierdo el mapa!",
+      "explanation": "Exclamación de lamento: ¡Ay!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Cuántas islas hay en total?",
+        "¿Cuántas islas ahí en total?",
+        "¿Cuántas islas ay en total?"
+      ],
+      "answer": "¿Cuántas islas hay en total?",
+      "explanation": "Verbo haber: hay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Quédate ahí hasta que regrese.",
+        "Quédate hay hasta que regrese.",
+        "Quédate ay hasta que regrese."
+      ],
+      "answer": "Quédate ahí hasta que regrese.",
+      "explanation": "Adverbio de lugar: ahí."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡Ay, casi me caigo!", "¡Hay, casi me caigo!", "¡Ahí, casi me caigo!"],
+      "answer": "¡Ay, casi me caigo!",
+      "explanation": "Interjección: ¡Ay!"
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "En ese cofre hay monedas de oro.",
+        "En ese cofre ahí monedas de oro.",
+        "En ese cofre ay monedas de oro."
+      ],
+      "answer": "En ese cofre hay monedas de oro.",
+      "explanation": "Verbo haber: hay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Por ahí se va al faro.", "Por hay se va al faro.", "Por ay se va al faro."],
+      "answer": "Por ahí se va al faro.",
+      "explanation": "Lugar: ahí."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Se oyó un ay lastimero.", "Se oyó un hay lastimero.", "Se oyó un ahí lastimero."],
+      "answer": "Se oyó un ay lastimero.",
+      "explanation": "Sustantivo referido al quejido: ay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Aquí no hay quien viva.", "Aquí no ahí quien viva.", "Aquí no ay quien viva."],
+      "answer": "Aquí no hay quien viva.",
+      "explanation": "Verbo haber: hay."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Mira ahí arriba en el mástil.",
+        "Mira hay arriba en el mástil.",
+        "Mira ay arriba en el mástil."
+      ],
+      "answer": "Mira ahí arriba en el mástil.",
+      "explanation": "Lugar: ahí."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Hay que tener mucha paciencia.",
+        "Ahí que tener mucha paciencia.",
+        "Ay que tener mucha paciencia."
+      ],
+      "answer": "Hay que tener mucha paciencia.",
+      "explanation": "Perífrasis «hay que»: hay."
+    }
+  ]
+}

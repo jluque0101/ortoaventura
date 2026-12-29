@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 15,
+  "block": 2,
+  "title": "Uso de c, qu y k",
+  "boss": false,
+  "rule": {
+    "summary": "El sonido /k/ se escribe con C delante de A, O, U (cuaderno), con QU delante de E, I (mosquito, paquete) y con K en préstamos como kilo o kayak.",
+    "examples": ["bosque", "kilos", "química"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe correctamente?",
+      "options": ["mosquito", "moscito", "moskito"],
+      "answer": "mosquito",
+      "explanation": "Delante de E e I el sonido /k/ se escribe con QU."
+    },
+    {
+      "type": "fill",
+      "prompt": "Compramos dos ___ de naranjas en el mercado.",
+      "options": ["kilos", "quilos", "cilos"],
+      "answer": "kilos",
+      "explanation": "«Kilo» conserva la K de su origen griego."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El bosce estaba lleno de árboles centenarios.",
+      "errorWord": "bosce",
+      "explanation": "Delante de E, el sonido /k/ se escribe con QU: bosque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["cuaderno", "quaderno", "kuaderno"],
+      "answer": "cuaderno",
+      "explanation": "Delante de A, O y U se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["paquete", "pacete", "pakete"],
+      "answer": "paquete",
+      "explanation": "Se escribe QU delante de E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["queso", "ceso", "keso"],
+      "answer": "queso",
+      "explanation": "Delante de E, el sonido /k/ se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["química", "címica", "kímica"],
+      "answer": "química",
+      "explanation": "Delante de I, el sonido /k/ se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["kilómetro", "quilómetro", "cilómetro"],
+      "answer": "kilómetro",
+      "explanation": "Conserva la K de su origen griego."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["kayak", "cayac", "quayac"],
+      "answer": "kayak",
+      "explanation": "Préstamo internacional escrito con K."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["caballo", "quaballo", "kaballo"],
+      "answer": "caballo",
+      "explanation": "Delante de A se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["conejo", "quonejo", "konejo"],
+      "answer": "conejo",
+      "explanation": "Delante de O se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cuchara", "quuchara", "kuchara"],
+      "answer": "cuchara",
+      "explanation": "Delante de U se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["raqueta", "raceta", "raketa"],
+      "answer": "raqueta",
+      "explanation": "Delante de E se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["esquina", "escina", "eskina"],
+      "answer": "esquina",
+      "explanation": "Delante de I se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["koala", "coala", "quoala"],
+      "answer": "koala",
+      "explanation": "Préstamo escrito con K."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["kárate", "cárate", "quárate"],
+      "answer": "kárate",
+      "explanation": "Préstamo internacional con K y tilde esdrújula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["pequeño", "peceño", "pekeño"],
+      "answer": "pequeño",
+      "explanation": "Delante de E se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["máquina", "mácina", "mákina"],
+      "answer": "máquina",
+      "explanation": "Delante de I se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["chaqueta", "chaceta", "chaketa"],
+      "answer": "chaqueta",
+      "explanation": "Delante de E se escribe QU."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["curioso", "qurioso", "kurioso"],
+      "answer": "curioso",
+      "explanation": "Delante de U se escribe C."
+    }
+  ]
+}

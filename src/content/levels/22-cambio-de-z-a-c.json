@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 22,
+  "block": 2,
+  "title": "Cambio de z a c",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras terminadas en Z cambian la Z por C al formar el plural o derivados delante de E o I (lápiz -> lápices; feliz -> felicidad).",
+    "examples": ["peces", "cruces", "avestruces"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es el plural correcto de «lápiz»?",
+      "options": ["lápices", "lápizes", "lapices"],
+      "answer": "lápices",
+      "explanation": "Las palabras acabadas en Z cambian la Z por C delante de E o I."
+    },
+    {
+      "type": "fill",
+      "prompt": "En el acuario nadaban muchos ___ de colores.",
+      "options": ["peces", "pezes", "péces"],
+      "answer": "peces",
+      "explanation": "El plural de «pez» se escribe con C: peces."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Os deseamos mucha felizidad en vuestro viaje.",
+      "errorWord": "felizidad",
+      "explanation": "Delante de I, la Z de «feliz» cambia a C: felicidad."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala el plural correcto de «avestruz»:",
+      "options": ["avestruces", "avestruzes", "avestrúces"],
+      "answer": "avestruces",
+      "explanation": "La Z final cambia a C en el plural: avestruces."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe el plural de «disfraz»?",
+      "options": ["disfraces", "disfrazes", "disfráces"],
+      "answer": "disfraces",
+      "explanation": "La Z se transforma en C delante de -es: disfraces."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cruces", "cruzes", "crúces"],
+      "answer": "cruces",
+      "explanation": "Plural de cruz: la Z cambia a C delante de E."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["nueces", "nuezes", "nuéces"],
+      "answer": "nueces",
+      "explanation": "Plural de nuez: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["raíces", "raízes", "raices"],
+      "answer": "raíces",
+      "explanation": "Plural de raíz: Z cambia a C y mantiene tilde en hiato."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["narices", "narizes", "naríces"],
+      "answer": "narices",
+      "explanation": "Plural de nariz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["capaces", "capazes", "capáces"],
+      "answer": "capaces",
+      "explanation": "Plural de capaz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["audaces", "audazes", "audáces"],
+      "answer": "audaces",
+      "explanation": "Plural de audaz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["veloces", "velozes", "velóces"],
+      "answer": "veloces",
+      "explanation": "Plural de veloz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["feroces", "ferozes", "feróces"],
+      "answer": "feroces",
+      "explanation": "Plural de feroz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["altavoces", "altavozes", "altavóces"],
+      "answer": "altavoces",
+      "explanation": "Plural de altavoz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["antifaces", "antifazes", "antifáces"],
+      "answer": "antifaces",
+      "explanation": "Plural de antifaz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["arroces", "arrozes", "arróces"],
+      "answer": "arroces",
+      "explanation": "Plural de arroz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["maíces", "maízes", "maices"],
+      "answer": "maíces",
+      "explanation": "Plural de maíz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tapices", "tapizes", "tapíces"],
+      "answer": "tapices",
+      "explanation": "Plural de tapiz: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["jueces", "juezes", "juéces"],
+      "answer": "jueces",
+      "explanation": "Plural de juez: Z cambia a C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["veces", "vezes", "véces"],
+      "answer": "veces",
+      "explanation": "Plural de vez: Z cambia a C."
+    }
+  ]
+}

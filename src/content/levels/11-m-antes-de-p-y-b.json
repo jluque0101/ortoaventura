@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 11,
+  "block": 2,
+  "title": "M antes de p y b",
+  "boss": false,
+  "rule": {
+    "summary": "Delante de P y B se escribe siempre M (campo, bombilla). Delante de V y F se escribe siempre N (invierno, enfermo).",
+    "examples": ["compañeros", "ambulancia", "enviar"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es la palabra correcta?",
+      "options": ["bombilla", "bonbilla", "vombilla"],
+      "answer": "bombilla",
+      "explanation": "Antes de B y P se escribe siempre M."
+    },
+    {
+      "type": "fill",
+      "prompt": "En ___ hace mucho frío en la montaña.",
+      "options": ["invierno", "imvierno", "imbierno"],
+      "answer": "invierno",
+      "explanation": "Antes de V se escribe siempre N, nunca M."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Todos los conpañeros ayudaron a recoger.",
+      "errorWord": "conpañeros",
+      "explanation": "Antes de P se escribe M: compañeros."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la grafía correcta:",
+      "options": ["ambulancia", "anbulancia", "anvulancia"],
+      "answer": "ambulancia",
+      "explanation": "Delante de B se escribe M."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vamos a ___ un paquete a nuestros abuelos.",
+      "options": ["enviar", "emviar", "embiar"],
+      "answer": "enviar",
+      "explanation": "Delante de V se escribe N: enviar."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["campo", "canpo", "kampo"],
+      "answer": "campo",
+      "explanation": "Antes de P se escribe siempre M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cambiar", "canbiar", "camviar"],
+      "answer": "cambiar",
+      "explanation": "Antes de B se escribe siempre M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tambor", "tanbor", "tambór"],
+      "answer": "tambor",
+      "explanation": "Antes de B se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["sombrero", "sonbrero", "somvrero"],
+      "answer": "sombrero",
+      "explanation": "Antes de B se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["empezar", "enpezar", "empesar"],
+      "answer": "empezar",
+      "explanation": "Antes de P se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["limpio", "linpio", "límpio"],
+      "answer": "limpio",
+      "explanation": "Antes de P se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cumpleaños", "cunpleaños", "cumpleanos"],
+      "answer": "cumpleaños",
+      "explanation": "Antes de P se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["invierno", "imvierno", "imbierno"],
+      "answer": "invierno",
+      "explanation": "Antes de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["convivir", "comvivir", "combibir"],
+      "answer": "convivir",
+      "explanation": "Antes de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["invento", "imvento", "imbento"],
+      "answer": "invento",
+      "explanation": "Antes de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["envidia", "emvidia", "embidia"],
+      "answer": "envidia",
+      "explanation": "Antes de V se escribe N."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["alfombra", "alfonbra", "alfomvra"],
+      "answer": "alfombra",
+      "explanation": "Antes de B se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tiempo", "tienpo", "tiémpo"],
+      "answer": "tiempo",
+      "explanation": "Antes de P se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["combate", "conbate", "comvate"],
+      "answer": "combate",
+      "explanation": "Antes de B se escribe M."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["campeón", "canpeón", "campeon"],
+      "answer": "campeón",
+      "explanation": "Antes de P se escribe M."
+    }
+  ]
+}

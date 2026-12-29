@@ -1,0 +1,197 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 44,
+  "block": 4,
+  "title": "Sino y si no",
+  "boss": false,
+  "rule": {
+    "summary": "«Sino» (junto) contrapone ideas o significa destino. «Si no» (separado) introduce una condición negativa.",
+    "examples": ["No es perro, sino lobo", "Si no estudias..."]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "No quiero refresco, ___ agua fresca.",
+      "options": ["sino", "si no", "sinó"],
+      "answer": "sino",
+      "explanation": "Conjunción adversativa que contrapone dos ideas: sino."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ te abrigas bien, pasarás frío en cubierta.",
+      "options": ["Si no", "Sino", "Sinó"],
+      "answer": "Si no",
+      "explanation": "Condicional «si» + negación «no»: separado."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Sino repasas las reglas, cometerás faltas.",
+      "errorWord": "Sino",
+      "explanation": "Introduce una condición negativa: Si no repasas..."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la frase correcta:",
+      "options": [
+        "No fue Juan, sino Pedro quien ganó.",
+        "No fue Juan, si no Pedro quien ganó.",
+        "No fue Juan, sinó Pedro quien ganó."
+      ],
+      "answer": "No fue Juan, sino Pedro quien ganó.",
+      "explanation": "Contraposición directa: va junto (sino)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿En qué frase «sino» significa «destino»?",
+      "options": ["Aceptó su sino con valentía.", "Sino vienes, me voy.", "No es rojo, si no azul."],
+      "answer": "Aceptó su sino con valentía.",
+      "explanation": "Como sustantivo, «sino» significa destino o fatalidad."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No es un perro, sino un lobo.",
+        "No es un perro, si no un lobo.",
+        "No es un perro, sinó un lobo."
+      ],
+      "answer": "No es un perro, sino un lobo.",
+      "explanation": "Contraposición directa: junto (sino)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["No quiero té, sino café.", "No quiero té, si no café.", "No quiero té, sinó café."],
+      "answer": "No quiero té, sino café.",
+      "explanation": "Contraposición: sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Si no estudias, no aprobarás.",
+        "Sino estudias, no aprobarás.",
+        "Sinó estudias, no aprobarás."
+      ],
+      "answer": "Si no estudias, no aprobarás.",
+      "explanation": "Condición negativa: separado (Si no)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Avísame si no puedes venir.", "Avísame sino puedes venir.", "Avísame sinó puedes venir."],
+      "answer": "Avísame si no puedes venir.",
+      "explanation": "Condición negativa: si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No lo hizo él, sino su hermano.",
+        "No lo hizo él, si no su hermano.",
+        "No lo hizo él, sinó su hermano."
+      ],
+      "answer": "No lo hizo él, sino su hermano.",
+      "explanation": "Contraposición: sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Si no llueve, iremos a la playa.",
+        "Sino llueve, iremos a la playa.",
+        "Sinó llueve, iremos a la playa."
+      ],
+      "answer": "Si no llueve, iremos a la playa.",
+      "explanation": "Condición: Si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No solo lee, sino que también escribe.",
+        "No solo lee, si no que también escribe.",
+        "No solo lee, sinó que también escribe."
+      ],
+      "answer": "No solo lee, sino que también escribe.",
+      "explanation": "Locución «no solo..., sino también»: junto."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Nadie lo sabe sino tú.", "Nadie lo sabe si no tú.", "Nadie lo sabe sinó tú."],
+      "answer": "Nadie lo sabe sino tú.",
+      "explanation": "Equivale a «excepto tú»: sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Qué harás si no llega el tren?",
+        "¿Qué harás sino llega el tren?",
+        "¿Qué harás sinó llega el tren?"
+      ],
+      "answer": "¿Qué harás si no llega el tren?",
+      "explanation": "Condición: si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["No es verde, sino azul.", "No es verde, si no azul.", "No es verde, sinó azul."],
+      "answer": "No es verde, sino azul.",
+      "explanation": "Contraposición: sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Si no te das prisa, zarpará el barco.",
+        "Sino te das prisa, zarpará el barco.",
+        "Sinó te das prisa, zarpará el barco."
+      ],
+      "answer": "Si no te das prisa, zarpará el barco.",
+      "explanation": "Condición: Si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Ese fue su trágico sino.", "Ese fue su trágico si no.", "Ese fue su trágico sinó."],
+      "answer": "Ese fue su trágico sino.",
+      "explanation": "Sustantivo («destino»): sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No busco fama, sino sabiduría.",
+        "No busco fama, si no sabiduría.",
+        "No busco fama, sinó sabiduría."
+      ],
+      "answer": "No busco fama, sino sabiduría.",
+      "explanation": "Contraposición: sino."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Si no riegas las plantas, se secarán.",
+        "Sino riegas las plantas, se secarán.",
+        "Sinó riegas las plantas, se secarán."
+      ],
+      "answer": "Si no riegas las plantas, se secarán.",
+      "explanation": "Condición: Si no."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No era martes, sino miércoles.",
+        "No era martes, si no miércoles.",
+        "No era martes, sinó miércoles."
+      ],
+      "answer": "No era martes, sino miércoles.",
+      "explanation": "Contraposición: sino."
+    }
+  ]
+}

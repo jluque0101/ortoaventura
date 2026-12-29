@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 8,
+  "block": 2,
+  "title": "Uso de b y v",
+  "boss": false,
+  "rule": {
+    "summary": "Se escriben con B las palabras que empiezan por bu-, bur-, bus- y los grupos bl/br. Se escriben con V las que empiezan por eva-, eve-, evi-, evo- y tras ad-, sub-, ob-.",
+    "examples": ["búsqueda", "evitar", "advertencia"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Qué palabra está bien escrita?",
+      "options": ["búsqueda", "vúsqueda", "busqueda"],
+      "answer": "búsqueda",
+      "explanation": "Las palabras que empiezan por bu-, bur- y bus- se escriben con B."
+    },
+    {
+      "type": "fill",
+      "prompt": "Debemos ___ los errores ortográficos en el texto.",
+      "options": ["evitar", "ebitar", "hebitar"],
+      "answer": "evitar",
+      "explanation": "Las palabras que empiezan por eva-, eve-, evi- y evo- se escriben con V."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El detective inició una intensa vúsqueda por la ciudad.",
+      "errorWord": "vúsqueda",
+      "explanation": "Se escribe «búsqueda» con B (regla de bu-, bur-, bus-)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["advertencia", "adbertencia", "avertencia"],
+      "answer": "advertencia",
+      "explanation": "Después de la sílaba ad- se escribe siempre V (advertir, adversario)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["burbuja", "vurbuja", "burvuja"],
+      "answer": "burbuja",
+      "explanation": "Empieza por bur-, por lo tanto se escribe con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["burladero", "vurladero", "burladéro"],
+      "answer": "burladero",
+      "explanation": "Las palabras que empiezan por bur- se escriben con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["evadir", "ebadir", "hebadir"],
+      "answer": "evadir",
+      "explanation": "Las palabras que empiezan por eva- se escriben con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["evento", "ebento", "hevento"],
+      "answer": "evento",
+      "explanation": "Las palabras que empiezan por eve- se escriben con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["evolución", "ebolución", "evolucion"],
+      "answer": "evolución",
+      "explanation": "Las palabras que empiezan por evo- se escriben con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["ébano", "évano", "ebano"],
+      "answer": "ébano",
+      "explanation": "«Ébano» es la excepción a la regla de eva-, eve-, evi-, evo-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["adversario", "adbersario", "aversario"],
+      "answer": "adversario",
+      "explanation": "Detrás de la sílaba ad- se escribe siempre V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["subvención", "subbención", "suvención"],
+      "answer": "subvención",
+      "explanation": "Detrás del prefijo sub- se escribe V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["obvio", "obbio", "ovio"],
+      "answer": "obvio",
+      "explanation": "Detrás de ob- se escribe V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["brújula", "vrújula", "brujula"],
+      "answer": "brújula",
+      "explanation": "Delante de R (grupo br-) se escribe siempre B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["blusa", "vlusa", "blúsa"],
+      "answer": "blusa",
+      "explanation": "Delante de L (grupo bl-) se escribe siempre B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["bucanero", "vucanero", "bucanéro"],
+      "answer": "bucanero",
+      "explanation": "Empieza por bu-, se escribe con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["burla", "vurla", "búrla"],
+      "answer": "burla",
+      "explanation": "Empieza por bur-, se escribe con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["buscar", "vuscar", "buscár"],
+      "answer": "buscar",
+      "explanation": "Empieza por bus-, se escribe con B."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["evidencia", "ebidencia", "evidensia"],
+      "answer": "evidencia",
+      "explanation": "Empieza por evi-, se escribe con V."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["advertir", "adbertir", "avertir"],
+      "answer": "advertir",
+      "explanation": "Después de ad- se escribe V."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 40,
+  "block": 3,
+  "title": "Aun y aún",
+  "boss": false,
+  "rule": {
+    "summary": "«Aún» lleva tilde cuando equivale a «todavía». «Aun» se escribe sin tilde cuando equivale a «incluso, hasta o ni siquiera».",
+    "examples": ["Aún no ha llegado", "Aun sin mapa lo halló"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "___ no hemos terminado de explorar la isla.",
+      "options": ["Aún", "Aun", "Aùn"],
+      "answer": "Aún",
+      "explanation": "Equivale a «todavía», por lo tanto lleva tilde: Aún."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la oración correcta:",
+      "options": [
+        "Aun los más pequeños superaron el reto.",
+        "Aún los más pequeños superaron el reto.",
+        "Aun cuándo llueva saldremos."
+      ],
+      "answer": "Aun los más pequeños superaron el reto.",
+      "explanation": "Aquí equivale a «incluso», por lo que se escribe sin tilde: Aun."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Es muy tarde y aun no ha llegado el autobús.",
+      "errorWord": "aun",
+      "explanation": "Significa «todavía», por tanto lleva tilde: aún."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿En qué frase debe llevar tilde «aún»?",
+      "options": ["¿Aún sigues estudiando?", "Aun así, lo intentaremos.", "Ni aun gritando nos oyó."],
+      "answer": "¿Aún sigues estudiando?",
+      "explanation": "Significa «¿Todavía sigues estudiando?»."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ sin mapa, supimos encontrar el puerto.",
+      "options": ["Aun", "Aún", "Ahún"],
+      "answer": "Aun",
+      "explanation": "Equivale a «incluso sin mapa», va sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Aún queda mucho camino por recorrer.",
+        "Aun queda mucho camino por recorrer.",
+        "Aún queda mucho camino por recorér."
+      ],
+      "answer": "Aún queda mucho camino por recorrer.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¿Aún no has desayunado?", "¿Aun no has desayunado?", "¿Aún no has desallunado?"],
+      "answer": "¿Aún no has desayunado?",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Aún es pronto para zarpar.", "Aun es pronto para zarpar.", "Aún es pronto para sarpar."],
+      "answer": "Aún es pronto para zarpar.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Aún conservo aquel mapa antiguo.",
+        "Aun conservo aquel mapa antiguo.",
+        "Aún conservo aquel mapa antigüo."
+      ],
+      "answer": "Aún conservo aquel mapa antiguo.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Aún te recuerdo con cariño.",
+        "Aun te recuerdo con cariño.",
+        "Aún té recuerdo con cariño."
+      ],
+      "answer": "Aún te recuerdo con cariño.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Aun sabiendo el riesgo, avanzó.",
+        "Aún sabiendo el riesgo, avanzó.",
+        "Aun sabiendo el riesgo, avanzo."
+      ],
+      "answer": "Aun sabiendo el riesgo, avanzó.",
+      "explanation": "Equivale a «incluso»: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Aun en invierno se baña en el mar.",
+        "Aún en invierno se baña en el mar.",
+        "Aun en imbierno se baña en el mar."
+      ],
+      "answer": "Aun en invierno se baña en el mar.",
+      "explanation": "Equivale a «incluso»: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Ni aun así logró convencerlo.",
+        "Ni aún así logró convencerlo.",
+        "Ni aun asi logró convencerlo."
+      ],
+      "answer": "Ni aun así logró convencerlo.",
+      "explanation": "Locución «ni aun» (ni siquiera): sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Aun cuando llueva, iremos.", "Aún cuando llueva, iremos.", "Aun cuándo llueva, iremos."],
+      "answer": "Aun cuando llueva, iremos.",
+      "explanation": "Locución «aun cuando» (aunque): sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Todos aprobaron, aun los más despistados.",
+        "Todos aprobaron, aún los más despistados.",
+        "Todos aprobaron, aun los mas despistados."
+      ],
+      "answer": "Todos aprobaron, aun los más despistados.",
+      "explanation": "Equivale a «incluso»: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El barco aún no ha atracado.",
+        "El barco aun no ha atracado.",
+        "El barco aún no a atracado."
+      ],
+      "answer": "El barco aún no ha atracado.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Aún tengo esperanza de ganar.",
+        "Aun tengo esperanza de ganar.",
+        "Aún tengo esperansa de ganar."
+      ],
+      "answer": "Aún tengo esperanza de ganar.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Aun los expertos se sorprendieron.",
+        "Aún los expertos se sorprendieron.",
+        "Aun los espertos se sorprendieron."
+      ],
+      "answer": "Aun los expertos se sorprendieron.",
+      "explanation": "Equivale a «incluso»: sin tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¿Todavía sigues ahí? Sí, aún estoy aquí.",
+        "¿Todavía sigues ahí? Sí, aun estoy aquí.",
+        "¿Todavia sigues ahí? Sí, aún estoy aquí."
+      ],
+      "answer": "¿Todavía sigues ahí? Sí, aún estoy aquí.",
+      "explanation": "Equivale a «todavía»: lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Aun sin ayuda, terminó a tiempo.",
+        "Aún sin ayuda, terminó a tiempo.",
+        "Aun sin alluda, terminó a tiempo."
+      ],
+      "answer": "Aun sin ayuda, terminó a tiempo.",
+      "explanation": "Equivale a «incluso»: sin tilde."
+    }
+  ]
+}

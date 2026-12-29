@@ -1,0 +1,217 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 52,
+  "block": 4,
+  "title": "Conque, con que y con qué",
+  "boss": false,
+  "rule": {
+    "summary": "«Conque» (junto) equivale a «así que / por lo tanto». «Con qué» (con tilde) es interrogativo/exclamativo. «Con que» equivale a «con el cual».",
+    "examples": ["Ya es tarde, conque vámonos", "¿Con qué llave?"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Ya hemos terminado de cenar, ___ vámonos a dormir.",
+      "options": ["conque", "con que", "con qué"],
+      "answer": "conque",
+      "explanation": "Conjunción ilativa que equivale a «así que / por lo tanto»: conque."
+    },
+    {
+      "type": "fill",
+      "prompt": "¿___ herramientas has reparado el timón?",
+      "options": ["Con qué", "Conque", "Con que"],
+      "answer": "Con qué",
+      "explanation": "Preposición «con» + interrogativo «qué»: separado y con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la frase correcta (equivale a «con el cual»):",
+      "options": [
+        "Este es el bolígrafo con que firmé el contrato.",
+        "Este es el bolígrafo conque firmé el contrato.",
+        "Este es el bolígrafo con qué firmé el contrato."
+      ],
+      "answer": "Este es el bolígrafo con que firmé el contrato.",
+      "explanation": "Preposición «con» + relativo «que»: separado y sin tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "No sabemos conque pincel pintó el cuadro.",
+      "errorWord": "conque",
+      "explanation": "Es una pregunta indirecta (¿con qué pincel?): debe escribirse separado y con tilde (con qué)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "¡Con qué alegría recibieron la noticia!",
+        "¡Conque alegría recibieron la noticia!",
+        "¡Con que alegría recibieron la noticia!"
+      ],
+      "answer": "¡Con qué alegría recibieron la noticia!",
+      "explanation": "Sentido exclamativo: Con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "No estudiaste, conque no te quejes.",
+        "No estudiaste, con que no te quejes.",
+        "No estudiaste, con qué no te quejes."
+      ],
+      "answer": "No estudiaste, conque no te quejes.",
+      "explanation": "Equivale a «así que / por lo tanto»: conque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "¿Con qué llave abriste el cofre?",
+        "¿Conque llave abriste el cofre?",
+        "¿Con que llave abriste el cofre?"
+      ],
+      "answer": "¿Con qué llave abriste el cofre?",
+      "explanation": "Interrogativo: separado y con tilde (Con qué)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Esa es la brújula con que nos guiamos.",
+        "Esa es la brújula conque nos guiamos.",
+        "Esa es la brújula con qué nos guiamos."
+      ],
+      "answer": "Esa es la brújula con que nos guiamos.",
+      "explanation": "Equivale a «con la cual»: separado y sin tilde (con que)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Ya son las diez, conque vámonos.",
+        "Ya son las diez, con que vámonos.",
+        "Ya son las diez, con qué vámonos."
+      ],
+      "answer": "Ya son las diez, conque vámonos.",
+      "explanation": "Equivale a «así que»: conque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Dime con qué ingredientes hiciste el pastel.",
+        "Dime conque ingredientes hiciste el pastel.",
+        "Dime con que ingredientes hiciste el pastel."
+      ],
+      "answer": "Dime con qué ingredientes hiciste el pastel.",
+      "explanation": "Interrogativa indirecta: con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "El entusiasmo con que trabaja es admirable.",
+        "El entusiasmo conque trabaja es admirable.",
+        "El entusiasmo con qué trabaja es admirable."
+      ],
+      "answer": "El entusiasmo con que trabaja es admirable.",
+      "explanation": "Equivale a «con el cual»: con que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¡Con qué rapidez has terminado!",
+        "¡Conque rapidez has terminado!",
+        "¡Con que rapidez has terminado!"
+      ],
+      "answer": "¡Con qué rapidez has terminado!",
+      "explanation": "Exclamación: Con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Prometiste venir, conque cumple tu palabra.",
+        "Prometiste venir, con que cumple tu palabra.",
+        "Prometiste venir, con qué cumple tu palabra."
+      ],
+      "answer": "Prometiste venir, conque cumple tu palabra.",
+      "explanation": "Equivale a «así que»: conque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¿Con qué frecuencia lees novelas?",
+        "¿Conque frecuencia lees novelas?",
+        "¿Con que frecuencia lees novelas?"
+      ],
+      "answer": "¿Con qué frecuencia lees novelas?",
+      "explanation": "Interrogativo: Con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "La paciencia con que explica es ejemplar.",
+        "La paciencia conque explica es ejemplar.",
+        "La paciencia con qué explica es ejemplar."
+      ],
+      "answer": "La paciencia con que explica es ejemplar.",
+      "explanation": "Equivale a «con la cual»: con que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Hace frío, conque ponte el abrigo.",
+        "Hace frío, con que ponte el abrigo.",
+        "Hace frío, con qué ponte el abrigo."
+      ],
+      "answer": "Hace frío, conque ponte el abrigo.",
+      "explanation": "Equivale a «por lo tanto»: conque."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "No sé con qué intención lo dijo.",
+        "No sé conque intención lo dijo.",
+        "No sé con que intención lo dijo."
+      ],
+      "answer": "No sé con qué intención lo dijo.",
+      "explanation": "Interrogativa indirecta: con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Las herramientas con que construyó el barco.",
+        "Las herramientas conque construyó el barco.",
+        "Las herramientas con qué construyó el barco."
+      ],
+      "answer": "Las herramientas con que construyó el barco.",
+      "explanation": "Equivale a «con las cuales»: con que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["¡Con qué elegancia baila!", "¡Conque elegancia baila!", "¡Con que elegancia baila!"],
+      "answer": "¡Con qué elegancia baila!",
+      "explanation": "Exclamación: Con qué."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Ya tienes el mapa, conque empieza la aventura.",
+        "Ya tienes el mapa, con que empieza la aventura.",
+        "Ya tienes el mapa, con qué empieza la aventura."
+      ],
+      "answer": "Ya tienes el mapa, conque empieza la aventura.",
+      "explanation": "Equivale a «así que»: conque."
+    }
+  ]
+}

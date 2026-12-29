@@ -1,0 +1,12 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 7,
+  "block": 1,
+  "title": "NIVEL FINAL MAYÚSCULAS",
+  "boss": true,
+  "rule": {
+    "summary": "¡Gran Desafío del Archipiélago I! Repasa todas las reglas de las mayúsculas en 25 retos sin perder tus vidas.",
+    "examples": ["Nombres propios", "Geografía", "Siglas y títulos"]
+  },
+  "questions": []
+}

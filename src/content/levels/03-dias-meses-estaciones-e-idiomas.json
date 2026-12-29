@@ -1,0 +1,165 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 3,
+  "block": 1,
+  "title": "Días, meses, estaciones e idiomas",
+  "boss": false,
+  "rule": {
+    "summary": "Los días de la semana, meses del año, estaciones e idiomas se escriben siempre en minúscula, salvo en festividades o fechas históricas.",
+    "examples": ["lunes de octubre", "primavera", "habla inglés"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la oración correcta:",
+      "options": [
+        "El próximo lunes empieza octubre.",
+        "El próximo Lunes empieza Octubre.",
+        "El próximo lunes empieza Octubre."
+      ],
+      "answer": "El próximo lunes empieza octubre.",
+      "explanation": "Los días de la semana y los meses del año se escriben en minúscula."
+    },
+    {
+      "type": "fill",
+      "prompt": "En clase estudiamos ___ y francés.",
+      "options": ["inglés", "Inglés", "INGLÉS"],
+      "answer": "inglés",
+      "explanation": "Los nombres de los idiomas se escriben siempre con minúscula inicial."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Mi estación favorita del año es la Primavera.",
+      "errorWord": "Primavera.",
+      "explanation": "Las estaciones del año (primavera, verano, otoño, invierno) van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es la única excepción en que un día o mes lleva mayúscula?",
+      "options": [
+        "Cuando forma parte de una festividad o fecha histórica",
+        "Siempre que va en un título",
+        "Cuando hace buen tiempo"
+      ],
+      "answer": "Cuando forma parte de una festividad o fecha histórica",
+      "explanation": "Ejemplo: Viernes Santo o Primavera de Praga."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción correcta:",
+      "options": [
+        "Nací un viernes de noviembre.",
+        "Nací un Viernes de Noviembre.",
+        "Nací un viernes de Noviembre."
+      ],
+      "answer": "Nací un viernes de noviembre.",
+      "explanation": "Tanto «viernes» como «noviembre» son nombres comunes y van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["martes de febrero", "Martes de Febrero", "martes de Febrero"],
+      "answer": "martes de febrero",
+      "explanation": "Días y meses van siempre en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["miércoles de abril", "Miércoles de Abril", "miércoles de Abril"],
+      "answer": "miércoles de abril",
+      "explanation": "Los meses y días de la semana son nombres comunes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["jueves de mayo", "Jueves de Mayo", "jueves de Mayo"],
+      "answer": "jueves de mayo",
+      "explanation": "En español no se escriben con mayúscula ni días ni meses."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["domingo de agosto", "Domingo de Agosto", "domingo de Agosto"],
+      "answer": "domingo de agosto",
+      "explanation": "«Domingo» y «agosto» van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["otoño e invierno", "Otoño e Invierno", "Otoño e invierno"],
+      "answer": "otoño e invierno",
+      "explanation": "Las estaciones del año se escriben con minúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["verano en septiembre", "Verano en Septiembre", "verano en Septiembre"],
+      "answer": "verano en septiembre",
+      "explanation": "Estaciones y meses van siempre con minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["habla alemán y chino", "habla Alemán y Chino", "habla Alemán y chino"],
+      "answer": "habla alemán y chino",
+      "explanation": "Los nombres de idiomas van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["clase de italiano", "clase de Italiano", "clase de ITALIANO"],
+      "answer": "clase de italiano",
+      "explanation": "Los idiomas se escriben con minúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sábado de diciembre", "Sábado de Diciembre", "sábado de Diciembre"],
+      "answer": "sábado de diciembre",
+      "explanation": "Días y meses van con minúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["lunes de enero", "Lunes de Enero", "lunes de Enero"],
+      "answer": "lunes de enero",
+      "explanation": "Tanto «lunes» como «enero» van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Viernes Santo", "viernes santo", "Viernes santo"],
+      "answer": "Viernes Santo",
+      "explanation": "Excepción: las festividades religiosas llevan mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Primavera de Praga", "primavera de Praga", "Primavera de praga"],
+      "answer": "Primavera de Praga",
+      "explanation": "Excepción: los periodos históricos llevan mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["jueves de marzo", "Jueves de Marzo", "jueves de Marzo"],
+      "answer": "jueves de marzo",
+      "explanation": "Los días y meses van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["estudia portugués", "estudia Portugués", "estudia PORTUGUÉS"],
+      "answer": "estudia portugués",
+      "explanation": "Los nombres de lenguas van en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tarde de julio", "tarde de Julio", "Tarde de Julio"],
+      "answer": "tarde de julio",
+      "explanation": "Los meses del año se escriben en minúscula."
+    }
+  ]
+}

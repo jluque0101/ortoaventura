@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 25,
+  "block": 2,
+  "title": "J en pretéritos irregulares",
+  "boss": false,
+  "rule": {
+    "summary": "Los pretéritos perfectos simples de decir, traer y los verbos acabados en -ducir se escriben siempre con J (dije, trajeron, conduje).",
+    "examples": ["dijeron", "tradujimos", "produjeron"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Ayer mis tíos ___ una tarta de chocolate.",
+      "options": ["trajeron", "trageron", "trajieron"],
+      "answer": "trajeron",
+      "explanation": "El pretérito perfecto simple de traer se escribe con J (trajeron)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la forma verbal correcta:",
+      "options": ["conduje", "conduce", "conduge"],
+      "answer": "conduje",
+      "explanation": "Los verbos acabados en -ducir llevan J en el pretérito perfecto simple."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Ellos digeron la verdad desde el primer momento.",
+      "errorWord": "digeron",
+      "explanation": "Pretérito del verbo decir: se escribe con J (dijeron)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["tradujimos", "tradugimos", "tradujímos"],
+      "answer": "tradujimos",
+      "explanation": "Pretérito de traducir: se escribe con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción correcta:",
+      "options": ["produjeron", "produgeron", "produjieron"],
+      "answer": "produjeron",
+      "explanation": "Pretérito de producir: siempre con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["dije", "dige", "díje"],
+      "answer": "dije",
+      "explanation": "Pretérito de decir: se escribe con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dijimos", "digimos", "dijímos"],
+      "answer": "dijimos",
+      "explanation": "Pretérito de decir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["traje", "trage", "tráje"],
+      "answer": "traje",
+      "explanation": "Pretérito de traer: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["trajiste", "tragiste", "trajistes"],
+      "answer": "trajiste",
+      "explanation": "Pretérito de traer: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["condujeron", "condugeron", "condujieron"],
+      "answer": "condujeron",
+      "explanation": "Pretérito de conducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["produje", "produge", "prodúje"],
+      "answer": "produje",
+      "explanation": "Pretérito de producir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["tradujo", "tradugo", "tradúxo"],
+      "answer": "tradujo",
+      "explanation": "Pretérito de traducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["dedujimos", "dedugimos", "dedujímos"],
+      "answer": "dedujimos",
+      "explanation": "Pretérito de deducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["redujeron", "redugeron", "redujieron"],
+      "answer": "redujeron",
+      "explanation": "Pretérito de reducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["introdujo", "introdugo", "introdúxo"],
+      "answer": "introdujo",
+      "explanation": "Pretérito de introducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sedujo", "sedugo", "sedúxo"],
+      "answer": "sedujo",
+      "explanation": "Pretérito de seducir: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["distrajeron", "distrageron", "distrajieron"],
+      "answer": "distrajeron",
+      "explanation": "Pretérito de distraer: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["atraje", "atrage", "atráje"],
+      "answer": "atraje",
+      "explanation": "Pretérito de atraer: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["contrajeron", "contrageron", "contrajieron"],
+      "answer": "contrajeron",
+      "explanation": "Pretérito de contraer: con J."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["predijeron", "predigeron", "predijieron"],
+      "answer": "predijeron",
+      "explanation": "Pretérito de predecir: con J."
+    }
+  ]
+}

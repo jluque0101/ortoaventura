@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 32,
+  "block": 3,
+  "title": "Palabras sobresdrújulas",
+  "boss": false,
+  "rule": {
+    "summary": "Las palabras sobresdrújulas (tónica antes de la antepenúltima sílaba) llevan tilde SIEMPRE.",
+    "examples": ["cuéntamelo", "dígaselo", "devuélvemelo"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra sobresdrújula bien escrita:",
+      "options": ["cuéntamelo", "cuentamelo", "cuentámelo"],
+      "answer": "cuéntamelo",
+      "explanation": "Las sobresdrújulas llevan tilde siempre (cuén-ta-me-lo)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Si sabes la respuesta, ___ ahora mismo.",
+      "options": ["dígaselo", "digaselo", "digáselo"],
+      "answer": "dígaselo",
+      "explanation": "Sobresdrújula (dí-ga-se-lo): siempre con tilde."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "Cuando termines el libro, devuelvemelo por favor.",
+      "errorWord": "devuelvemelo",
+      "explanation": "Sobresdrújula: lleva tilde en la sílaba tónica (devuélvemelo)."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["explícanoslo", "explicanoslo", "explicánoslo"],
+      "answer": "explícanoslo",
+      "explanation": "Sobresdrújula: lleva tilde siempre."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción correcta:",
+      "options": ["cómpraselo", "compraselo", "compráselo"],
+      "answer": "cómpraselo",
+      "explanation": "Sobresdrújula: lleva tilde en cóm-."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["repíteselo", "repiteselo", "repitesélo"],
+      "answer": "repíteselo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["entrégamelo", "entregamelo", "entregamélo"],
+      "answer": "entrégamelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["guárdaselo", "guardaselo", "guardasélo"],
+      "answer": "guárdaselo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["envíaselo", "enviaselo", "enviasélo"],
+      "answer": "envíaselo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["recuérdamelo", "recuerdamelo", "recuerdamélo"],
+      "answer": "recuérdamelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["apréndetelo", "aprendetelo", "aprendetélo"],
+      "answer": "apréndetelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["búscamelo", "buscamelo", "buscamélo"],
+      "answer": "búscamelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["tráemelo", "traemelo", "traemélo"],
+      "answer": "tráemelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["pídeselo", "pideselo", "pidesélo"],
+      "answer": "pídeselo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cántanosla", "cantanosla", "cantanósla"],
+      "answer": "cántanosla",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["llévatelo", "llevatelo", "llevatélo"],
+      "answer": "llévatelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cómpramelo", "compramelo", "compramélo"],
+      "answer": "cómpramelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["júramelo", "juramelo", "juramélo"],
+      "answer": "júramelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["corrígeselo", "corrigeselo", "corrigesélo"],
+      "answer": "corrígeselo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["permítemelo", "permitemelo", "permitemélo"],
+      "answer": "permítemelo",
+      "explanation": "Sobresdrújula: siempre lleva tilde."
+    }
+  ]
+}

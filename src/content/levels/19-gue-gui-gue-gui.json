@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 19,
+  "block": 2,
+  "title": "gue, gui, güe, güi",
+  "boss": false,
+  "rule": {
+    "summary": "La diéresis (ü) se coloca sobre la U en las sílabas güe, güi únicamente cuando la U debe pronunciarse (pingüino, cigüeña).",
+    "examples": ["vergüenza", "antigüedad", "guerra (sin diéresis)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál lleva diéresis correctamente?",
+      "options": ["pingüino", "pinguino", "pingüíno"],
+      "answer": "pingüino",
+      "explanation": "La diéresis (ü) indica que la U debe pronunciarse delante de la I."
+    },
+    {
+      "type": "fill",
+      "prompt": "En lo alto del campanario había una ___.",
+      "options": ["cigüeña", "cigueña", "cigüena"],
+      "answer": "cigüeña",
+      "explanation": "Necesita diéresis en la U para sonar /güe/."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El piragüista regó el jardín con la mangüera.",
+      "errorWord": "mangüera.",
+      "explanation": "En «manguera» la U es muda, por lo que NO lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": ["paragüero", "paraguero", "paragúero"],
+      "answer": "paragüero",
+      "explanation": "La U suena en «paragüero», por tanto lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["águila", "ágüila", "aguila"],
+      "answer": "águila",
+      "explanation": "En «águila» la U no se pronuncia, así que no lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["vergüenza", "verguenza", "vergüénza"],
+      "answer": "vergüenza",
+      "explanation": "La U se pronuncia delante de E, lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["antigüedad", "antiguedad", "antigüedád"],
+      "answer": "antigüedad",
+      "explanation": "La U suena en -güe-: lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["desagüe", "desague", "desagüé"],
+      "answer": "desagüe",
+      "explanation": "La U suena delante de E: lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["piragüismo", "piraguismo", "piragüísmo"],
+      "answer": "piragüismo",
+      "explanation": "La U suena delante de I: lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["lingüística", "linguística", "lingüistica"],
+      "answer": "lingüística",
+      "explanation": "Lleva diéresis en la U y tilde por esdrújula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["bilingüe", "bilingue", "bilíngüe"],
+      "answer": "bilingüe",
+      "explanation": "La U se pronuncia: lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["nicaragüense", "nicaraguense", "nicaragüénse"],
+      "answer": "nicaragüense",
+      "explanation": "La U suena delante de E: diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ungüento", "unguento", "ungüénto"],
+      "answer": "ungüento",
+      "explanation": "La U se pronuncia: diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["guerra", "güerra", "gérra"],
+      "answer": "guerra",
+      "explanation": "En «guerra» la U es muda: sin diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["guitarra", "güitarra", "gitarra"],
+      "answer": "guitarra",
+      "explanation": "La U es muda en «guitarra»: sin diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["juguete", "jugüete", "jugete"],
+      "answer": "juguete",
+      "explanation": "La U no suena en «juguete»: sin diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["hormiguero", "hormigüero", "ormiguero"],
+      "answer": "hormiguero",
+      "explanation": "La U es muda: sin diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["agüita", "aguita", "agüíta"],
+      "answer": "agüita",
+      "explanation": "La U suena en el diminutivo de agua: diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["paragüitas", "paraguitas", "paragüítas"],
+      "answer": "paragüitas",
+      "explanation": "La U suena: lleva diéresis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["higuera", "higüera", "iguera"],
+      "answer": "higuera",
+      "explanation": "La U es muda en «higuera»: sin diéresis."
+    }
+  ]
+}

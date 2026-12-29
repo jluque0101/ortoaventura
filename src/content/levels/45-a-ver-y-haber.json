@@ -1,0 +1,205 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 45,
+  "block": 4,
+  "title": "A ver y haber",
+  "boss": false,
+  "rule": {
+    "summary": "«A ver» (preposición + verbo ver) expresa expectación o mirar. «Haber» es el verbo auxiliar o de existencia.",
+    "examples": ["¡A ver qué pasa!", "Tiene que haber solución"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "¡___ si conseguimos superar esta isla sin fallos!",
+      "options": ["A ver", "Haber", "A ber"],
+      "answer": "A ver",
+      "explanation": "Preposición «a» + verbo «ver» (expectación o comprobación)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tiene que ___ un mapa escondido en el cofre.",
+      "options": ["haber", "a ver", "aver"],
+      "answer": "haber",
+      "explanation": "Verbo auxiliar / existencia: haber."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la expresión mal escrita:",
+      "sentence": "Vamos haber qué película ponen hoy en el cine.",
+      "errorWord": "haber",
+      "explanation": "Debe escribirse «a ver» (de mirar/comprobar)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la opción correcta:",
+      "options": [
+        "Deberías haber llegado antes.",
+        "Deberías a ver llegado antes.",
+        "Deberías aver llegado antes."
+      ],
+      "answer": "Deberías haber llegado antes.",
+      "explanation": "Forma compuesta del verbo llegar: haber llegado."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "A ver quién termina primero.",
+        "Haber quién termina primero.",
+        "Haver quién termina primero."
+      ],
+      "answer": "A ver quién termina primero.",
+      "explanation": "Expresión de reto o curiosidad: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["A ver si nos vemos pronto.", "Haber si nos vemos pronto.", "Aver si nos vemos pronto."],
+      "answer": "A ver si nos vemos pronto.",
+      "explanation": "Preposición «a» + verbo «ver»: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Tiene que haber una explicación.",
+        "Tiene que a ver una explicación.",
+        "Tiene que aver una explicación."
+      ],
+      "answer": "Tiene que haber una explicación.",
+      "explanation": "Verbo existir: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["¡A ver qué has dibujado!", "¡Haber qué has dibujado!", "¡Aver qué has dibujado!"],
+      "answer": "¡A ver qué has dibujado!",
+      "explanation": "Para mirar o comprobar: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Puede haber problemas si no vas.",
+        "Puede a ver problemas si no vas.",
+        "Puede aver problemas si no vas."
+      ],
+      "answer": "Puede haber problemas si no vas.",
+      "explanation": "Verbo haber: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Vamos a ver la exposición de arte.",
+        "Vamos haber la exposición de arte.",
+        "Vamos aver la exposición de arte."
+      ],
+      "answer": "Vamos a ver la exposición de arte.",
+      "explanation": "Verbo mirar: a ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Debería haber más sillas en la sala.",
+        "Debería a ver más sillas en la sala.",
+        "Debería aver más sillas en la sala."
+      ],
+      "answer": "Debería haber más sillas en la sala.",
+      "explanation": "Verbo haber: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "A ver cómo resuelves este enigma.",
+        "Haber cómo resuelves este enigma.",
+        "Aver cómo resuelves este enigma."
+      ],
+      "answer": "A ver cómo resuelves este enigma.",
+      "explanation": "Expectación o curiosidad: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Por haber estudiado, sacaste un diez.",
+        "Por a ver estudiado, sacaste un diez.",
+        "Por aver estudiado, sacaste un diez."
+      ],
+      "answer": "Por haber estudiado, sacaste un diez.",
+      "explanation": "Infinitivo compuesto: haber estudiado."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["A ver si mañana hace sol.", "Haber si mañana hace sol.", "Aver si mañana hace sol."],
+      "answer": "A ver si mañana hace sol.",
+      "explanation": "Deseo o expectativa: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Va a haber fiesta en el colegio.",
+        "Va a a ver fiesta en el colegio.",
+        "Va a aver fiesta en el colegio."
+      ],
+      "answer": "Va a haber fiesta en el colegio.",
+      "explanation": "Perífrasis «va a haber»: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "¡A ver quién adivina el acertijo!",
+        "¡Haber quién adivina el acertijo!",
+        "¡Aver quién adivina el acertijo!"
+      ],
+      "answer": "¡A ver quién adivina el acertijo!",
+      "explanation": "Reto: A ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Tendría que haber llegado ya.",
+        "Tendría que a ver llegado ya.",
+        "Tendría que aver llegado ya."
+      ],
+      "answer": "Tendría que haber llegado ya.",
+      "explanation": "Verbo auxiliar: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Ven a ver lo que encontré.", "Ven haber lo que encontré.", "Ven aver lo que encontré."],
+      "answer": "Ven a ver lo que encontré.",
+      "explanation": "Verbo ver: a ver."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Sin haber leído el libro no opines.",
+        "Sin a ver leído el libro no opines.",
+        "Sin aver leído el libro no opines."
+      ],
+      "answer": "Sin haber leído el libro no opines.",
+      "explanation": "Verbo auxiliar: haber."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "A ver si aciertas las veinte.",
+        "Haber si aciertas las veinte.",
+        "Aver si aciertas las veinte."
+      ],
+      "answer": "A ver si aciertas las veinte.",
+      "explanation": "Expectación: A ver."
+    }
+  ]
+}

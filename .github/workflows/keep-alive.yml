@@ -1,0 +1,40 @@
+name: Keep-alive
+
+# Supabase pauses a free project after a week without activity. This runs one small
+# query twice a week so that does not happen during term. It uses only the public
+# address and the public client key, the same two values the published site contains.
+#
+# GitHub switches scheduled workflows off after 60 days without a commit; see
+# "At the start of each term" in the README.
+on:
+  schedule:
+    - cron: '17 6 * * 1,4'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: keep-alive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Ping the database
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    environment: maintenance
+    timeout-minutes: 5
+    steps:
+      # Fails, and so sends the owner an email, if the project is paused or unreachable.
+      - name: Call ping()
+        env:
+          SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          answer=$(curl --silent --show-error --fail-with-body --max-time 30 --retry 3 --retry-all-errors \
+            --request POST "$SUPABASE_URL/rest/v1/rpc/ping" \
+            --header "apikey: $SUPABASE_KEY" \
+            --header 'Content-Type: application/json' \
+            --data '{}')
+          echo "ping answered: $answer"
+          test "$answer" = "true"

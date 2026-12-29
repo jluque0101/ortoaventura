@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 14,
+  "block": 2,
+  "title": "Uso de c y z",
+  "boss": false,
+  "rule": {
+    "summary": "Delante de A, O y U el sonido /z/ se escribe con Z (zanahoria, zumo). Delante de E e I se escribe con C (cisne, cereza).",
+    "examples": ["zapato", "cielo", "cinturón"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra bien escrita:",
+      "options": ["zanahoria", "canahoria", "zanaoria"],
+      "answer": "zanahoria",
+      "explanation": "Delante de A, O y U el sonido /z/ se escribe con Z."
+    },
+    {
+      "type": "fill",
+      "prompt": "El ___ nadaba tranquilamente en el estanque.",
+      "options": ["cisne", "zisne", "cizne"],
+      "answer": "cisne",
+      "explanation": "Delante de E e I el sonido /z/ se escribe con C."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El cielo estaba despejado y de un azul zelistial.",
+      "errorWord": "zelistial.",
+      "explanation": "Delante de E se escribe C: celestial."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["cereza", "zereza", "cereca"],
+      "answer": "cereza",
+      "explanation": "Con C delante de E (ce-) y con Z delante de A (-za)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la grafía correcta:",
+      "options": ["zumo", "cumo", "zúmo"],
+      "answer": "zumo",
+      "explanation": "Delante de U se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["zapato", "capato", "sapato"],
+      "answer": "zapato",
+      "explanation": "Delante de A se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["zorro", "corro", "sorro"],
+      "answer": "zorro",
+      "explanation": "Delante de O se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["zueco", "cueco", "sueco"],
+      "answer": "zueco",
+      "explanation": "Delante de U se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cielo", "zielo", "sielo"],
+      "answer": "cielo",
+      "explanation": "Delante de I se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cereal", "zereal", "sereal"],
+      "answer": "cereal",
+      "explanation": "Delante de E se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["ceniza", "zeniza", "cenisa"],
+      "answer": "ceniza",
+      "explanation": "Con C delante de E y Z delante de A."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cazuela", "cacuela", "casuela"],
+      "answer": "cazuela",
+      "explanation": "Delante de U se escribe Z: cazuela."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["cinturón", "zinturón", "cinturon"],
+      "answer": "cinturón",
+      "explanation": "Delante de I se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["aceituna", "azeituna", "aseituna"],
+      "answer": "aceituna",
+      "explanation": "Delante de E se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["azúcar", "acúcar", "azucar"],
+      "answer": "azúcar",
+      "explanation": "Delante de U se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cicatriz", "zicatriz", "cicatris"],
+      "answer": "cicatriz",
+      "explanation": "Con C delante de I y CA."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["pizarra", "picarra", "pisarra"],
+      "answer": "pizarra",
+      "explanation": "Delante de A se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cepillo", "zepillo", "cepiyo"],
+      "answer": "cepillo",
+      "explanation": "Delante de E se escribe C."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["buzón", "bucón", "buzon"],
+      "answer": "buzón",
+      "explanation": "Delante de O se escribe Z."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["cesta", "zesta", "sesta"],
+      "answer": "cesta",
+      "explanation": "Delante de E se escribe C."
+    }
+  ]
+}

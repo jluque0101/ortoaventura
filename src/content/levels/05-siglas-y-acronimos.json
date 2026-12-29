@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 5,
+  "block": 1,
+  "title": "Siglas y acrónimos",
+  "boss": false,
+  "rule": {
+    "summary": "Las siglas se escriben íntegramente en mayúsculas y sin puntos (ONU, ESO). Los acrónimos propios de más de cuatro letras llevan solo inicial mayúscula (Unesco).",
+    "examples": ["RAE", "Unicef", "ovni (común)"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se escribe esta sigla correctamente?",
+      "options": ["ONU", "O.N.U.", "Onu"],
+      "answer": "ONU",
+      "explanation": "Las siglas se escriben completamente en mayúsculas y sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la grafía correcta del acrónimo:",
+      "options": ["Unesco", "UNESCO.", "uNESCO"],
+      "answer": "Unesco",
+      "explanation": "Los acrónimos de más de cuatro letras que son nombres propios se escriben con solo mayúscula inicial."
+    },
+    {
+      "type": "fill",
+      "prompt": "Los alumnos de 1.º de ___ participaron en el certamen.",
+      "options": ["ESO", "E.S.O.", "eso"],
+      "answer": "ESO",
+      "explanation": "ESO es una sigla y se escribe toda en mayúsculas sin puntos."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "La R.A.E. publicó ayer su nueva ortografía.",
+      "errorWord": "R.A.E.",
+      "explanation": "Las siglas modernas se escriben sin puntos entre letras: RAE."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál de estas palabras es un acrónimo lexicalizado (nombre común)?",
+      "options": ["ovni", "OVNI.", "OvNi"],
+      "answer": "ovni",
+      "explanation": "«Ovni» se ha incorporado como sustantivo común y va en minúscula (plural: ovnis)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Unicef", "U.N.I.C.E.F.", "unicef"],
+      "answer": "Unicef",
+      "explanation": "Acrónimo propio de más de cuatro letras: solo mayúscula inicial."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["OTAN", "O.T.A.N.", "Otan"],
+      "answer": "OTAN",
+      "explanation": "Sigla de cuatro letras: se escribe toda en mayúsculas sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["DNI", "D.N.I.", "dni"],
+      "answer": "DNI",
+      "explanation": "Las siglas van en mayúsculas y sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["láser", "LÁSER", "L.A.S.E.R."],
+      "answer": "láser",
+      "explanation": "Acrónimo común lexicalizado: se escribe en minúscula y con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["sida", "S.I.D.A.", "Sida"],
+      "answer": "sida",
+      "explanation": "Acrónimo común lexicalizado: se escribe en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Renfe", "R.E.N.F.E.", "renfe"],
+      "answer": "Renfe",
+      "explanation": "Acrónimo propio de más de cuatro letras: solo inicial mayúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["CSIC", "C.S.I.C.", "Csic"],
+      "answer": "CSIC",
+      "explanation": "Sigla de cuatro letras: todas en mayúsculas sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["pyme", "P.Y.M.E.", "Pyme"],
+      "answer": "pyme",
+      "explanation": "Acrónimo común: se escribe íntegramente en minúscula."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["radar", "R.A.D.A.R.", "Radar"],
+      "answer": "radar",
+      "explanation": "Acrónimo incorporado al diccionario como sustantivo común."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["OMS", "O.M.S.", "Oms"],
+      "answer": "OMS",
+      "explanation": "Sigla de tres letras: toda en mayúsculas sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["UE", "U.E.", "Ue"],
+      "answer": "UE",
+      "explanation": "Sigla de Unión Europea: mayúsculas sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["AVE", "A.V.E.", "Ave (tren)"],
+      "answer": "AVE",
+      "explanation": "Sigla de Alta Velocidad Española: mayúsculas sin puntos."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["módem", "M.Ó.D.E.M.", "Módem."],
+      "answer": "módem",
+      "explanation": "Acrónimo común lexicalizado: en minúscula y con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["FIFA", "F.I.F.A.", "Fifa"],
+      "answer": "FIFA",
+      "explanation": "Sigla de cuatro letras: todas en mayúsculas."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Aemet", "A.E.M.E.T.", "aemet"],
+      "answer": "Aemet",
+      "explanation": "Acrónimo propio de cinco letras: mayúscula inicial."
+    }
+  ]
+}

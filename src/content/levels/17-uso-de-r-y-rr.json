@@ -1,0 +1,153 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 17,
+  "block": 2,
+  "title": "Uso de r y rr",
+  "boss": false,
+  "rule": {
+    "summary": "Se escribe RR solo entre vocales cuando suena fuerte (ferrocarril, perro). Al inicio de palabra o detrás de L, N o S se escribe una sola R.",
+    "examples": ["alrededor", "Enrique", "rosa"]
+  },
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "¿Cuál está bien escrita?",
+      "options": ["alrededor", "alrrededor", "alrededór"],
+      "answer": "alrededor",
+      "explanation": "Después de L, N o S se escribe una sola R aunque suene fuerte."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mi amigo ___ toca la guitarra eléctrica.",
+      "options": ["Enrique", "Enrrique", "Enrice"],
+      "answer": "Enrique",
+      "explanation": "Detrás de N se escribe una sola R."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la palabra mal escrita:",
+      "sentence": "El perro corría por la carretera con una rrosa en la boca.",
+      "errorWord": "rrosa",
+      "explanation": "Al inicio de palabra nunca se escribe RR, siempre una sola R: rosa."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la palabra correcta:",
+      "options": ["ferrocarril", "ferocarril", "ferrocaril"],
+      "answer": "ferrocarril",
+      "explanation": "Entre vocales, el sonido fuerte /rr/ se escribe con doble R."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": ["sonrisa", "sonrrisa", "somrisa"],
+      "answer": "sonrisa",
+      "explanation": "Después de N se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["carretera", "caretera", "carretéra"],
+      "answer": "carretera",
+      "explanation": "Entre vocales el sonido fuerte /rr/ lleva RR."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["perro", "pero (animal)", "pérro"],
+      "answer": "perro",
+      "explanation": "Entre vocales el sonido fuerte va con RR."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Israel", "Isrrael", "Israél"],
+      "answer": "Israel",
+      "explanation": "Detrás de S se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["honrado", "honrrado", "onrado"],
+      "answer": "honrado",
+      "explanation": "Detrás de N se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["malrotar", "malrrotar", "malrotár"],
+      "answer": "malrotar",
+      "explanation": "Detrás de L se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["subrayar", "subrrayar", "suvrayar"],
+      "answer": "subrayar",
+      "explanation": "Detrás del prefijo sub- se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["relámpago", "rrelámpago", "relampago"],
+      "answer": "relámpago",
+      "explanation": "Al principio de palabra se escribe una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["arruga", "aruga", "arrúga"],
+      "answer": "arruga",
+      "explanation": "Entre vocales: doble R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["torre", "tore", "tórre"],
+      "answer": "torre",
+      "explanation": "Entre vocales: doble R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["enredar", "enrredar", "enredár"],
+      "answer": "enredar",
+      "explanation": "Detrás de N: una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["desratizar", "desrratizar", "desratisar"],
+      "answer": "desratizar",
+      "explanation": "Detrás de S: una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["alrededores", "alrrededores", "alrededóres"],
+      "answer": "alrededores",
+      "explanation": "Detrás de L: una sola R."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["guitarra", "guitara", "güitarra"],
+      "answer": "guitarra",
+      "explanation": "Entre vocales: RR."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["gorrión", "gorión", "gorrion"],
+      "answer": "gorrión",
+      "explanation": "Entre vocales y aguda en N: gorrión."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["rueda", "rrueda", "ruéda"],
+      "answer": "rueda",
+      "explanation": "Al inicio de palabra: una sola R."
+    }
+  ]
+}

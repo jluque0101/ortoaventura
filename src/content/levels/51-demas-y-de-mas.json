@@ -1,0 +1,213 @@
+{
+  "$schema": "../level.schema.json",
+  "id": 51,
+  "block": 4,
+  "title": "Demás y de más",
+  "boss": false,
+  "rule": {
+    "summary": "«Demás» (junto y con tilde) significa «los otros o restantes». «De más» (separado) significa «en exceso o sobrante».",
+    "examples": ["Los demás alumnos", "Me diste dinero de más"]
+  },
+  "questions": [
+    {
+      "type": "fill",
+      "prompt": "Los ___ compañeros ya han subido al autobús.",
+      "options": ["demás", "de más", "demas"],
+      "answer": "demás",
+      "explanation": "Equivale a «los otros / restantes»: demás (junto y con tilde)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Creo que me has dado diez euros ___.",
+      "options": ["de más", "demás", "de mas"],
+      "answer": "de más",
+      "explanation": "Equivale a «sobrante / en exceso»: de más (separado)."
+    },
+    {
+      "type": "error",
+      "prompt": "Pulsa la expresión mal escrita:",
+      "sentence": "Nunca está demás repasar las normas antes de entregar.",
+      "errorWord": "demás",
+      "explanation": "Significa «en exceso / sobrando»: debe ir separado (de más)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala la frase correcta:",
+      "options": [
+        "Por lo demás, todo salió a pedir de boca.",
+        "Por lo de más, todo salió a pedir de boca.",
+        "Por lo demas, todo salió a pedir de boca."
+      ],
+      "answer": "Por lo demás, todo salió a pedir de boca.",
+      "explanation": "Locución «por lo demás»: junto y con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "Hablas de más cuando estás nervioso.",
+        "Hablas demás cuando estás nervioso.",
+        "Hablas de mas cuando estás nervioso."
+      ],
+      "answer": "Hablas de más cuando estás nervioso.",
+      "explanation": "Significa «hablas en exceso»: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Vinieron Juan, Ana y los demás.",
+        "Vinieron Juan, Ana y los de más.",
+        "Vinieron Juan, Ana y los demas."
+      ],
+      "answer": "Vinieron Juan, Ana y los demás.",
+      "explanation": "Equivale a «los restantes»: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Trajiste comida de más para la excursión.",
+        "Trajiste comida demás para la excursión.",
+        "Trajiste comida de mas para la excursión."
+      ],
+      "answer": "Trajiste comida de más para la excursión.",
+      "explanation": "Equivale a «en exceso»: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Guarda las demás carpetas en el cajón.",
+        "Guarda las de más carpetas en el cajón.",
+        "Guarda las demas carpetas en el cajón."
+      ],
+      "answer": "Guarda las demás carpetas en el cajón.",
+      "explanation": "Equivale a «las otras»: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "No está de más llevar un paraguas.",
+        "No está demás llevar un paraguas.",
+        "No está de mas llevar un paraguas."
+      ],
+      "answer": "No está de más llevar un paraguas.",
+      "explanation": "Locución «estar de más» (sobrar): separado."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Por lo demás, no hay novedad.",
+        "Por lo de más, no hay novedad.",
+        "Por lo demas, no hay novedad."
+      ],
+      "answer": "Por lo demás, no hay novedad.",
+      "explanation": "Locución «por lo demás»: junto y con tilde."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Me cobraron cinco euros de más.",
+        "Me cobraron cinco euros demás.",
+        "Me cobraron cinco euros de mas."
+      ],
+      "answer": "Me cobraron cinco euros de más.",
+      "explanation": "En exceso: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Los demás alumnos esperan en el patio.",
+        "Los de más alumnos esperan en el patio.",
+        "Los demas alumnos esperan en el patio."
+      ],
+      "answer": "Los demás alumnos esperan en el patio.",
+      "explanation": "Los otros: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Aquí sobran dos sillas, están de más.",
+        "Aquí sobran dos sillas, están demás.",
+        "Aquí sobran dos sillas, están de mas."
+      ],
+      "answer": "Aquí sobran dos sillas, están de más.",
+      "explanation": "Sobrantes: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": ["Ayuda siempre a los demás.", "Ayuda siempre a los de más.", "Ayuda siempre a los demas."],
+      "answer": "Ayuda siempre a los demás.",
+      "explanation": "A las otras personas: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": ["Puso sal de más en la sopa.", "Puso sal demás en la sopa.", "Puso sal de mas en la sopa."],
+      "answer": "Puso sal de más en la sopa.",
+      "explanation": "En exceso: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Las demás islas están más al norte.",
+        "Las de más islas están más al norte.",
+        "Las demas islas están más al norte."
+      ],
+      "answer": "Las demás islas están más al norte.",
+      "explanation": "Las restantes: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Nunca hables de más sin saber.",
+        "Nunca hables demás sin saber.",
+        "Nunca hables de mas sin saber."
+      ],
+      "answer": "Nunca hables de más sin saber.",
+      "explanation": "En exceso: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "Todo lo demás ya está resuelto.",
+        "Todo lo de más ya está resuelto.",
+        "Todo lo demas ya está resuelto."
+      ],
+      "answer": "Todo lo demás ya está resuelto.",
+      "explanation": "Lo restante: demás."
+    },
+    {
+      "type": "choice",
+      "prompt": "Señala cuál de las siguientes formas es ortográficamente correcta:",
+      "options": [
+        "Hay tres cuadernos de más en la mesa.",
+        "Hay tres cuadernos demás en la mesa.",
+        "Hay tres cuadernos de mas en la mesa."
+      ],
+      "answer": "Hay tres cuadernos de más en la mesa.",
+      "explanation": "Sobrantes: de más."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elige la opción escrita correctamente según la norma de la RAE:",
+      "options": [
+        "El capitán y los demás marineros zarparon.",
+        "El capitán y los de más marineros zarparon.",
+        "El capitán y los demas marineros zarparon."
+      ],
+      "answer": "El capitán y los demás marineros zarparon.",
+      "explanation": "Los otros: demás."
+    }
+  ]
+}

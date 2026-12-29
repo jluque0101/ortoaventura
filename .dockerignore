@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+dist
+coverage
+docs
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
