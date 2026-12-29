@@ -225,5 +225,5 @@ Things to know before changing code:
 - Never edit a migration that has already been applied to a real project; change the files in `supabase/schemas/` and generate a new one.
 - A merge to `main` is a release: it runs the checks and, if they pass, applies new migrations to the database and publishes the site, with no manual step.
 - Give pull requests a title that starts with `fix:`, `feat:` or `chore:`. After each merge a "release" pull request is kept up to date with the next version number (`fix:` raises the last number, `feat:` the middle one); merging it creates the tag and the release notes on GitHub.
-- Dependabot opens a weekly pull request with dependency updates. The checks do not run on its pull requests; they run when one is merged, and the site is only published if they pass.
+- Dependabot opens weekly pull requests with dependency updates. The checks run on them like on any other pull request; merge them when they are green.
 - With `.env.local` pointing at a real project, `npm run dev` and `npm run build` use that project's real data.

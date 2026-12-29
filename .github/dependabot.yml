@@ -1,7 +1,5 @@
 # Weekly pull requests that keep dependencies current, so nothing drifts into deprecation.
-# Each group arrives as one pull request. CI does not run on them (workflows only run for
-# the repository owner); it runs when one is merged, and the site is only published if it
-# passes.
+# Each group arrives as one pull request, and CI runs on it like on any other.
 version: 2
 updates:
   - package-ecosystem: npm
