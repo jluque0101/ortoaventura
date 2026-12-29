@@ -45,7 +45,10 @@ jobs:
           cache: npm
       - run: npm ci
       # Builds the database from the migrations, exactly as production gets it.
-      - run: npx supabase start
+      # The summary it prints lists the test stack's keys. They are the same fixed
+      # defaults on every machine and open nothing real, but a public log is no place
+      # for anything that looks like a key, so the summary is not shown.
+      - run: npx supabase start > /dev/null
       - name: Migrations are up to date with the schema files
         run: npx supabase db schema declarative sync --exit-code
       - run: npm run db:test
