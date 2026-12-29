@@ -91,7 +91,7 @@ export function LevelPlayModal({
     <div className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-2 sm:p-5 overflow-y-auto">
       <div className="w-full max-w-3xl bg-white rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden my-auto">
         {/* Cabecera del nivel */}
-        <div className="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 p-4 sm:p-5 text-white flex flex-wrap items-center justify-between gap-3">
+        <div className="bg-linear-to-r from-slate-900 via-sky-950 to-slate-900 p-4 sm:p-5 text-white flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
               <span
@@ -125,7 +125,7 @@ export function LevelPlayModal({
                   setLives(nextLives);
                   onUseExtraLife(levelId, nextLives);
                 }}
-                className="px-2.5 py-1.5 rounded-xl bg-rose-500 hover:bg-rose-600 text-white font-black text-xs shadow animate-pulse"
+                className="px-2.5 py-1.5 rounded-xl bg-rose-500 hover:bg-rose-600 text-white font-black text-xs shadow-sm animate-pulse"
                 title="Usar una vida extra de reserva"
               >
                 +1 ❤️ ({extraLivesAvailable})
@@ -160,7 +160,7 @@ export function LevelPlayModal({
         {/* Barra de progreso */}
         <div className="w-full h-2 bg-slate-200">
           <div
-            className="h-full bg-gradient-to-r from-amber-400 to-emerald-500 transition-all duration-300"
+            className="h-full bg-linear-to-r from-amber-400 to-emerald-500 transition-all duration-300"
             style={{
               width: `${Math.round(((currentIndex + (selectedAnswer !== null ? 1 : 0)) / questions.length) * 100)}%`,
             }}
@@ -197,7 +197,7 @@ export function LevelPlayModal({
         <div className="p-5 sm:p-7 space-y-5">
           {/* Mascota guía animada */}
           <div className="flex items-start gap-3 bg-sky-50 border border-sky-200 p-3.5 rounded-2xl">
-            <div className="w-11 h-11 rounded-2xl bg-white border border-sky-200 shadow-sm flex items-center justify-center text-2xl shrink-0 animate-float">
+            <div className="w-11 h-11 rounded-2xl bg-white border border-sky-200 shadow-xs flex items-center justify-center text-2xl shrink-0 animate-float">
               {companionObj.emoji}
             </div>
             <div className="text-xs sm:text-sm">
@@ -242,7 +242,7 @@ export function LevelPlayModal({
                     key={idx}
                     disabled={selectedAnswer !== null}
                     onClick={() => handleCheckAnswer(word)}
-                    className={`px-3.5 py-2 rounded-xl border-2 font-black text-base sm:text-lg transition shadow-sm ${btnStyle}`}
+                    className={`px-3.5 py-2 rounded-xl border-2 font-black text-base sm:text-lg transition shadow-xs ${btnStyle}`}
                   >
                     {word}
                   </button>

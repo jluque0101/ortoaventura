@@ -192,7 +192,7 @@ The game shows 20 questions per island. If an island has more than 20, it curren
 
 ## For developers
 
-Vite, React 18 and TypeScript, with Tailwind for styling and Supabase (Postgres) for accounts and data. Requires Node 22; the database commands also need Docker.
+Vite, React 19 and TypeScript, with Tailwind for styling and Supabase (Postgres) for accounts and data. Requires Node 22 or newer (the pipeline and the Docker images use Node 26); the database commands also need Docker.
 
 | Command                                                 | What it does                                                            |
 | ------------------------------------------------------- | ----------------------------------------------------------------------- |

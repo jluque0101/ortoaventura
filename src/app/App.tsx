@@ -322,11 +322,11 @@ export default function App() {
     });
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-b from-sky-950 via-slate-900 to-indigo-950 text-slate-900">
+    <div className="min-h-screen flex flex-col bg-linear-to-b from-sky-950 via-slate-900 to-indigo-950 text-slate-900">
       <header className="sticky top-0 z-30 bg-slate-900/95 backdrop-blur-md border-b border-white/10 text-white px-3 sm:px-6 py-2.5 shadow-lg">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center shadow-md text-xl">
+            <div className="w-10 h-10 rounded-2xl bg-linear-to-br from-amber-400 to-orange-600 flex items-center justify-center shadow-md text-xl">
               🧭
             </div>
             <div>
@@ -342,7 +342,7 @@ export default function App() {
           <nav className="flex items-center gap-1.5 bg-white/10 p-1 rounded-2xl">
             <button
               onClick={() => setActiveTab('map')}
-              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'map' ? 'bg-amber-400 text-slate-950 shadow' : 'text-slate-200 hover:bg-white/10'}`}
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'map' ? 'bg-amber-400 text-slate-950 shadow-sm' : 'text-slate-200 hover:bg-white/10'}`}
             >
               🗺️ Mapa
             </button>
@@ -351,13 +351,13 @@ export default function App() {
                 setActiveTab('ranking');
                 refreshPlayers();
               }}
-              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'ranking' ? 'bg-amber-400 text-slate-950 shadow' : 'text-slate-200 hover:bg-white/10'}`}
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'ranking' ? 'bg-amber-400 text-slate-950 shadow-sm' : 'text-slate-200 hover:bg-white/10'}`}
             >
               🏆 Ranking
             </button>
             <button
               onClick={() => setActiveTab('rules')}
-              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'rules' ? 'bg-amber-400 text-slate-950 shadow' : 'text-slate-200 hover:bg-white/10'}`}
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition ${activeTab === 'rules' ? 'bg-amber-400 text-slate-950 shadow-sm' : 'text-slate-200 hover:bg-white/10'}`}
             >
               📖 Reglas
             </button>
@@ -369,7 +369,7 @@ export default function App() {
               <div className="leading-tight">
                 <div className="flex items-center gap-1.5">
                   <span className="font-extrabold text-xs sm:text-sm text-white">{studentProfile.name}</span>
-                  <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-sky-500/30 text-sky-200">
+                  <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-sm bg-sky-500/30 text-sky-200">
                     {studentProfile.course}
                   </span>
                 </div>
@@ -407,7 +407,7 @@ export default function App() {
       </header>
 
       {toastNotice && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-[70] w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-70 w-[92%] max-w-lg bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
           <span className="text-xs sm:text-sm font-bold">{toastNotice}</span>
           <button onClick={() => setToastNotice(null)} className="text-slate-400 hover:text-white font-bold">
             ✕

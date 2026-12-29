@@ -18,7 +18,7 @@ export function LeaderboardView({
 }: LeaderboardViewProps) {
   return (
     <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl border-2 border-amber-300 overflow-hidden">
-      <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 p-6 text-white flex flex-wrap items-center justify-between gap-4">
+      <div className="bg-linear-to-r from-slate-900 via-indigo-950 to-slate-900 p-6 text-white flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg text-2xl">
             🏆

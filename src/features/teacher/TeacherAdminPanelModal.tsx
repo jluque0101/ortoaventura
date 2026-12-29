@@ -43,7 +43,7 @@ export function TeacherAdminPanelModal({
   return (
     <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
       <div className="w-full max-w-4xl bg-white rounded-3xl shadow-2xl border-2 border-emerald-400 overflow-hidden my-auto">
-        <div className="bg-gradient-to-r from-slate-900 via-emerald-950 to-slate-900 p-5 text-white flex flex-wrap items-center justify-between gap-3">
+        <div className="bg-linear-to-r from-slate-900 via-emerald-950 to-slate-900 p-5 text-white flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
               <h3 className="font-black text-lg sm:text-xl text-emerald-300">
@@ -74,7 +74,7 @@ export function TeacherAdminPanelModal({
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Buscar participante por nombre, usuario o curso..."
-            className="w-full px-4 py-2.5 rounded-xl border-2 border-slate-300 focus:border-emerald-500 outline-none font-bold text-sm"
+            className="w-full px-4 py-2.5 rounded-xl border-2 border-slate-300 focus:border-emerald-500 outline-hidden font-bold text-sm"
           />
 
           {filteredStudents.length === 0 ? (
@@ -95,7 +95,7 @@ export function TeacherAdminPanelModal({
                       <div>
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="font-black text-sm text-slate-900">{st.name}</span>
-                          <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-sky-100 text-sky-800">
+                          <span className="text-[11px] font-bold px-2 py-0.5 rounded-sm bg-sky-100 text-sky-800">
                             {st.course}
                           </span>
                           <span className="text-[11px] font-mono font-semibold text-slate-500">
@@ -122,26 +122,26 @@ export function TeacherAdminPanelModal({
                     <div className="flex flex-wrap items-center gap-2">
                       <button
                         onClick={() => onGiveExtraLife(st)}
-                        className="px-3 py-2 rounded-xl bg-rose-500 hover:bg-rose-600 text-white font-extrabold text-xs shadow-sm"
+                        className="px-3 py-2 rounded-xl bg-rose-500 hover:bg-rose-600 text-white font-extrabold text-xs shadow-xs"
                       >
                         ❤️ +1 Vida
                       </button>
                       <button
                         onClick={() => onUnlockNextLevel(st)}
                         disabled={st.currentLevel >= FINISHED_LEVEL_ID}
-                        className="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-sm disabled:opacity-50"
+                        className="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-xs disabled:opacity-50"
                       >
                         🔓 Isla {Math.min(LAST_LEVEL_ID, st.currentLevel + 1)}
                       </button>
                       <button
                         onClick={() => onResetDailyBlock(st)}
-                        className="px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs shadow-sm"
+                        className="px-3 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs shadow-xs"
                       >
                         📅 Jugar Hoy
                       </button>
                       <button
                         onClick={() => setPasswordTarget(st)}
-                        className="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-sm"
+                        className="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-xs"
                       >
                         🔑 Nueva clave
                       </button>
@@ -167,7 +167,7 @@ export function TeacherAdminPanelModal({
                       ) : (
                         <button
                           onClick={() => setConfirmDeleteId(st.id)}
-                          className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-rose-700 text-white font-extrabold text-xs shadow-sm"
+                          className="px-3 py-2 rounded-xl bg-slate-800 hover:bg-rose-700 text-white font-extrabold text-xs shadow-xs"
                         >
                           🗑️ Eliminar
                         </button>
@@ -225,7 +225,7 @@ function SetPasswordDialog({ student, onSave, onClose }: SetPasswordDialogProps)
       role="dialog"
       aria-modal="true"
       aria-labelledby="set-password-title"
-      className="fixed inset-0 z-[60] bg-slate-950/70 flex items-center justify-center p-4"
+      className="fixed inset-0 z-60 bg-slate-950/70 flex items-center justify-center p-4"
     >
       <div className="w-full max-w-md bg-white rounded-3xl shadow-2xl border-2 border-indigo-400 overflow-hidden">
         <div className="bg-slate-900 p-5 text-white flex items-center justify-between">
@@ -259,7 +259,7 @@ function SetPasswordDialog({ student, onSave, onClose }: SetPasswordDialogProps)
             }}
             aria-label="Nueva contraseña"
             placeholder={`Mínimo ${PASSWORD_MIN_LENGTH} caracteres`}
-            className="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-mono font-bold text-sm"
+            className="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-300 focus:border-indigo-500 outline-hidden font-mono font-bold text-sm"
           />
           {errorMsg && (
             <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-300 text-rose-700 text-xs font-bold">
@@ -277,7 +277,7 @@ function SetPasswordDialog({ student, onSave, onClose }: SetPasswordDialogProps)
             <button
               type="submit"
               disabled={isSaving}
-              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs shadow disabled:opacity-50"
+              className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs shadow-sm disabled:opacity-50"
             >
               {isSaving ? 'Guardando...' : 'Guardar contraseña'}
             </button>

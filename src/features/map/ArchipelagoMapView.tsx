@@ -56,7 +56,7 @@ export function ArchipelagoMapView({
               onClick={() => setSelectedBlock(blk.id)}
               className={`text-left p-4 rounded-2xl border-2 transition-all ${
                 isSelected
-                  ? `bg-gradient-to-br ${blk.color} text-white border-amber-300 shadow-xl scale-[1.02]`
+                  ? `bg-linear-to-br ${blk.color} text-white border-amber-300 shadow-xl scale-[1.02]`
                   : 'bg-slate-900/90 text-slate-200 border-white/10 hover:border-white/30'
               }`}
             >
@@ -102,7 +102,7 @@ export function ArchipelagoMapView({
         </div>
       )}
 
-      <div className="relative rounded-3xl overflow-hidden border-2 border-sky-400/40 bg-gradient-to-b from-sky-600 via-cyan-700 to-blue-950 p-4 sm:p-8 shadow-2xl">
+      <div className="relative rounded-3xl overflow-hidden border-2 border-sky-400/40 bg-linear-to-b from-sky-600 via-cyan-700 to-blue-950 p-4 sm:p-8 shadow-2xl">
         <div
           className="absolute inset-0 opacity-15 pointer-events-none"
           style={{
@@ -116,7 +116,7 @@ export function ArchipelagoMapView({
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/50 text-amber-300 text-xs font-extrabold border border-amber-300/30">
             ✨ Islas {activeBlockMeta.range[0]} a {activeBlockMeta.range[1]}
           </span>
-          <h2 className="text-xl sm:text-3xl font-black text-white mt-2 drop-shadow">
+          <h2 className="text-xl sm:text-3xl font-black text-white mt-2 drop-shadow-sm">
             {activeBlockMeta.name}
           </h2>
           <p className="text-xs sm:text-sm text-sky-100 mt-1">{activeBlockMeta.description}</p>
@@ -144,7 +144,7 @@ export function ArchipelagoMapView({
 
                       <button
                         onClick={() => onSelectLevel(lvl.id)}
-                        className={`relative flex flex-col items-center p-2 rounded-3xl transition-transform duration-300 focus:outline-none ${
+                        className={`relative flex flex-col items-center p-2 rounded-3xl transition-transform duration-300 focus:outline-hidden ${
                           isUnlocked ? 'hover:scale-105 cursor-pointer' : 'opacity-75 cursor-not-allowed'
                         }`}
                       >
@@ -160,7 +160,7 @@ export function ArchipelagoMapView({
                         <div
                           className={`mt-1 px-3.5 py-2 rounded-2xl border-2 shadow-lg max-w-[220px] transition ${
                             lvl.isBoss
-                              ? 'bg-gradient-to-r from-rose-900 to-purple-950 border-amber-400 text-white'
+                              ? 'bg-linear-to-r from-rose-900 to-purple-950 border-amber-400 text-white'
                               : isCurrent
                                 ? 'bg-amber-300 border-amber-600 text-slate-950'
                                 : isCompleted
@@ -183,7 +183,7 @@ export function ArchipelagoMapView({
                           )}
 
                           {!isCompleted && isCurrent && (
-                            <span className="inline-block mt-1 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-slate-950 text-amber-300">
+                            <span className="inline-block mt-1 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-sm bg-slate-950 text-amber-300">
                               ¡Zarpar aquí!
                             </span>
                           )}
