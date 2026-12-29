@@ -43,6 +43,23 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     await admin.from('class_codes').delete().eq('code', classCode);
   });
 
+  it('shows a visitor who is not signed in an empty ranking, without asking the database', async () => {
+    const requests: string[] = [];
+    const visitor = new SupabaseBackend(
+      createClient(API_URL!, PUBLISHABLE_KEY!, {
+        auth: { persistSession: false },
+        global: {
+          fetch: (input, init) => {
+            requests.push(String(input));
+            return fetch(input, init);
+          },
+        },
+      }),
+    );
+    expect(await visitor.listPlayers()).toEqual([]);
+    expect(requests).toEqual([]);
+  });
+
   it('refuses to register with a wrong class code and leaves the username free', async () => {
     const backend = newBackend();
     await expect(backend.signUp(player('ana', 'adivinado'))).rejects.toMatchObject({

@@ -89,7 +89,11 @@ export class SupabaseBackend implements Backend {
 
   // PlayerRepository
 
-  listPlayers(): Promise<PlayerProfile[]> {
+  async listPlayers(): Promise<PlayerProfile[]> {
+    // The database refuses this to visitors who are not signed in, and logs the refusal
+    // as an error. The answer would be empty anyway, so do not ask.
+    const { data } = await this.client.auth.getSession();
+    if (!data.session) return [];
     return this.call('list_players');
   }
 
