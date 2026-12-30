@@ -46,7 +46,7 @@ jobs:
           COMMIT: ${{ github.event.workflow_run.head_sha || github.sha }}
           EVENT_NAME: ${{ github.event_name }}
           # Files that are not part of the site or the database. Anything else publishes.
-          NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
+          NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|CHANGELOG\.md$|release-please-config\.json$|\.release-please-manifest\.json$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
         run: |
           if [ "$EVENT_NAME" = workflow_dispatch ]; then
             publish=true

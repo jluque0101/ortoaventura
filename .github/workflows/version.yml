@@ -9,7 +9,8 @@ name: Version and release notes
 # "feat:" the middle one, "chore:" and "ci:" none. Merging that pull request creates the
 # tag and a GitHub release with the notes.
 #
-# No CHANGELOG.md is written; the notes live in the GitHub releases.
+# The same notes are added to CHANGELOG.md, by the release pull request, and to the
+# GitHub release.
 on:
   push:
     branches: [main]

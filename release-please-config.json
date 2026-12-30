@@ -5,8 +5,7 @@
       "release-type": "node",
       "package-name": "ortoaventura",
       "include-component-in-tag": false,
-      "bump-minor-pre-major": true,
-      "skip-changelog": true
+      "bump-minor-pre-major": true
     }
   }
 }
