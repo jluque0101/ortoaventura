@@ -1,7 +1,10 @@
-name: Deploy
+name: Publish site
 
-# Releases main: applies any pending database migrations, then publishes the site.
-# Runs after CI succeeds on main, or by hand. Never runs for pull requests.
+# Puts main online: applies any pending database migrations, then builds the site and
+# publishes it to GitHub Pages. Runs after the CI workflow succeeds on main, or by hand.
+# Never runs for pull requests, and waits for no approval.
+#
+# The trigger below finds the CI workflow by its name, so that name must stay "CI".
 on:
   workflow_run:
     workflows: [CI]
@@ -13,7 +16,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: deploy
+  group: publish-site
   cancel-in-progress: false
 
 jobs:

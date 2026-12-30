@@ -10,7 +10,7 @@ name: Security
 # when a package has a serious vulnerability with a fix available, a secret is committed,
 # or the Dockerfile has a serious problem. A red weekly run sends the owner an email.
 #
-# They do not block a release: deploy.yml only waits for the CI workflow. The weekly run
+# They do not block publishing: publish.yml only waits for the CI workflow. The weekly run
 # matters as much as the others, because new vulnerabilities are published for code that
 # has not changed.
 on:
