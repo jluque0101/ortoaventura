@@ -4,6 +4,10 @@ name: Publish site
 # publishes it to GitHub Pages. Runs after the CI workflow succeeds on main, or by hand.
 # Never runs for pull requests, and waits for no approval.
 #
+# A merge that cannot change the site or the database is not published: the first job
+# looks at the files of the merged commit and the other jobs are skipped when all of them
+# are in the list below. A run started by hand always publishes.
+#
 # The trigger below finds the CI workflow by its name, so that name must stay "CI".
 on:
   workflow_run:
@@ -20,8 +24,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  migrate:
-    name: Database migrations
+  changes:
+    name: Is there anything to publish?
     # Only for the owner, and only for a green CI run of a push to this repository's main branch.
     if: >-
       github.actor == github.repository_owner &&
@@ -30,6 +34,42 @@ jobs:
         github.event.workflow_run.event == 'push' &&
         github.event.workflow_run.head_branch == 'main' &&
         github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.decide.outputs.publish }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          # The merged commit and the one before it. Merges to main are squashed, so one
+          # merge is one commit.
+          fetch-depth: 2
+      - id: decide
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          # Files that are not part of the site or the database. Anything else publishes.
+          NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
+        run: |
+          if [ "$EVENT_NAME" = workflow_dispatch ]; then
+            publish=true
+            reason='Started by hand, so the site is published.'
+          elif ! files=$(git diff --name-only HEAD^ HEAD); then
+            publish=true
+            reason='Could not list the changed files, so the site is published to be safe.'
+          elif printf '%s\n' "$files" | grep -qvE "$NOT_PUBLISHED"; then
+            publish=true
+            reason='This merge changes the site or the database, so it is published.'
+          else
+            publish=false
+            reason='This merge changes nothing the site or the database is built from, so nothing is published.'
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          { echo "$reason"; echo; echo 'Changed files:'; echo; printf '%s\n' "$files" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+
+  migrate:
+    name: Database migrations
+    needs: changes
+    if: needs.changes.outputs.publish == 'true'
     runs-on: ubuntu-latest
     environment: production
     env:

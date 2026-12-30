@@ -139,7 +139,7 @@ Sign in again and the teacher panel appears. Teachers are not shown in the ranki
    | `SUPABASE_DB_PASSWORD`          | The password you chose when creating the project |
    | `SUPABASE_ACCESS_TOKEN`         | Supabase dashboard, Account, Access Tokens       |
 
-4. From then on, every change that reaches the `main` branch is checked and, if the checks pass, the game is published automatically a few minutes later. Nobody has to approve it. You can follow it in the repository's **Actions** tab, under **Publish site**, and start it by hand there with **Run workflow**. The web address is shown in **Settings**, then **Pages**. That is the address to give the children.
+4. From then on, every change to the game that reaches the `main` branch is checked and, if the checks pass, published automatically a few minutes later. Nobody has to approve it. You can follow it in the repository's **Actions** tab, under **Publish site**, and start it by hand there with **Run workflow**. The web address is shown in **Settings**, then **Pages**. That is the address to give the children.
 
 ## At the start of each term
 
@@ -239,8 +239,8 @@ Publishing and version numbers are separate. Merging a change puts it online; th
    | `ci:`             | The automatic tasks in `.github/`     | No change     |
 
 2. The **CI** task checks the pull request: formatting, code checks, unit tests, database tests and the Docker build.
-3. Merge it into `main`. CI runs once more, and when it passes, the **Publish site** task applies any new migrations to the database and then publishes the site. There is no approval step; the change is online a few minutes after the merge.
-4. Separately, the **Version and release notes** task opens a pull request called a "release" pull request, or updates the one already open, with the next version number. It collects every `fix:` and `feat:` merged since the last version; after only `chore:` and `ci:` changes there is none.
+3. Merge it into `main`. CI runs once more, and when it passes, the **Publish site** task applies any new migrations to the database and then publishes the site. There is no approval step; the change is online a few minutes after the merge. A merge that only touches the automatic tasks, the tests, the Docker files or this README is not published, because the site would come out identical.
+4. Separately, the **Version and release notes** task opens a pull request called a "release" pull request, or updates the one already open, with the next version number. This happens whether or not step 3 published anything. It collects every `fix:` and `feat:` merged since the last version; after only `chore:` and `ci:` changes there is none.
 5. Merge the release pull request when you want to close a version. That creates the tag (for example `v0.2.0`) and the release notes. It publishes nothing: the changes were already online since step 3.
 
 The release notes are on the repository's **Releases** page on GitHub. There is no `CHANGELOG.md` file.
