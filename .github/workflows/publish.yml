@@ -38,14 +38,12 @@ jobs:
     outputs:
       publish: ${{ steps.decide.outputs.publish }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
-          # The merged commit and the one before it. Merges to main are squashed, so one
-          # merge is one commit.
-          fetch-depth: 2
+      # Asks GitHub for the list of files instead of checking the code out: this job needs
+      # only the file names. Merges to main are squashed, so one merge is one commit.
       - id: decide
         env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.event.workflow_run.head_sha || github.sha }}
           EVENT_NAME: ${{ github.event_name }}
           # Files that are not part of the site or the database. Anything else publishes.
           NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
@@ -53,7 +51,7 @@ jobs:
           if [ "$EVENT_NAME" = workflow_dispatch ]; then
             publish=true
             reason='Started by hand, so the site is published.'
-          elif ! files=$(git diff --name-only HEAD^ HEAD); then
+          elif ! files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/commits/$COMMIT" --jq '.files[].filename'); then
             publish=true
             reason='Could not list the changed files, so the site is published to be safe.'
           elif printf '%s\n' "$files" | grep -qvE "$NOT_PUBLISHED"; then
