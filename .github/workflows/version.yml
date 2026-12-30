@@ -1,12 +1,13 @@
-name: Release
+name: Version and release notes
 
 # Keeps the version number, the tags and the release notes, using release-please.
+# It publishes nothing: the site goes online through publish.yml, on every merge that
+# passes CI, whether or not the version has changed.
 #
 # After each merge to main it opens (or updates) a "release" pull request that raises the
 # version in package.json according to the merged titles: "fix:" raises the last number,
-# "feat:" the middle one. Merging that pull request creates the tag and a GitHub release
-# with the notes. Publishing the site does not wait for it: deploy.yml publishes every
-# merge that passes CI.
+# "feat:" the middle one, "chore:" and "ci:" none. Merging that pull request creates the
+# tag and a GitHub release with the notes.
 #
 # No CHANGELOG.md is written; the notes live in the GitHub releases.
 on:
@@ -16,12 +17,12 @@ on:
 permissions: {}
 
 concurrency:
-  group: release
+  group: version
   cancel-in-progress: false
 
 jobs:
   release-please:
-    name: Release pull request and tag
+    name: Release pull request, tag and release notes
     if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
     permissions:
@@ -37,7 +38,7 @@ jobs:
           cache: npm
       # release-please comes from the lockfile, so its exact version is the reviewed one.
       - run: npm ci
-      - name: Tag and publish the release, if a release pull request was just merged
+      - name: Create the tag and the release notes, if a release pull request was just merged
         run: npx release-please github-release --token="$GITHUB_TOKEN" --repo-url="$GITHUB_REPOSITORY"
       - name: Open or update the release pull request
         run: npx release-please release-pr --token="$GITHUB_TOKEN" --repo-url="$GITHUB_REPOSITORY"

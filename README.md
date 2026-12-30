@@ -139,7 +139,7 @@ Sign in again and the teacher panel appears. Teachers are not shown in the ranki
    | `SUPABASE_DB_PASSWORD`          | The password you chose when creating the project |
    | `SUPABASE_ACCESS_TOKEN`         | Supabase dashboard, Account, Access Tokens       |
 
-4. Every change that reaches the `main` branch is then checked, and the game is published automatically. The web address is shown in **Settings**, then **Pages**. That is the address to give the children.
+4. From then on, every change to the game that reaches the `main` branch is checked and, if the checks pass, published automatically a few minutes later. Nobody has to approve it. You can follow it in the repository's **Actions** tab, under **Publish site**, and start it by hand there with **Run workflow**. The web address is shown in **Settings**, then **Pages**. That is the address to give the children.
 
 ## At the start of each term
 
@@ -223,9 +223,31 @@ Things to know before changing code:
 
 - In class mode the database is the authority. Tables cannot be read or written directly; everything goes through the functions in `supabase/schemas/03_functions.sql`, which apply the game rules. The same rules exist in `src/domain/` for try-out mode and for what the screen shows, so a rule change has to be made in both places.
 - Never edit a migration that has already been applied to a real project; change the files in `supabase/schemas/` and generate a new one.
-- A merge to `main` is a release: it runs the checks and, if they pass, applies new migrations to the database and publishes the site, with no manual step.
-- Give pull requests a title that starts with `fix:`, `feat:` or `chore:`. After each merge a "release" pull request is kept up to date with the next version number (`fix:` raises the last number, `feat:` the middle one); merging it creates the tag and the release notes on GitHub.
-- Security reports (CodeQL for the code and workflows, Trivy for packages, the Dockerfile, the production image and committed secrets) run on every pull request, on `main` and weekly. Each run also prints a summary on its own page. The run turns red when a package has a serious vulnerability with a fix available, when a secret is committed, or when the Dockerfile has a serious problem; it does not block a release.
-- GitHub actions are referenced by exact commit, with the version in a comment. Dependabot updates both.
-- Dependabot opens weekly pull requests with dependency updates. The checks run on them like on any other pull request; merge them when they are green.
 - With `.env.local` pointing at a real project, `npm run dev` and `npm run build` use that project's real data.
+
+### How a change reaches the players
+
+Publishing and version numbers are separate. Merging a change puts it online; the version number is bookkeeping that follows afterwards.
+
+1. Open a pull request. Its title must start with one of these words, because the title decides the next version number:
+
+   | Title starts with | Use it for                            | Version       |
+   | ----------------- | ------------------------------------- | ------------- |
+   | `fix:`            | A correction                          | 0.1.0 → 0.1.1 |
+   | `feat:`           | Something new for players or teachers | 0.1.0 → 0.2.0 |
+   | `chore:`          | Upkeep, such as dependency updates    | No change     |
+   | `ci:`             | The automatic tasks in `.github/`     | No change     |
+
+2. The **CI** task checks the pull request: formatting, code checks, unit tests, database tests and the Docker build.
+3. Merge it into `main`. CI runs once more, and when it passes, the **Publish site** task applies any new migrations to the database and then publishes the site. There is no approval step; the change is online a few minutes after the merge. A merge that only touches the automatic tasks, the tests, the Docker files or this README is not published, because the site would come out identical.
+4. Separately, the **Version and release notes** task opens a pull request called a "release" pull request, or updates the one already open, with the next version number. This happens whether or not step 3 published anything. It collects every `fix:` and `feat:` merged since the last version; after only `chore:` and `ci:` changes there is none.
+5. Merge the release pull request when you want to close a version. That creates the tag (for example `v0.2.0`) and the release notes. It publishes nothing: the changes were already online since step 3.
+
+The release notes are on the repository's **Releases** page on GitHub. There is no `CHANGELOG.md` file.
+
+Other automatic tasks, all in the **Actions** tab:
+
+- **Security** reports (CodeQL for the code and the tasks themselves, Trivy for packages, the Dockerfile, the production image and committed secrets) run on every pull request, on `main` and weekly, and appear under the **Security** tab. Each run also prints a summary on its own page. The run turns red when a package has a serious vulnerability with a fix available, when a secret is committed, or when the Dockerfile has a serious problem. A red run does not stop publishing.
+- **Dependabot** opens weekly pull requests with updates to the packages, the Docker images and the GitHub actions. The checks run on them like on any other pull request; merge them when they are green.
+- GitHub actions are referenced by exact commit, with the version in a comment. Dependabot updates both.
+- **Keep-alive** is described in "At the start of each term".
