@@ -204,6 +204,7 @@ Vite, React 19 and TypeScript, with Tailwind for styling and Supabase (Postgres)
 | `npm run test:integration`                              | The app's database code against the local stack                         |
 | `npm run db:sync -- --name what_changed`                | Turn edits in `supabase/schemas/` into a migration and apply it locally |
 | `npm run db:levels`                                     | Regenerate the database's list of levels after adding or removing one   |
+| `npm run measure -- https://address-of-the-game/`       | Measure how fast the published game loads. Needs Chrome                 |
 | `docker build --target check .`                         | Every check, in a container                                             |
 | `docker compose up`                                     | Development server in a container                                       |
 | `docker compose --profile prod up --build web`          | The production build served on http://localhost:8080                    |
@@ -239,7 +240,7 @@ Publishing and version numbers are separate. Merging a change puts it online; th
    | `ci:`             | The automatic tasks in `.github/`     | No change     |
 
 2. The **CI** task checks the pull request: formatting, code checks, unit tests, database tests and the Docker build.
-3. Merge it into `main`. CI runs once more, and when it passes, the **Publish site** task applies any new migrations to the database and then publishes the site. There is no approval step; the change is online a few minutes after the merge. A merge that only touches the automatic tasks, the tests, the Docker files or this README is not published, because the site would come out identical.
+3. Merge it into `main`. CI runs once more, and when it passes, the **Publish site** task applies any new migrations to the database and then publishes the site. It then loads the published game as a phone on a slow connection would and writes how long it took on the run's page; the run turns red if the game has become slow to load. There is no approval step; the change is online a few minutes after the merge. A merge that only touches the automatic tasks, the tests, the Docker files or this README is not published, because the site would come out identical.
 4. Separately, the **Version and release notes** task opens a pull request called a "release" pull request, or updates the one already open, with the next version number and the list of changes for `CHANGELOG.md`. This happens whether or not step 3 published anything. It collects every `fix:` and `feat:` merged since the last version; after only `chore:` and `ci:` changes there is none.
 5. Merge the release pull request when you want to close a version. That creates the tag (for example `v0.2.0`) and the release notes. It publishes nothing: the changes were already online since step 3.
 
