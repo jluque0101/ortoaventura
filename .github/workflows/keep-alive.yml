@@ -20,7 +20,8 @@ concurrency:
 jobs:
   ping:
     name: Ping the database
-    if: github.actor == github.repository_owner
+    # A timer run has no person behind it; a run started by hand must be the owner's.
+    if: github.event_name == 'schedule' || github.actor == github.repository_owner
     runs-on: ubuntu-latest
     environment: maintenance
     timeout-minutes: 5

@@ -34,3 +34,11 @@ updates:
     commit-message:
       prefix: chore
       include: scope
+
+  # The Trivy scanner image used by the security workflow.
+  - package-ecosystem: docker
+    directory: /.github/trivy
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci
