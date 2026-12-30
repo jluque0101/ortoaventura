@@ -23,7 +23,7 @@ jobs:
     # A timer run has no person behind it; a run started by hand must be the owner's.
     if: github.event_name == 'schedule' || github.actor == github.repository_owner
     runs-on: ubuntu-latest
-    environment: maintenance
+    environment: production
     timeout-minutes: 5
     steps:
       # Fails, and so sends the owner an email, if the project is paused or unreachable.
