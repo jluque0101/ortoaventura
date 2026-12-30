@@ -129,15 +129,15 @@ Sign in again and the teacher panel appears. Teachers are not shown in the ranki
 
 1. Put the project in a GitHub repository of your own.
 2. In the repository, open **Settings**, then **Pages**, and under **Source** choose **GitHub Actions**.
-3. In **Settings**, then **Environments**, create two environments, `production` and `maintenance`, and add these secrets:
+3. In **Settings**, then **Environments**, create an environment called `production`, limit it to the `main` branch, and add these secrets:
 
-   | Secret                          | Where it comes from                              | `production` | `maintenance` |
-   | ------------------------------- | ------------------------------------------------ | ------------ | ------------- |
-   | `VITE_SUPABASE_URL`             | Step 4                                           | Yes          | Yes           |
-   | `VITE_SUPABASE_PUBLISHABLE_KEY` | Step 4                                           | Yes          | Yes           |
-   | `SUPABASE_PROJECT_REF`          | The 20-letter project reference                  | Yes          | No            |
-   | `SUPABASE_DB_PASSWORD`          | The password you chose when creating the project | Yes          | No            |
-   | `SUPABASE_ACCESS_TOKEN`         | Supabase dashboard, Account, Access Tokens       | Yes          | No            |
+   | Secret                          | Where it comes from                              |
+   | ------------------------------- | ------------------------------------------------ |
+   | `VITE_SUPABASE_URL`             | Step 4                                           |
+   | `VITE_SUPABASE_PUBLISHABLE_KEY` | Step 4                                           |
+   | `SUPABASE_PROJECT_REF`          | The 20-letter project reference                  |
+   | `SUPABASE_DB_PASSWORD`          | The password you chose when creating the project |
+   | `SUPABASE_ACCESS_TOKEN`         | Supabase dashboard, Account, Access Tokens       |
 
 4. Every change that reaches the `main` branch is then checked, and the game is published automatically. The web address is shown in **Settings**, then **Pages**. That is the address to give the children.
 
@@ -225,5 +225,7 @@ Things to know before changing code:
 - Never edit a migration that has already been applied to a real project; change the files in `supabase/schemas/` and generate a new one.
 - A merge to `main` is a release: it runs the checks and, if they pass, applies new migrations to the database and publishes the site, with no manual step.
 - Give pull requests a title that starts with `fix:`, `feat:` or `chore:`. After each merge a "release" pull request is kept up to date with the next version number (`fix:` raises the last number, `feat:` the middle one); merging it creates the tag and the release notes on GitHub.
+- Security reports (CodeQL for the code and workflows, Trivy for packages, the Dockerfile, the production image and committed secrets) run on every pull request, on `main` and weekly. Each run also prints a summary on its own page. The run turns red when a package has a serious vulnerability with a fix available, when a secret is committed, or when the Dockerfile has a serious problem; it does not block a release.
+- GitHub actions are referenced by exact commit, with the version in a comment. Dependabot updates both.
 - Dependabot opens weekly pull requests with dependency updates. The checks run on them like on any other pull request; merge them when they are green.
 - With `.env.local` pointing at a real project, `npm run dev` and `npm run build` use that project's real data.

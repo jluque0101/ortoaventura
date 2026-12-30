@@ -1,0 +1,110 @@
+name: Security
+
+# Security reports, shown under the repository's Security tab, "Code scanning".
+#
+#   CodeQL  reads the application code and the workflows, looking for vulnerable patterns.
+#   Trivy   looks for known vulnerabilities in the npm packages and in the production
+#           Docker image, for risky settings in the Dockerfile, and for committed secrets.
+#
+# Each run also writes a readable summary on its own page, and the Trivy job turns red
+# when a package has a serious vulnerability with a fix available, a secret is committed,
+# or the Dockerfile has a serious problem. A red weekly run sends the owner an email.
+#
+# They do not block a release: deploy.yml only waits for the CI workflow. The weekly run
+# matters as much as the others, because new vulnerabilities are published for code that
+# has not changed.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '41 5 * * 2'
+
+permissions: {}
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    # A timer run has no person behind it; any other run must be the owner's.
+    if: github.event_name == 'schedule' || github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript, actions]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          queries: security-extended
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          category: /language:${{ matrix.language }}
+
+  trivy:
+    name: Trivy
+    if: github.event_name == 'schedule' || github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Trivy runs from its official image, pinned by digest in .github/trivy/Dockerfile,
+      # not through a third-party action: the repository only allows GitHub's own actions.
+      - name: Get the pinned Trivy image
+        run: docker build --quiet --tag trivy:pinned .github/trivy
+      - name: Build the production image
+        run: docker build --target prod -t ortoaventura:scan .
+      # Full reports for the Security tab. These never fail the job.
+      - name: Scan the repository and the production image
+        run: |
+          mkdir reports "$RUNNER_TEMP/trivy-cache"
+          trivy() {
+            docker run --rm -v "$PWD:/src:ro" -v "$PWD/reports:/out" \
+              -v "$RUNNER_TEMP/trivy-cache:/root/.cache" \
+              -v /var/run/docker.sock:/var/run/docker.sock trivy:pinned "$@"
+          }
+          trivy fs --scanners vuln,misconfig,secret --skip-dirs reports --skip-dirs .github/trivy \
+            --format sarif --output /out/repository.sarif /src
+          trivy image --scanners vuln --format sarif --output /out/image.sarif ortoaventura:scan
+          # The same findings as text, for this run's summary page.
+          trivy fs --quiet --scanners vuln,misconfig,secret --skip-dirs reports --skip-dirs .github/trivy \
+            --format table --output /out/repository.txt /src
+          trivy image --quiet --scanners vuln --severity HIGH,CRITICAL \
+            --format table --output /out/image.txt ortoaventura:scan
+          {
+            echo '## Repository: packages, Dockerfile, secrets'
+            echo '```'
+            cat reports/repository.txt
+            echo '```'
+            echo '## Production Docker image: high and critical only'
+            echo 'The live site is served by GitHub Pages, not by this image.'
+            echo '```'
+            cat reports/image.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          sarif_file: reports/repository.sarif
+          category: trivy-repository
+      - uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          sarif_file: reports/image.sarif
+          category: trivy-image
+      # The feedback: red when something serious in the repository can be fixed today.
+      # The image is left out, because its findings wait on the base image's publisher.
+      - name: Fail on serious, fixable findings in the repository
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -v "$RUNNER_TEMP/trivy-cache:/root/.cache" trivy:pinned \
+            fs --quiet --scanners vuln,misconfig,secret --skip-dirs reports --skip-dirs .github/trivy \
+            --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 /src

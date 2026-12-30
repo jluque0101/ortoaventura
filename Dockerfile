@@ -33,5 +33,11 @@ RUN npm run build
 
 # The built game served by nginx as a non-root user, on port 8080.
 FROM nginxinc/nginx-unprivileged:stable-alpine AS prod
+# Security fixes published for the base image's packages since it was built.
+USER root
+RUN apk upgrade --no-cache
 COPY --from=build /app/dist /usr/share/nginx/html
+# Back to the base image's unprivileged user.
+USER 101
 EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=3s CMD wget -q --spider http://127.0.0.1:8080/ || exit 1
