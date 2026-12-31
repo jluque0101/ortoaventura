@@ -46,7 +46,7 @@ jobs:
           COMMIT: ${{ github.event.workflow_run.head_sha || github.sha }}
           EVENT_NAME: ${{ github.event_name }}
           # Files that are not part of the site or the database. Anything else publishes.
-          NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
+          NOT_PUBLISHED: '^(\.github/|tests/|supabase/tests/|README\.md$|CHANGELOG\.md$|release-please-config\.json$|\.release-please-manifest\.json$|Dockerfile$|compose\.yaml$|\.dockerignore$)'
         run: |
           if [ "$EVENT_NAME" = workflow_dispatch ]; then
             publish=true
@@ -123,6 +123,31 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  measure:
+    name: Measure how fast the game loads
+    # Loads the site that was just published, as a phone on a slow connection would, and
+    # writes the result on this run's summary page. Turns red, which sends the owner an
+    # email, when the game loads more slowly than the limits in tools/measure-speed.mjs.
+    # The new version is already online by then: this reports, it does not undo.
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The measuring script as it is on main. It does not need the exact commit that was
+      # published: what it measures is the live site.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      # Lighthouse comes from the lockfile and uses the Chrome installed on the runner.
+      - run: npm ci
+      - run: npm run measure -- "$PAGE_URL"
+        env:
+          PAGE_URL: ${{ needs.publish.outputs.page_url }}
