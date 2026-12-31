@@ -4,7 +4,8 @@
 FROM node:26-alpine AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./
-RUN npm ci
+# No package needs its install script, so none is allowed to run.
+RUN npm ci --ignore-scripts
 
 # Development server with hot reload. Used by `docker compose up`.
 FROM deps AS dev
