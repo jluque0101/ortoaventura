@@ -1,9 +1,10 @@
 name: CI
 
-# Runs for the owner's pull requests, for Dependabot's update pull requests and for commits
-# on main. The repository only accepts pull requests from collaborators, and every job also
-# checks who started the run, so code from anyone else never executes here. These jobs use
-# no secrets, and a run started by Dependabot gets a read-only token.
+# Runs for pull requests and for commits on main, when started by one of three: the owner,
+# Dependabot (its update pull requests) or github-actions[bot] (the release pull request
+# that release-please keeps). The repository only accepts pull requests from collaborators,
+# and every job also checks who started the run, so code from anyone else never executes
+# here. These jobs use no secrets, and a run started by Dependabot gets a read-only token.
 on:
   pull_request:
   push:
@@ -19,7 +20,10 @@ concurrency:
 jobs:
   app:
     name: App checks
-    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
+    if: >-
+      github.actor == github.repository_owner ||
+      github.actor == 'dependabot[bot]' ||
+      github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -36,7 +40,10 @@ jobs:
 
   database:
     name: Database checks
-    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
+    if: >-
+      github.actor == github.repository_owner ||
+      github.actor == 'dependabot[bot]' ||
+      github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -57,7 +64,10 @@ jobs:
 
   docker:
     name: Docker image builds
-    if: github.actor == github.repository_owner || github.actor == 'dependabot[bot]'
+    if: >-
+      github.actor == github.repository_owner ||
+      github.actor == 'dependabot[bot]' ||
+      github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
