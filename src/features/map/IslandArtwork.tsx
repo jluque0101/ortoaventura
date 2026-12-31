@@ -5,6 +5,8 @@ interface IslandArtworkProps {
   isCompleted: boolean;
   isCurrent: boolean;
   accentColor: string;
+  /** Name shown on the boat moored at the front of the island: the player's, on their current island. */
+  boatName?: string;
 }
 
 export function IslandArtwork({
@@ -14,6 +16,7 @@ export function IslandArtwork({
   isCompleted,
   isCurrent,
   accentColor,
+  boatName,
 }: IslandArtworkProps) {
   const variant = levelId % 4;
   return (
@@ -132,14 +135,16 @@ export function IslandArtwork({
         )}
       </svg>
 
+      {/* The number floats just above the island, clear of the tallest drawings (the
+          lighthouse, the big palm and the volcano). */}
       <div
-        className={`absolute top-1 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full text-xs font-black border-2 shadow-md flex items-center gap-1 ${
+        className={`absolute -top-4 left-1/2 -translate-x-1/2 px-2.5 py-0.5 rounded-full text-xs font-black border-2 shadow-md flex items-center gap-1 ${
           isBoss
             ? 'bg-rose-600 text-white border-amber-300'
             : isCompleted
               ? 'bg-emerald-500 text-white border-white'
               : isCurrent
-                ? 'bg-amber-400 text-slate-950 border-white animate-bounce'
+                ? 'bg-amber-400 text-slate-950 border-white'
                 : isUnlocked
                   ? 'bg-sky-600 text-white border-white'
                   : 'bg-slate-800 text-slate-300 border-slate-600'
@@ -150,6 +155,14 @@ export function IslandArtwork({
         {isCompleted && <span>✓</span>}
         {!isUnlocked && <span>🔒</span>}
       </div>
+
+      {/* The player's boat, bobbing on the water at the front of the island, below every drawing. */}
+      {boatName && (
+        <div className="absolute top-[72%] left-1/2 -translate-x-1/2 max-w-[11rem] whitespace-nowrap px-3 py-1 rounded-full bg-slate-950/90 border border-amber-300 text-amber-300 text-[11px] font-black shadow-lg flex items-center gap-1.5 animate-bounce">
+          <span>⛵</span>
+          <span className="truncate">{boatName}</span>
+        </div>
+      )}
     </div>
   );
 }
