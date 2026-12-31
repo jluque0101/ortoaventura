@@ -16,11 +16,14 @@ import { promisify } from 'node:util';
 
 const RUNS = 3;
 
-// What "still fast" means. The first two are Google's own thresholds for a good page;
-// the download limit is about a third above the size on the day this was written (360 KB).
+// What "still fast" means. The limits are for the machines GitHub runs this on, which are
+// slower than a laptop: the same site that shows its main content in 1.1 s from a laptop
+// took 2.7 s there. So that limit is Google's boundary for a slow page (4 s), not the one
+// for a good page (2.5 s). The download limit is about a third above the size on the day
+// this was written (360 KB).
 const LIMITS = [
   { id: 'score', label: 'Lighthouse performance score', unit: '/ 100', min: 90 },
-  { id: 'lcp', label: 'Main content visible', unit: 's', max: 2.5 },
+  { id: 'lcp', label: 'Main content visible', unit: 's', max: 4 },
   { id: 'tbt', label: 'Time the page does not respond', unit: 'ms', max: 200 },
   { id: 'bytes', label: 'Download size of the first visit', unit: 'KB', max: 480 },
 ];
