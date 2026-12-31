@@ -29,8 +29,14 @@ concurrency:
 jobs:
   codeql:
     name: CodeQL (${{ matrix.language }})
-    # A timer run has no person behind it; any other run must be the owner's.
-    if: github.event_name == 'schedule' || github.actor == github.repository_owner
+    # A timer run has no person behind it. Any other run must come from the owner, from
+    # Dependabot or from github-actions[bot] (the release pull request), so that every
+    # pull request that can be merged is scanned first, dependency updates above all.
+    if: >-
+      github.event_name == 'schedule' ||
+      github.actor == github.repository_owner ||
+      github.actor == 'dependabot[bot]' ||
+      github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -52,7 +58,11 @@ jobs:
 
   trivy:
     name: Trivy
-    if: github.event_name == 'schedule' || github.actor == github.repository_owner
+    if: >-
+      github.event_name == 'schedule' ||
+      github.actor == github.repository_owner ||
+      github.actor == 'dependabot[bot]' ||
+      github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
     permissions:
       contents: read
