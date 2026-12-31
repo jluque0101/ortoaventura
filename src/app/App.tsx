@@ -183,6 +183,9 @@ export default function App() {
       await backend.signOut();
       setStudentProfile(null);
       setActiveLevelId(null);
+      // Teacher powers belong to whoever switched them on, not to the next person at this device.
+      setTeacherMode(false);
+      setShowTeacherPanel(false);
       setShowAvatarModal(true);
       showNotice(
         '👋 Sesión cerrada. Introduce tu nombre de usuario y contraseña para volver a entrar cuando quieras.',

@@ -72,6 +72,27 @@ describe('app', () => {
     await waitFor(() => expect(lostHearts()).toBe(1));
   });
 
+  it('switches teacher mode off when the player signs out', async () => {
+    await new LocalBackend().signUp({
+      username: 'ana',
+      password: 'secreta',
+      name: 'Ana',
+      course: '1º ESO',
+      avatar: DEFAULT_AVATAR,
+      classCode: '',
+    });
+
+    render(<App />);
+    await screen.findAllByText('Ana');
+    fireEvent.click(screen.getByRole('button', { name: /Modo Docente: OFF/ }));
+    fireEvent.change(screen.getByPlaceholderText('Clave docente...'), { target: { value: '2468' } });
+    fireEvent.submit(screen.getByPlaceholderText('Clave docente...').closest('form')!);
+    expect(await screen.findByRole('button', { name: /Modo Docente: ON/ })).toBeTruthy();
+
+    fireEvent.click(screen.getByTitle('Cerrar sesión / Cambiar usuario'));
+    expect(await screen.findByRole('button', { name: /Modo Docente: OFF/ })).toBeTruthy();
+  });
+
   it('shows a life the teacher gives while the player is in a level, and lets them use it', async () => {
     await new LocalBackend().signUp({
       username: 'ana',

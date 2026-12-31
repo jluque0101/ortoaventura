@@ -49,6 +49,7 @@ export default defineConfig({
     include: ['tests/**/*.test.{ts,tsx}'],
     // Unit tests always use the browser-only backend, even when .env.local points the
     // app at a real Supabase project. They must never sign players up there.
-    env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_PUBLISHABLE_KEY: '' },
+    // The PIN lets them switch teacher mode on.
+    env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_PUBLISHABLE_KEY: '', VITE_TEACHER_PIN: '2468' },
   },
 });
