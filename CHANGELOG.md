@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/jluque0101/ortoaventura/compare/v0.2.2...v0.2.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* draw the final island as a recognisable volcano ([#20](https://github.com/jluque0101/ortoaventura/issues/20)) ([37e7150](https://github.com/jluque0101/ortoaventura/commit/37e7150c2c1c2b381196d312dec41ed4049de243))
+
 ## [0.2.2](https://github.com/jluque0101/ortoaventura/compare/v0.2.1...v0.2.2) (2026-12-31)
 
 
