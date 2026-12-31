@@ -11,7 +11,7 @@ interface AvatarSVGProps {
 // larger circle (radius 22.5) over the top of it, so no strip of scalp shows above them.
 const HAIR_SHORT = 'M27.9 41 A22.5 22.5 0 0 1 72.1 41 C65 31, 35 31, 27.9 41 Z';
 const HAIR_FRINGE = 'M27.9 41 A22.5 22.5 0 0 1 72.1 41 C62 32, 38 32, 27.9 41 Z';
-const BANDANA = 'M29 37 A22.5 22.5 0 0 1 71 37 Z';
+const BANDANA = 'M30.2 34 A22.5 22.5 0 0 1 33.6 29.5 L66.4 29.5 A22.5 22.5 0 0 1 69.8 34 Q50 31.5 30.2 34 Z';
 const CAP = 'M29.8 35 A22.5 22.5 0 0 1 70.2 35 Z';
 
 export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = false }: AvatarSVGProps) {
@@ -55,9 +55,13 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
           </g>
         )}
         {config.hairStyle === 'pirate' && (
+          // A band tied round the head, knotted at the side, over short hair in the chosen colour.
           <g>
-            <path d={BANDANA} fill="#e11d48" />
-            <rect x="27" y="34" width="46" height="5" rx="2" fill="#fbbf24" />
+            <path d={HAIR_SHORT} fill={hairColor} />
+            <path d="M71 36 Q80 38 82 47 L77.5 45.5 Q76 41 70 39.5 Z" fill="#881337" />
+            <path d="M71 37 Q75 43 73 50 L69.8 47 Q71 43 68.5 39.5 Z" fill="#9f1239" />
+            <circle cx="71.5" cy="37" r="3" fill="#881337" />
+            <path d={BANDANA} fill="#9f1239" />
           </g>
         )}
         {config.hairStyle === 'cap' && (
