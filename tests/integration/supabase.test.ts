@@ -71,6 +71,24 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     expect(profile).toMatchObject({ username: `ana-${suffix}`, name: 'ana', currentLevel: 1, score: 0 });
   });
 
+  it('refuses an account made without a class code, however it is made', async () => {
+    const address = `intruso-${suffix}@example.com`;
+    const direct = createClient(API_URL!, PUBLISHABLE_KEY!, { auth: { persistSession: false } });
+    const signUp = await direct.auth.signUp({ email: address, password: 'secreta' });
+    expect(signUp.error).toBeTruthy();
+    expect(signUp.data.session).toBeNull();
+
+    const byAdmin = await admin.auth.admin.createUser({
+      email: address,
+      password: 'secreta',
+      email_confirm: true,
+    });
+    expect(byAdmin.error).toBeTruthy();
+
+    const signIn = await direct.auth.signInWithPassword({ email: address, password: 'secreta' });
+    expect(signIn.error?.code).toBe('invalid_credentials');
+  });
+
   it('refuses a taken username and wrong credentials', async () => {
     const backend = newBackend();
     await expect(backend.signUp(player('ana'))).rejects.toMatchObject({ code: 'username-taken' });
@@ -97,6 +115,19 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     const updated = await backend.updateProfile({ name: 'Ana B', course: '2º ESO', avatar: DEFAULT_AVATAR });
     expect(updated).toMatchObject({ name: 'Ana B', course: '2º ESO' });
     expect((await backend.listPlayers()).find((p) => p.id === profile.id)?.score).toBe(1100);
+  });
+
+  it('shows an account without a profile an empty ranking', async () => {
+    const backend = newBackend();
+    const stray = await backend.signUp(player('sinperfil'));
+    created.push(stray.id);
+    expect((await backend.listPlayers()).length).toBeGreaterThan(0);
+
+    // What is left of an account made before a class code was required, or of a removed player's session.
+    const { error } = await admin.from('profiles').delete().eq('id', stray.id);
+    if (error) throw error;
+    expect(await backend.listPlayers()).toEqual([]);
+    expect(await backend.restoreSession()).toBeNull();
   });
 
   it('gives teacher powers to a teacher account only', async () => {

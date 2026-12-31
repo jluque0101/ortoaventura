@@ -1,6 +1,6 @@
 -- Tries to break each rule the database is responsible for.
 begin;
-select plan(40);
+select plan(45);
 
 -- Helpers: act as a signed-in user, or go back to the test's own (admin) role.
 create function pg_temp.act_as(p_user uuid) returns void language plpgsql as $$
@@ -31,6 +31,7 @@ $$;
 \set ana '''00000000-0000-0000-0000-00000000000a'''
 \set bea '''00000000-0000-0000-0000-00000000000b'''
 \set profe '''00000000-0000-0000-0000-00000000000c'''
+\set sinperfil '''00000000-0000-0000-0000-00000000000d'''
 
 insert into public.class_codes (code) values ('faro-2027');
 
@@ -45,10 +46,23 @@ select is(
   'and leaves no account behind'
 );
 
+select throws_ok(
+  $$ insert into auth.users (id, aud, role, email)
+     values ('00000000-0000-0000-0000-0000000000fe', 'authenticated', 'authenticated', 'intruso@example.com') $$,
+  'invalid-class-code', 'a sign-up with no class code is aborted too'
+);
+select is(
+  (select count(*) from auth.users where id = '00000000-0000-0000-0000-0000000000fe'), 0::bigint,
+  'and leaves no account behind either'
+);
+
 select pg_temp.sign_up(:ana, 'ana', 'faro-2027');
 select pg_temp.sign_up(:bea, 'bea', 'faro-2027');
 select pg_temp.sign_up(:profe, 'profe', 'faro-2027');
 insert into public.teachers (user_id) values (:profe);
+-- An account left without a profile, like one made before a class code was required.
+select pg_temp.sign_up(:sinperfil, 'sinperfil', 'faro-2027');
+delete from public.profiles where id = :sinperfil;
 
 select is(
   (select username || '/' || display_name from public.profiles where id = :ana), 'ana/Ana',
@@ -165,6 +179,11 @@ select is(
   '|3400|{}',
   'another player''s sign-in name and per-level detail are hidden, their score is not'
 );
+
+select pg_temp.act_as(:sinperfil);
+select is(public.list_players(), '[]'::jsonb, 'an account without a profile sees an empty ranking');
+select is(public.get_session(), '{"profile": null, "isTeacher": false}'::jsonb, 'and has no session to play with');
+select throws_ok($$ select public.complete_level(1, 3) $$, 'not-signed-in', 'and cannot play');
 
 select pg_temp.act_as(:profe);
 select is(

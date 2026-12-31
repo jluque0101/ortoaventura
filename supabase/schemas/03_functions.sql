@@ -110,9 +110,9 @@ $$;
 
 -- Sign-up ------------------------------------------------------------------------------
 
--- Runs inside the account creation. An account made by the app carries a class code and
--- the profile fields; a wrong code or bad field aborts the whole sign-up, so no half-made
--- account is left behind. Accounts made any other way get no profile and cannot play.
+-- Runs inside every account creation, whichever way the account is made. The account must
+-- carry a valid class code and the profile fields; a missing or wrong code, or a bad field,
+-- aborts the whole sign-up, so no account exists without a profile.
 create function private.handle_new_user()
 returns trigger
 language plpgsql
@@ -122,9 +122,6 @@ as $$
 declare
   v_meta jsonb := coalesce(new.raw_user_meta_data, '{}'::jsonb);
 begin
-  if not (v_meta ? 'class_code') then
-    return new;
-  end if;
   if not exists (select 1 from public.class_codes where code = v_meta ->> 'class_code') then
     raise exception 'invalid-class-code';
   end if;
@@ -161,7 +158,8 @@ as $$
   )
 $$;
 
--- Everyone on the ranking. Other players' private details are blank unless the caller is a teacher.
+-- Everyone on the ranking, for players and teachers only: an account without a profile
+-- gets an empty list. Other players' private details are blank unless the caller is a teacher.
 create function public.list_players()
 returns jsonb
 language sql
@@ -174,7 +172,7 @@ as $$
     '[]'::jsonb
   )
   from public.profiles p
-  where auth.uid() is not null
+  where (exists (select 1 from public.profiles me where me.id = auth.uid()) or private.is_teacher(auth.uid()))
     and not private.is_teacher(p.id)
 $$;
 
