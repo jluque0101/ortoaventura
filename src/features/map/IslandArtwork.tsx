@@ -47,15 +47,54 @@ export function IslandArtwork({
         />
 
         {isBoss ? (
+          // The final island of each block: a volcano with a lit crater, lava down its side
+          // and smoke drifting to the right, clear of the number above the island.
           <g>
-            <polygon
-              points="38,80 65,30 95,30 122,80"
+            <g fill={isUnlocked ? '#e2e8f0' : '#94a3b8'}>
+              <circle cx="80" cy="26" r="6" opacity={isUnlocked ? 0.95 : 0.5} />
+              <circle cx="89" cy="20" r="7" opacity={isUnlocked ? 0.85 : 0.4} />
+              <circle cx="99" cy="16" r="5.5" opacity={isUnlocked ? 0.7 : 0.3} />
+            </g>
+            <path
+              d="M36 82 Q58 68 67 35 L93 35 Q102 68 124 82 Z"
               fill={isUnlocked ? '#7f1d1d' : '#334155'}
               stroke="#1e293b"
               strokeWidth="2"
+              strokeLinejoin="round"
             />
-            <polygon points="65,30 73,37 80,29 87,37 95,30" fill={isUnlocked ? '#f97316' : '#475569'} />
-            <rect x="72" y="14" width="16" height="14" rx="2" fill={isUnlocked ? '#fbbf24' : '#475569'} />
+            <path
+              d="M36 82 Q58 68 67 35 L76 35 Q70 66 58 82 Z"
+              fill={isUnlocked ? '#991b1b' : '#475569'}
+              opacity={isUnlocked ? 0.7 : 0.4}
+            />
+            <ellipse
+              cx="80"
+              cy="35"
+              rx="13.5"
+              ry="4.2"
+              fill={isUnlocked ? '#451a03' : '#1e293b'}
+              stroke="#1e293b"
+              strokeWidth="1.5"
+            />
+            <ellipse cx="80" cy="35.6" rx="10" ry="2.6" fill={isUnlocked ? '#f97316' : '#475569'} />
+            {isUnlocked && <ellipse cx="80" cy="35.9" rx="5.5" ry="1.4" fill="#fde047" />}
+            <g fill="none" strokeLinecap="round" stroke={isUnlocked ? '#f97316' : '#64748b'}>
+              <path d="M72 38 Q69 50 73 58 Q76 64 72 71" strokeWidth="4.5" />
+              <path d="M89 38 Q93 48 90 57" strokeWidth="4" />
+            </g>
+            {isUnlocked && (
+              <g>
+                <g fill="none" strokeLinecap="round" stroke="#fde047">
+                  <path d="M72 38 Q69 50 73 58" strokeWidth="1.6" />
+                  <path d="M89 38 Q92 45 91 50" strokeWidth="1.4" />
+                </g>
+                <g fill="#fbbf24">
+                  <circle cx="66" cy="26" r="1.8" />
+                  <circle cx="96" cy="29" r="1.6" />
+                  <circle cx="70" cy="18" r="1.3" />
+                </g>
+              </g>
+            )}
           </g>
         ) : (
           <g>
