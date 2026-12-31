@@ -7,6 +7,13 @@ interface AvatarSVGProps {
   showCompanion?: boolean;
 }
 
+// The head is a circle of radius 21 centred on (50, 45). Hair and hats follow a slightly
+// larger circle (radius 22.5) over the top of it, so no strip of scalp shows above them.
+const HAIR_SHORT = 'M27.9 41 A22.5 22.5 0 0 1 72.1 41 C65 31, 35 31, 27.9 41 Z';
+const HAIR_FRINGE = 'M27.9 41 A22.5 22.5 0 0 1 72.1 41 C62 32, 38 32, 27.9 41 Z';
+const BANDANA = 'M29 37 A22.5 22.5 0 0 1 71 37 Z';
+const CAP = 'M29.8 35 A22.5 22.5 0 0 1 70.2 35 Z';
+
 export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = false }: AvatarSVGProps) {
   const skinColor = AVATAR_OPTIONS.skin.find((s) => s.id === config.skin)?.color || '#f1c27d';
   const hairColor = AVATAR_OPTIONS.hairColor.find((h) => h.id === config.hairColor)?.color || '#5c3a21';
@@ -23,22 +30,21 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
         viewBox="0 0 100 100"
         className="w-full h-full rounded-2xl bg-linear-to-b from-sky-200 to-sky-400 border-2 border-white shadow-md"
       >
-        <path d="M20 96 C20 74, 80 74, 80 96 Z" fill={shirtColor} />
-        <rect x="43" y="62" width="14" height="14" rx="4" fill={skinColor} />
+        {/* The back of the long hair goes behind the neck, not over it. */}
         {config.hairStyle === 'long' && (
           <rect x="26" y="28" width="48" height="46" rx="18" fill={hairColor} />
         )}
+        {/* The neck reaches down into the shirt, which is drawn over its lower end. The
+            shoulders sit high enough to leave only a short neck showing. */}
+        <rect x="43" y="62" width="14" height="22" rx="4" fill={skinColor} />
+        <path d="M20 92 C20 68, 80 68, 80 92 L80 100 L20 100 Z" fill={shirtColor} />
         <circle cx="50" cy="45" r="21" fill={skinColor} />
         <circle cx="43" cy="44" r="2.5" fill="#0f172a" />
         <circle cx="57" cy="44" r="2.5" fill="#0f172a" />
         <path d="M44 53 Q50 58 56 53" stroke="#0f172a" strokeWidth="2.4" fill="none" strokeLinecap="round" />
 
-        {config.hairStyle === 'short' && (
-          <path d="M29 40 C29 22, 71 22, 71 40 C65 31, 35 31, 29 40 Z" fill={hairColor} />
-        )}
-        {config.hairStyle === 'long' && (
-          <path d="M29 40 C29 22, 71 22, 71 40 C62 32, 38 32, 29 40 Z" fill={hairColor} />
-        )}
+        {config.hairStyle === 'short' && <path d={HAIR_SHORT} fill={hairColor} />}
+        {config.hairStyle === 'long' && <path d={HAIR_FRINGE} fill={hairColor} />}
         {config.hairStyle === 'curly' && (
           <g fill={hairColor}>
             <circle cx="33" cy="31" r="7" />
@@ -50,19 +56,19 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
         )}
         {config.hairStyle === 'pirate' && (
           <g>
-            <path d="M28 37 C28 21, 72 21, 72 37 Z" fill="#e11d48" />
+            <path d={BANDANA} fill="#e11d48" />
             <rect x="27" y="34" width="46" height="5" rx="2" fill="#fbbf24" />
           </g>
         )}
         {config.hairStyle === 'cap' && (
           <g>
-            <path d="M30 35 C30 21, 70 21, 70 35 Z" fill="#1e293b" />
+            <path d={CAP} fill="#1e293b" />
             <rect x="30" y="33" width="48" height="4.5" rx="2" fill="#f59e0b" />
           </g>
         )}
         {config.hairStyle === 'crown' && (
           <g>
-            <path d="M29 40 C29 22, 71 22, 71 40 C65 31, 35 31, 29 40 Z" fill={hairColor} />
+            <path d={HAIR_SHORT} fill={hairColor} />
             <polygon
               points="34,27 38,16 45,24 50,14 55,24 62,16 66,27"
               fill="#fbbf24"
@@ -94,9 +100,11 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
           </g>
         )}
         {config.accessory === 'monocle' && (
-          <g>
-            <circle cx="57" cy="44" r="6.2" stroke="#eab308" strokeWidth="2.2" fill="rgba(255,255,255,0.2)" />
-            <path d="M63 44 Q67 54 63 63" stroke="#eab308" strokeWidth="1.5" fill="none" />
+          // One gray line, like the glasses. The lens is tinted lighter than the skin so that
+          // the rim stands out on dark skin as well as on light.
+          <g stroke="#64748b" fill="none" strokeLinecap="round">
+            <circle cx="57" cy="44" r="6.2" strokeWidth="2.2" fill="rgba(255,255,255,0.4)" />
+            <path d="M63 44 Q67 54 63 63" strokeWidth="1.5" />
           </g>
         )}
         {config.accessory === 'headphones' && (
