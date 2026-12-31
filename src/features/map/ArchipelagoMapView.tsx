@@ -14,6 +14,34 @@ const ROUTE_LINE = 'border-dashed border-amber-200/50 pointer-events-none';
  * edge. Matches the three-column grid below and its `sm:gap-8` (2rem) gap.
  */
 const columnCentre = (column: number) => `calc((100% - 4rem) / 6 + ${column} * ((100% - 4rem) / 3 + 2rem))`;
+// Where the route passes behind an island it is drawn faintly, so that it reads as going
+// under the island and does not cross its drawing. These build the fade as a mask.
+const FAINT = 'rgb(0 0 0 / 0.12)';
+const SOLID = 'black';
+/** About the radius of an island's halo, and the distance over which the line fades in. */
+const ISLAND_RADIUS = '4.25rem';
+const FADE = '0.75rem';
+const mask = (direction: string, stops: string[]) => {
+  const image = `linear-gradient(to ${direction}, ${stops.join(', ')})`;
+  return { maskImage: image, WebkitMaskImage: image };
+};
+/** For the line along a row: islands sit at its two ends and, with three islands, at its middle. */
+const rowLineMask = (islands: number) => {
+  const stops: string[] = [];
+  for (let i = 0; i < islands; i += 1) {
+    const centre = `${(i / (islands - 1)) * 100}%`;
+    if (i > 0) stops.push(`${SOLID} calc(${centre} - ${ISLAND_RADIUS} - ${FADE})`);
+    stops.push(`${FAINT} calc(${centre} - ${ISLAND_RADIUS})`, `${FAINT} calc(${centre} + ${ISLAND_RADIUS})`);
+    if (i < islands - 1) stops.push(`${SOLID} calc(${centre} + ${ISLAND_RADIUS} + ${FADE})`);
+  }
+  return mask('right', stops);
+};
+/** For a turn: both its ends are behind an island, on the side away from the edge of the map. */
+const turnMask = (awayFromEdge: 'left' | 'right') =>
+  mask(awayFromEdge === 'left' ? 'right' : 'left', [
+    `${FAINT} ${ISLAND_RADIUS}`,
+    `${SOLID} calc(${ISLAND_RADIUS} + ${FADE})`,
+  ]);
 /** From the line of one row down to the line of the next: `sm:space-y-10` plus `top-14`, plus the line itself. */
 const TURN_BOTTOM = 'calc(-6rem - 4px)';
 
@@ -151,6 +179,7 @@ export function ArchipelagoMapView({
                   style={{
                     left: columnCentre(firstColumn),
                     right: columnCentre(ISLANDS_PER_ROW - 1 - lastColumn),
+                    ...(row.items.length > 1 ? rowLineMask(row.items.length) : {}),
                   }}
                 />
                 {/* The turn down to the next row, around the outside of the last island. */}
@@ -161,7 +190,11 @@ export function ArchipelagoMapView({
                         ? 'left-0 border-l-4 rounded-l-[3rem]'
                         : 'right-0 border-r-4 rounded-r-[3rem]'
                     }`}
-                    style={{ width: columnCentre(0), bottom: TURN_BOTTOM }}
+                    style={{
+                      width: columnCentre(0),
+                      bottom: TURN_BOTTOM,
+                      ...turnMask(rightToLeft ? 'right' : 'left'),
+                    }}
                   />
                 )}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 items-start">
@@ -174,12 +207,14 @@ export function ArchipelagoMapView({
                     return (
                       <div
                         key={lvl.id}
-                        className={`flex flex-col items-center text-center group ${
+                        className={`relative flex flex-col items-center text-center group ${
                           rightToLeft ? `sm:row-start-1 ${RIGHT_TO_LEFT_COLUMN[position]}` : ''
                         }`}
                       >
                         {isCurrent && studentProfile && (
-                          <div className="mb-1 px-3 py-1 rounded-full bg-slate-950/90 border border-amber-300 text-amber-300 text-[11px] font-black shadow-lg flex items-center gap-1.5 animate-bounce">
+                          // On a wide screen the tag floats above the island without taking up room,
+                          // so the island stays level with its neighbours and on the route.
+                          <div className="mb-1 sm:mb-0 sm:absolute sm:-top-6 sm:z-10 whitespace-nowrap px-3 py-1 rounded-full bg-slate-950/90 border border-amber-300 text-amber-300 text-[11px] font-black shadow-lg flex items-center gap-1.5 animate-bounce">
                             <span>⛵</span>
                             <span>{studentProfile.name}</span>
                           </div>
