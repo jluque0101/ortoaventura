@@ -26,20 +26,26 @@ jobs:
     name: Release pull request, tag and release notes
     if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
       pull-requests: write
-    env:
-      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
       # release-please comes from the lockfile, so its exact version is the reviewed one.
-      - run: npm ci
+      # The token goes only to the two steps that run it, not to the package install.
+      - run: npm ci --ignore-scripts
       - name: Create the tag and the release notes, if a release pull request was just merged
         run: npx release-please github-release --token="$GITHUB_TOKEN" --repo-url="$GITHUB_REPOSITORY"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Open or update the release pull request
         run: npx release-please release-pr --token="$GITHUB_TOKEN" --repo-url="$GITHUB_REPOSITORY"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

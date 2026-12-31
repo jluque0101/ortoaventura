@@ -5,6 +5,11 @@ name: CI
 # that release-please keeps). The repository only accepts pull requests from collaborators,
 # and every job also checks who started the run, so code from anyone else never executes
 # here. These jobs use no secrets, and a run started by Dependabot gets a read-only token.
+#
+# In every job: the checkout does not leave the run's token in the clone's git settings,
+# and packages are installed without running their install scripts (none is needed).
+# The only cache is npm's download cache, which npm checks against the hashes in the
+# lockfile before using it. Nothing built or installed is cached.
 on:
   pull_request:
   push:
@@ -25,13 +30,16 @@ jobs:
       github.actor == 'dependabot[bot]' ||
       github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run format:check
       - run: npm run lint
       - run: npm run typecheck
@@ -45,18 +53,34 @@ jobs:
       github.actor == 'dependabot[bot]' ||
       github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
+      # The stack listens on ports that Linux also hands out at random for outgoing
+      # connections, so a start could fail with "address already in use" when a download
+      # happened to hold one. This keeps the stack's range out of the random pool.
+      - name: Keep the test stack's ports free
+        run: sudo sysctl -w net.ipv4.ip_local_reserved_ports=54320-54329
       # Builds the database from the migrations, exactly as production gets it.
+      # Only what the checks below use is started: the database, the account service,
+      # the Data API and the gateway in front of them. The dashboard, e-mail catcher,
+      # logs and the other services are left out, which avoids downloading their images
+      # (more than half of the total) on every run.
       # The summary it prints lists the test stack's keys. They are the same fixed
       # defaults on every machine and open nothing real, but a public log is no place
       # for anything that looks like a key, so the summary is not shown.
-      - run: npx supabase start > /dev/null
+      - name: Start the test database
+        run: >-
+          npx supabase start
+          --exclude studio,mailpit,postgres-meta,edge-runtime,logflare,vector,imgproxy,realtime,storage-api,supavisor
+          > /dev/null
       - name: Migrations are up to date with the schema files
         run: npx supabase db schema declarative sync --exit-code
       - run: npm run db:test
@@ -69,6 +93,9 @@ jobs:
       github.actor == 'dependabot[bot]' ||
       github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - run: docker build --target prod -t ortoaventura .
