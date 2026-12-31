@@ -37,7 +37,7 @@ export function AvatarSVG({ config = DEFAULT_AVATAR, size = 72, showCompanion = 
         {/* The neck reaches down into the shirt, which is drawn over its lower end. The
             shoulders sit high enough to leave only a short neck showing. */}
         <rect x="43" y="62" width="14" height="22" rx="4" fill={skinColor} />
-        <path d="M20 92 C20 68, 80 68, 80 92 L80 100 L20 100 Z" fill={shirtColor} />
+        <path d="M20 90 C20 65, 80 65, 80 90 L80 100 L20 100 Z" fill={shirtColor} />
         <circle cx="50" cy="45" r="21" fill={skinColor} />
         <circle cx="43" cy="44" r="2.5" fill="#0f172a" />
         <circle cx="57" cy="44" r="2.5" fill="#0f172a" />
