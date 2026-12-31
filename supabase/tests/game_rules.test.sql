@@ -1,6 +1,6 @@
 -- Tries to break each rule the database is responsible for.
 begin;
-select plan(45);
+select plan(47);
 
 -- Helpers: act as a signed-in user, or go back to the test's own (admin) role.
 create function pg_temp.act_as(p_user uuid) returns void language plpgsql as $$
@@ -21,6 +21,8 @@ create function pg_temp.sign_up(p_id uuid, p_username text, p_code text) returns
     jsonb_build_object('class_code', p_code, 'name', initcap(p_username), 'course', '1º ESO', 'avatar', '{"skin":"warm"}'::jsonb)
   );
 $$;
+-- New functions are closed to the browser's roles by default; the role helpers must work from them.
+grant execute on function pg_temp.act_as(uuid), pg_temp.as_admin() to anon, authenticated;
 -- Moves a player's dated state one day into the past, as if a night had gone by.
 create function pg_temp.next_day(p_player uuid) returns void language sql as $$
   update public.player_state
@@ -54,6 +56,17 @@ select throws_ok(
 select is(
   (select count(*) from auth.users where id = '00000000-0000-0000-0000-0000000000fe'), 0::bigint,
   'and leaves no account behind either'
+);
+
+select throws_ok(
+  $$ insert into auth.users (id, aud, role, email, raw_user_meta_data)
+     values ('00000000-0000-0000-0000-0000000000fd', 'authenticated', 'authenticated', 'ana@example.com',
+             '{"class_code":"faro-2027","name":"Ana","course":"1º ESO","avatar":{"skin":"warm"}}') $$,
+  'invalid-address', 'a sign-up from an address that is not the app''s placeholder is aborted, even with the class code'
+);
+select is(
+  (select count(*) from public.profiles where username = 'ana'), 0::bigint,
+  'so it cannot take a username'
 );
 
 select pg_temp.sign_up(:ana, 'ana', 'faro-2027');

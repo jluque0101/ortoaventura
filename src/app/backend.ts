@@ -11,9 +11,7 @@ function createBackend(): Backend {
   const url = import.meta.env.VITE_SUPABASE_URL;
   const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
   if (url && key) {
-    return new SupabaseBackend(createClient(url, key), {
-      usernameDomain: import.meta.env.VITE_USERNAME_DOMAIN || undefined,
-    });
+    return new SupabaseBackend(createClient(url, key));
   }
   return new LocalBackend({ teacherPin: import.meta.env.VITE_TEACHER_PIN });
 }

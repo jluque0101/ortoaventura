@@ -1,6 +1,14 @@
 -- Internal helpers live here. The Data API only exposes the public schema.
 create schema private;
 
+-- Supabase opens every new table, function and sequence in `public` to the browser's roles
+-- by default. Turn that off, so that forgetting a `revoke` in a later change leaves the new
+-- object closed, not open. Each grant in these files is then a deliberate one.
+alter default privileges for role postgres in schema public revoke all on tables from anon, authenticated;
+alter default privileges for role postgres in schema public revoke all on sequences from anon, authenticated;
+alter default privileges for role postgres in schema public revoke all on functions from anon, authenticated;
+alter default privileges for role postgres revoke execute on functions from public;
+
 -- One row per player account. Created by the sign-up trigger, never by the browser.
 create table public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,

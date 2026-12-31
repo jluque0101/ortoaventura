@@ -112,7 +112,9 @@ $$;
 
 -- Runs inside every account creation, whichever way the account is made. The account must
 -- carry a valid class code and the profile fields; a missing or wrong code, or a bad field,
--- aborts the whole sign-up, so no account exists without a profile.
+-- aborts the whole sign-up, so no account exists without a profile. The address must be the
+-- placeholder the app builds from the username; with any other domain, a stranger holding a
+-- class code could take a username before its owner does.
 create function private.handle_new_user()
 returns trigger
 language plpgsql
@@ -124,6 +126,9 @@ declare
 begin
   if not exists (select 1 from public.class_codes where code = v_meta ->> 'class_code') then
     raise exception 'invalid-class-code';
+  end if;
+  if new.email is null or split_part(new.email, '@', 2) <> 'players.ortoaventura.invalid' then
+    raise exception 'invalid-address';
   end if;
 
   insert into public.profiles (id, username, display_name, course, avatar)

@@ -89,6 +89,21 @@ describe.skipIf(!run)('SupabaseBackend against the local stack', () => {
     expect(signIn.error?.code).toBe('invalid_credentials');
   });
 
+  it('refuses to take a username from another address, even with the class code', async () => {
+    const direct = createClient(API_URL!, PUBLISHABLE_KEY!, { auth: { persistSession: false } });
+    const { data, error } = await direct.auth.signUp({
+      email: `bea-${suffix}@example.com`,
+      password: 'secreta',
+      options: { data: { class_code: classCode, name: 'bea', course: '1º ESO', avatar: DEFAULT_AVATAR } },
+    });
+    expect(error).toBeTruthy();
+    expect(data.session).toBeNull();
+
+    const bea = await newBackend().signUp(player('bea'));
+    created.push(bea.id);
+    expect(bea.username).toBe(`bea-${suffix}`);
+  });
+
   it('refuses a taken username and wrong credentials', async () => {
     const backend = newBackend();
     await expect(backend.signUp(player('ana'))).rejects.toMatchObject({ code: 'username-taken' });

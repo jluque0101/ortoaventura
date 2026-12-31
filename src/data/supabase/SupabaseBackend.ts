@@ -9,13 +9,10 @@ import { AuthError, type Backend, type NewPlayer, type ProfileChanges } from '..
 // with the server's clock and the account's role. The `PlayContext` the screens pass
 // to the game actions is therefore not used here.
 
-export interface SupabaseBackendOptions {
-  /**
-   * Players sign in with a username; the account service wants an email, so the username
-   * becomes the local part of an address at this domain. No mail is ever sent to it.
-   */
-  usernameDomain?: string;
-}
+// Players sign in with a username; the account service wants an email, so the username
+// becomes the local part of an address at this domain. No mail is ever sent to it.
+// The sign-up trigger refuses any other domain, so the two must change together.
+const USERNAME_DOMAIN = 'players.ortoaventura.invalid';
 
 interface Session {
   profile: PlayerProfile | null;
@@ -27,14 +24,7 @@ export class SupabaseBackend implements Backend {
   readonly teacherAccess = 'account';
   readonly canSimulateDays = false;
 
-  private readonly usernameDomain: string;
-
-  constructor(
-    private readonly client: SupabaseClient,
-    { usernameDomain = 'players.ortoaventura.invalid' }: SupabaseBackendOptions = {},
-  ) {
-    this.usernameDomain = usernameDomain;
-  }
+  constructor(private readonly client: SupabaseClient) {}
 
   // AuthService
 
@@ -143,7 +133,7 @@ export class SupabaseBackend implements Backend {
   // Internals
 
   private address(username: string): string {
-    return `${normalizeUsername(username)}@${this.usernameDomain}`;
+    return `${normalizeUsername(username)}@${USERNAME_DOMAIN}`;
   }
 
   private session(): Promise<Session> {
