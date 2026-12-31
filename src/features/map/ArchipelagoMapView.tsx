@@ -211,15 +211,6 @@ export function ArchipelagoMapView({
                           rightToLeft ? `sm:row-start-1 ${RIGHT_TO_LEFT_COLUMN[position]}` : ''
                         }`}
                       >
-                        {isCurrent && studentProfile && (
-                          // On a wide screen the tag floats above the island without taking up room,
-                          // so the island stays level with its neighbours and on the route.
-                          <div className="mb-1 sm:mb-0 sm:absolute sm:-top-6 sm:z-10 whitespace-nowrap px-3 py-1 rounded-full bg-slate-950/90 border border-amber-300 text-amber-300 text-[11px] font-black shadow-lg flex items-center gap-1.5 animate-bounce">
-                            <span>⛵</span>
-                            <span>{studentProfile.name}</span>
-                          </div>
-                        )}
-
                         <button
                           onClick={() => onSelectLevel(lvl.id)}
                           className={`relative flex flex-col items-center p-2 rounded-3xl transition-transform duration-300 focus:outline-hidden ${
@@ -233,6 +224,7 @@ export function ArchipelagoMapView({
                             isCompleted={isCompleted}
                             isCurrent={isCurrent}
                             accentColor={activeBlockMeta.islandAccent}
+                            boatName={isCurrent ? studentProfile?.name : undefined}
                           />
 
                           <div

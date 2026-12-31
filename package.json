@@ -8,6 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
+    "dev:phone": "node tools/dev-phone.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",

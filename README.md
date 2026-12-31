@@ -198,6 +198,7 @@ Vite, React 19 and TypeScript, with Tailwind for styling and Supabase (Postgres)
 | ------------------------------------------------------- | ----------------------------------------------------------------------- |
 | `npm test`                                              | Unit tests. They never use the project in `.env.local`                  |
 | `npm run lint` / `npm run typecheck` / `npm run format` | Code checks                                                             |
+| `npm run dev:phone`                                     | Development server that a phone on the same Wi-Fi can open. See below   |
 | `npm run build`                                         | Production build into `dist/`                                           |
 | `npm run db:start` / `npm run db:stop`                  | Local Supabase stack, with a dashboard at http://127.0.0.1:54323        |
 | `npm run db:test`                                       | Database tests. They expect a local database with no players in it      |
@@ -225,6 +226,37 @@ Things to know before changing code:
 - In class mode the database is the authority. Tables cannot be read or written directly; everything goes through the functions in `supabase/schemas/03_functions.sql`, which apply the game rules. The same rules exist in `src/domain/` for try-out mode and for what the screen shows, so a rule change has to be made in both places.
 - Never edit a migration that has already been applied to a real project; change the files in `supabase/schemas/` and generate a new one.
 - With `.env.local` pointing at a real project, `npm run dev` and `npm run build` use that project's real data.
+
+### Test on a phone
+
+There are two ways to see a change as a phone shows it.
+
+**In the computer's browser**, for a quick look at the layout. Start `npm run dev`, open http://localhost:5173 in Chrome, open the developer tools (F12, or Cmd+Option+I on a Mac) and switch on the device toolbar (Ctrl+Shift+M, or Cmd+Shift+M on a Mac). Choose a phone from the list at the top. Firefox and Safari have the same thing under "Responsive Design Mode".
+
+**On a real phone or tablet**, for touch, the on-screen keyboard and the real browser. The phone must be on the same Wi-Fi as the computer.
+
+1. Run:
+
+   ```
+   npm run dev:phone
+   ```
+
+2. It prints an address such as `https://192.168.1.52:5173/`. Open it on the phone, typing the `https://`.
+3. The phone warns that the connection is not private, because the certificate was made by your own computer a moment ago. Continue anyway: in Safari, **Show Details** and then **visit this website**; in Chrome, **Advanced** and then **Proceed**. It asks once, then again only when the computer's address changes or after about a month.
+4. Register any player. Each device starts empty, and the page reloads by itself when you save a file.
+
+This always runs in try-out mode, whatever `.env.local` says, so nothing done on the phone reaches a real project. To have the teacher panel, start it as `VITE_TEACHER_PIN=1234 npm run dev:phone`, or keep that line in `.env.local`.
+
+Why not just `npm run dev -- --host`: the phone would open the page, but registering fails. Try-out mode needs a browser feature that exists only on `https://` pages and on `localhost`.
+
+If the phone cannot open the address:
+
+- It is on mobile data or on a guest Wi-Fi, not on the computer's network.
+- A VPN on the computer is blocking the local network. Disconnect it for the test.
+- The router keeps Wi-Fi devices apart ("client isolation" or "AP isolation").
+- The computer's firewall refused the connection when it asked. On a Mac: System Settings, Privacy & Security, Local Network.
+
+While it runs, anyone on the same network can open the game. Stop it with Ctrl+C. It needs the `openssl` command, which comes with macOS, Linux and Git for Windows.
 
 ### How a change reaches the players
 
