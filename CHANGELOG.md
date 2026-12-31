@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.2](https://github.com/jluque0101/ortoaventura/compare/v0.2.1...v0.2.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* close the gaps in the avatar's hair, hats and neck, and make the monocle visible on every skin tone ([#15](https://github.com/jluque0101/ortoaventura/issues/15)) ([31e6a7a](https://github.com/jluque0101/ortoaventura/commit/31e6a7a0171758eb09bc09cf4f9544b3ad815317))
+* draw the bandana as a band over the hair, and shorten the avatar's neck ([#19](https://github.com/jluque0101/ortoaventura/issues/19)) ([f87fc72](https://github.com/jluque0101/ortoaventura/commit/f87fc72c854946e142a1ee1845d98fdf32762903))
+* keep the island numbers clear of the drawings and moor the player's boat at the front ([#18](https://github.com/jluque0101/ortoaventura/issues/18)) ([4b4c889](https://github.com/jluque0101/ortoaventura/commit/4b4c8898691bb90f5fe1399c4a8468047f7318aa))
+
 ## [0.2.1](https://github.com/jluque0101/ortoaventura/compare/v0.2.0...v0.2.1) (2026-12-31)
 
 
