@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/jluque0101/ortoaventura/compare/v0.2.0...v0.2.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* draw the map's route as one winding line; add a changelog and a speed check after each publish ([#10](https://github.com/jluque0101/ortoaventura/issues/10)) ([183516a](https://github.com/jluque0101/ortoaventura/commit/183516a5e229bfce9ce9571833df8f6471433781))
+
 ## [0.2.0](https://github.com/jluque0101/ortoaventura/compare/v0.1.0...v0.2.0) (2026-12-30)
 
 
